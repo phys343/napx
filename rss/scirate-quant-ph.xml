@@ -6,31 +6,31 @@
 <description>arXiv quant-ph Hot Papers</description>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34921</guid>
-<pubDate>Sat, 28 Nov 2026 17:01:32 GMT</pubDate>
-<title>[140★] Bound Entanglement with Negative Partial Transpose Exists</title>
+<pubDate>Sun, 29 Nov 2026 17:01:24 GMT</pubDate>
+<title>[145★] Bound Entanglement with Negative Partial Transpose Exists</title>
 <author>Islam Faisal</author>
 <link>https://arxiv.org/abs/2611.34921</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 140 ★</p><p><b>Authors:</b> Islam Faisal</p><p><b>arXiv ID:</b> 2611.34921 (<a href="https://arxiv.org/abs/2611.34921">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34921">scirate</a>)</p><p><b>Abstract:</b></p><p>We show that the Werner state ρ=(23I−3SWAP)/1448ρ=(23I−3SWAP)/1448\rho = (23 I - 3\,\mathrm{SWAP})/1448 on C8⊗C8\mathbb{C}^8 \otimes \mathbb{C}^8 has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of ρ\rho, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds (1+√2)/4≈0.604(1+\sqrt{2})/4 \approx 0.604. It follows that distillable entanglement is neither additive nor convex.</p></p><p></p><p>Islam Faisal</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 145 ★</p><p><b>Authors:</b> Islam Faisal</p><p><b>arXiv ID:</b> 2611.34921 (<a href="https://arxiv.org/abs/2611.34921">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34921">scirate</a>)</p><p><b>Abstract:</b></p><p>We show that the Werner state ρ=(23I−3SWAP)/1448ρ=(23I−3SWAP)/1448\rho = (23 I - 3\,\mathrm{SWAP})/1448 on C8⊗C8C8⊗C8\mathbb{C}^8 \otimes \mathbb{C}^8 has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of ρρ\rho, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds (1+√2)/4≈0.604(1+2–√)/4≈0.604(1+\sqrt{2})/4 \approx 0.604. It follows that distillable entanglement is neither additive nor convex.</p></p><p></p><p>Islam Faisal</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34872</guid>
-<pubDate>Sat, 28 Nov 2026 17:00:32 GMT</pubDate>
-<title>[84★] Bound magic in multi-qubit systems</title>
+<pubDate>Sun, 29 Nov 2026 17:00:24 GMT</pubDate>
+<title>[83★] Bound magic in multi-qubit systems</title>
 <author>Jonas Kitzinger, Jens Eisert, Ravi Kunjwal</author>
 <link>https://arxiv.org/abs/2611.34872</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 84 ★</p><p><b>Authors:</b> Jonas Kitzinger, Jens Eisert, Ravi Kunjwal</p><p><b>arXiv ID:</b> 2611.34872 (<a href="https://arxiv.org/abs/2611.34872">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34872">scirate</a>)</p><p><b>Abstract:</b></p><p>Magic captures nonstabilizerness, a resource required for quantum computational speedups. We prove the existence of multi-qubit nonstabilizer states from which no pure magic can be distilled, even with arbitrarily many copies and rounds of stabilizer operations. Such bound magic states have previously been only known to exist in odd Hilbert-space dimensions, where positivity of discrete Wigner functions can be used analogously to the positive partial transpose (PPT) criterion for bound entanglement. We introduce a PPT analogue for magic in multi-qubit systems that is closed under tensor products and stabilizer operations and reduces to the stabilizer polytope for one and two qubits. This enables the proof of multi-qubit bound magic and the explicit construction of bound magic states for n≥3n \geq 3 qubits.</p></p><p></p><p>Jonas Kitzinger, Jens Eisert, Ravi Kunjwal</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 83 ★</p><p><b>Authors:</b> Jonas Kitzinger, Jens Eisert, Ravi Kunjwal</p><p><b>arXiv ID:</b> 2611.34872 (<a href="https://arxiv.org/abs/2611.34872">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34872">scirate</a>)</p><p><b>Abstract:</b></p><p>Magic captures nonstabilizerness, a resource required for quantum computational speedups. We prove the existence of multi-qubit nonstabilizer states from which no pure magic can be distilled, even with arbitrarily many copies and rounds of stabilizer operations. Such bound magic states have previously been only known to exist in odd Hilbert-space dimensions, where positivity of discrete Wigner functions can be used analogously to the positive partial transpose (PPT) criterion for bound entanglement. We introduce a PPT analogue for magic in multi-qubit systems that is closed under tensor products and stabilizer operations and reduces to the stabilizer polytope for one and two qubits. This enables the proof of multi-qubit bound magic and the explicit construction of bound magic states for n≥3n≥3n \geq 3 qubits.</p></p><p></p><p>Jonas Kitzinger, Jens Eisert, Ravi Kunjwal</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33730</guid>
-<pubDate>Sat, 28 Nov 2026 16:59:32 GMT</pubDate>
-<title>[38★] Improved Quantum Algorithms for TSP and More</title>
+<pubDate>Sun, 29 Nov 2026 16:59:24 GMT</pubDate>
+<title>[39★] Improved Quantum Algorithms for TSP and More</title>
 <author>Masayuki Miyamoto</author>
 <link>https://arxiv.org/abs/2611.33730</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 38 ★</p><p><b>Authors:</b> Masayuki Miyamoto</p><p><b>arXiv ID:</b> 2611.33730 (<a href="https://arxiv.org/abs/2611.33730">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33730">scirate</a>)</p><p><b>Abstract:</b></p><p>The traveling salesman problem (TSP) is a canonical NP-hard optimization problem. For general edge weights, the classical dynamic programs of Bellman and of Held and Karp solve TSP on nn cities in O∗(2n)O^*(2^n) time. To date, no \Oh(cn)\Oh(c^n)-time classical algorithm is known for any c&lt;2c&lt;2. Combining Grover search with the dynamic programming technique, Ambainis et al. (SODA 2019) introduced a quantum algorithm with running time O∗(1.7274n)O^*(1.7274^n), which is still the best known quantum time bound. In this work, we improve the running time to O∗(1.70961n)O^*(1.70961^n). The core idea of our algorithm is to combine the framework of Ambainis et al. with the extremal set-system framework, which was recently used for classical space-time tradeoffs of TSP by Jabal Ameli, Nederlof and Wang (FOCS 2026) and Dallant and Kozma (FOCS 2026). To obtain our upper bound, we decompose the optimal tour into four consecutive subpaths of different sizes, for which, based on the idea of set-systems, the optimal values are computed using dynamic programming with small success probability and use amplitude amplification. Using the same idea, we also give a new quantum space-time tradeoff for TSP, improving the previous results of Caroppo et al. (ESA 2026) and Dallant (arXiv:2607.12374). Finally, we obtain the same quantum upper bounds for several other related problems.</p></p><p></p><p>Masayuki Miyamoto</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 39 ★</p><p><b>Authors:</b> Masayuki Miyamoto</p><p><b>arXiv ID:</b> 2611.33730 (<a href="https://arxiv.org/abs/2611.33730">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33730">scirate</a>)</p><p><b>Abstract:</b></p><p>The traveling salesman problem (TSP) is a canonical NP-hard optimization problem. For general edge weights, the classical dynamic programs of Bellman and of Held and Karp solve TSP on nnn cities in O∗(2n)O∗(2n)O^*(2^n) time. To date, no \Oh(cn)\Oh(cn)\Oh(c^n)-time classical algorithm is known for any c&lt;2c&lt;2c&lt;2. Combining Grover search with the dynamic programming technique, Ambainis et al. (SODA 2019) introduced a quantum algorithm with running time O∗(1.7274n)O∗(1.7274n)O^*(1.7274^n), which is still the best known quantum time bound. In this work, we improve the running time to O∗(1.70961n)O∗(1.70961n)O^*(1.70961^n). The core idea of our algorithm is to combine the framework of Ambainis et al. with the extremal set-system framework, which was recently used for classical space-time tradeoffs of TSP by Jabal Ameli, Nederlof and Wang (FOCS 2026) and Dallant and Kozma (FOCS 2026). To obtain our upper bound, we decompose the optimal tour into four consecutive subpaths of different sizes, for which, based on the idea of set-systems, the optimal values are computed using dynamic programming with small success probability and use amplitude amplification. Using the same idea, we also give a new quantum space-time tradeoff for TSP, improving the previous results of Caroppo et al. (ESA 2026) and Dallant (arXiv:2607.12374). Finally, we obtain the same quantum upper bounds for several other related problems.</p></p><p></p><p>Masayuki Miyamoto</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33270</guid>
-<pubDate>Sat, 28 Nov 2026 16:58:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:58:24 GMT</pubDate>
 <title>[27★] Sharp one-shot bounds and optimal exponents of universal randomness extraction</title>
 <author>Bartosz Regula, Hao-Chung Cheng</author>
 <link>https://arxiv.org/abs/2611.33270</link>
@@ -38,47 +38,47 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34740</guid>
-<pubDate>Sat, 28 Nov 2026 16:57:32 GMT</pubDate>
-<title>[22★] Unitary Synthesis with a Unary Tracker</title>
+<pubDate>Sun, 29 Nov 2026 16:57:24 GMT</pubDate>
+<title>[23★] Unitary Synthesis with a Unary Tracker</title>
 <author>Fred Sun</author>
 <link>https://arxiv.org/abs/2611.34740</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 22 ★</p><p><b>Authors:</b> Fred Sun</p><p><b>arXiv ID:</b> 2611.34740 (<a href="https://arxiv.org/abs/2611.34740">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34740">scirate</a>)</p><p><b>Abstract:</b></p><p>This manuscript studies general unitary synthesis using unary-encoded ancillary register. Our first construction focuses on the TT-cost of unitary synthesis. We maintain a unary register that coherently tracks the computational-basis label of the data. This allows Boolean lookups to use only CNOTs and shares the precision-dependent synthesis cost across the branches of each cosine-sine decomposition (CSD) factor. For a classically specified nn-qubit unitary with KK mixing branches in its CSD, we obtain TT-count O(K+NL)O(K+NL) using N+O(L)N+O(L) clean ancillas, where N=2nN=2^n and L=n+log(1/ϵ)L=n+\log(1/\epsilon). We also give a related construction that directly applies the unitary onto a unary register to implement disjoint branches in parallel. Combining this with the quantum Shannon decomposition gives space-depth volume O(N2)O(N^2) using arbitrary single-qubit gates and CNOTs, which matches the asymptotically optimal bound.</p></p><p></p><p>Fred Sun</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 23 ★</p><p><b>Authors:</b> Fred Sun</p><p><b>arXiv ID:</b> 2611.34740 (<a href="https://arxiv.org/abs/2611.34740">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34740">scirate</a>)</p><p><b>Abstract:</b></p><p>This manuscript studies general unitary synthesis using unary-encoded ancillary register. Our first construction focuses on the TTT-cost of unitary synthesis. We maintain a unary register that coherently tracks the computational-basis label of the data. This allows Boolean lookups to use only CNOTs and shares the precision-dependent synthesis cost across the branches of each cosine-sine decomposition (CSD) factor. For a classically specified nnn-qubit unitary with KKK mixing branches in its CSD, we obtain TTT-count O(K+NL)O(K+NL)O(K+NL) using N+O(L)N+O(L)N+O(L) clean ancillas, where N=2nN=2nN=2^n and L=n+log(1/ϵ)L=n+log(1/ϵ)L=n+\log(1/\epsilon). We also give a related construction that directly applies the unitary onto a unary register to implement disjoint branches in parallel. Combining this with the quantum Shannon decomposition gives space-depth volume O(N2)O(N2)O(N^2) using arbitrary single-qubit gates and CNOTs, which matches the asymptotically optimal bound.</p></p><p></p><p>Fred Sun</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34871</guid>
-<pubDate>Sat, 28 Nov 2026 16:56:32 GMT</pubDate>
-<title>[20★] Simultaneous computation of multiple excited states via double bracket flows</title>
+<pubDate>Sun, 29 Nov 2026 16:56:24 GMT</pubDate>
+<title>[21★] Simultaneous computation of multiple excited states via double bracket flows</title>
 <author>Reyhaneh Aghaei Saem, ..., Zoë Holmes, Yudai Suzuki</author>
 <link>https://arxiv.org/abs/2611.34871</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 20 ★</p><p><b>Authors:</b> Reyhaneh Aghaei Saem, ..., Zoë Holmes, Yudai Suzuki</p><p><b>arXiv ID:</b> 2611.34871 (<a href="https://arxiv.org/abs/2611.34871">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34871">scirate</a>)</p><p><b>Abstract:</b></p><p>Efficient computation of excited states is essential for studying strongly correlated many-body systems and molecular electronic structure. In this work, we propose a framework for simultaneously simulating multiple excited states based on dynamical flows. The main idea is to exploit a common double bracket flow that drives different pure initial states toward different target excited states without such prior information. We establish a necessary condition for convergence and a sufficient condition for exponential convergence. We further develop two scheduling strategies: Chebyshev scheduling, which achieves optimal convergence near a fixed point but requires prior spectral information, and adaptive scheduling, which achieves comparable performance in numerical simulations without spectral information. Our results enable new classical and quantum algorithms for excited-state computation without prior preparation of lower-energy eigenstates.</p></p><p></p><p>Reyhaneh Aghaei Saem, ..., Zoë Holmes, Yudai Suzuki</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 21 ★</p><p><b>Authors:</b> Reyhaneh Aghaei Saem, ..., Zoë Holmes, Yudai Suzuki</p><p><b>arXiv ID:</b> 2611.34871 (<a href="https://arxiv.org/abs/2611.34871">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34871">scirate</a>)</p><p><b>Abstract:</b></p><p>Efficient computation of excited states is essential for studying strongly correlated many-body systems and molecular electronic structure. In this work, we propose a framework for simultaneously simulating multiple excited states based on dynamical flows. The main idea is to exploit a common double bracket flow that drives different pure initial states toward different target excited states without such prior information. We establish a necessary condition for convergence and a sufficient condition for exponential convergence. We further develop two scheduling strategies: Chebyshev scheduling, which achieves optimal convergence near a fixed point but requires prior spectral information, and adaptive scheduling, which achieves comparable performance in numerical simulations without spectral information. Our results enable new classical and quantum algorithms for excited-state computation without prior preparation of lower-energy eigenstates.</p></p><p></p><p>Reyhaneh Aghaei Saem, ..., Zoë Holmes, Yudai Suzuki</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2611.34664</guid>
+<pubDate>Sun, 29 Nov 2026 16:55:24 GMT</pubDate>
+<title>[17★] The asymptotic spectrum of tensors is connected</title>
+<author>Péter Vrana, Jeroen Zuiddam</author>
+<link>https://arxiv.org/abs/2611.34664</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 17 ★</p><p><b>Authors:</b> Péter Vrana, Jeroen Zuiddam</p><p><b>arXiv ID:</b> 2611.34664 (<a href="https://arxiv.org/abs/2611.34664">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34664">scirate</a>)</p><p><b>Abstract:</b></p><p>We prove path-connectedness of the asymptotic spectrum of complex tensors of every fixed order k≥3k≥3k \geq 3: every spectral point is connected by a path to every &quot;one leg versus the rest&quot; flattening rank. In particular, the asymptotic spectrum evaluated at any fixed tensor is a closed interval, answering a question of Strassen. This was previously known only on specific families of tensors (Strassen, FOCS 1986, Crelle 1987-1991; Wigderson and Zuiddam, Bull. AMS 2026) or for specific families of spectral points (Christandl, Vrana and Zuiddam, STOC 2018; Sakabe, Doğan and Walter, FOCS 2026; Alman, Li and Pratt, FOCS 2026). To obtain our path-connectedness theorem we develop a general method for &quot;interpolating&quot; between spectral points, which applies to Strassen semirings that are appropriately decomposable (in the sense of an information-theoretic &quot;method of types&quot; on the semiring) and whose spectral points satisfy a cover property (inspired by slice rank). This covers tensors and asymptotic rank (with &quot;types&quot; given by decomposition into symmetric group irreps), as well as other objects and asymptotic problems, like graphs and Shannon capacity, where it matches the interpolation of Vrana (2019). Using our interpolation methods we furthermore obtain new results and simpler proofs of previous results regarding the asymptotic spectrum of rectangular matrix multiplication, polynomial multiplication and non-crossing (laminar) quantum functionals.</p></p><p></p><p>Péter Vrana, Jeroen Zuiddam</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33306</guid>
-<pubDate>Sat, 28 Nov 2026 16:55:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:54:24 GMT</pubDate>
 <title>[17★] Bosonic Magic Resources at Quantum Criticality</title>
 <author>Paolo Stornati, Piotr Sierant, Emanuele Tirrito</author>
 <link>https://arxiv.org/abs/2611.33306</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 17 ★</p><p><b>Authors:</b> Paolo Stornati, Piotr Sierant, Emanuele Tirrito</p><p><b>arXiv ID:</b> 2611.33306 (<a href="https://arxiv.org/abs/2611.33306">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33306">scirate</a>)</p><p><b>Abstract:</b></p><p>Non-Gaussianity is a resource for bosonic quantum information processing, providing a necessary ingredient for universal quantum computation in continuous-variable systems. Here we quantify non-Gaussianity in the ground state of the one-dimensional extended Bose-Hubbard model using quantum relative entropy (QRE), a measure determined solely by one-body correlations. The scaling of the QRE with system size reveals quantum phase transitions involving hidden and conventional order. We connect QRE scaling in the weakly interacting superfluid phase to Luttinger-liquid correlations and identify distinct critical signatures in its extensive and subleading contributions. At the Mott-Haldane transition, subtracting the extensive background reveals a pronounced peak in the subleading contribution, providing a clear signature of the onset of hidden string order. At the Haldane-density-wave transition, the extensive contribution to the QRE instead exhibits scaling consistent with Ising criticality. These results establish non-Gaussianity as a probe of many-body criticality, linking bosonic quantum resources to strongly correlated matter.</p></p><p></p><p>Paolo Stornati, Piotr Sierant, Emanuele Tirrito</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2611.34664</guid>
-<pubDate>Sat, 28 Nov 2026 16:54:32 GMT</pubDate>
-<title>[16★] The asymptotic spectrum of tensors is connected</title>
-<author>Péter Vrana, Jeroen Zuiddam</author>
-<link>https://arxiv.org/abs/2611.34664</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Péter Vrana, Jeroen Zuiddam</p><p><b>arXiv ID:</b> 2611.34664 (<a href="https://arxiv.org/abs/2611.34664">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34664">scirate</a>)</p><p><b>Abstract:</b></p><p>We prove path-connectedness of the asymptotic spectrum of complex tensors of every fixed order k≥3k \geq 3: every spectral point is connected by a path to every &quot;one leg versus the rest&quot; flattening rank. In particular, the asymptotic spectrum evaluated at any fixed tensor is a closed interval, answering a question of Strassen. This was previously known only on specific families of tensors (Strassen, FOCS 1986, Crelle 1987-1991; Wigderson and Zuiddam, Bull. AMS 2026) or for specific families of spectral points (Christandl, Vrana and Zuiddam, STOC 2018; Sakabe, Doğan and Walter, FOCS 2026; Alman, Li and Pratt, FOCS 2026). To obtain our path-connectedness theorem we develop a general method for &quot;interpolating&quot; between spectral points, which applies to Strassen semirings that are appropriately decomposable (in the sense of an information-theoretic &quot;method of types&quot; on the semiring) and whose spectral points satisfy a cover property (inspired by slice rank). This covers tensors and asymptotic rank (with &quot;types&quot; given by decomposition into symmetric group irreps), as well as other objects and asymptotic problems, like graphs and Shannon capacity, where it matches the interpolation of Vrana (2019). Using our interpolation methods we furthermore obtain new results and simpler proofs of previous results regarding the asymptotic spectrum of rectangular matrix multiplication, polynomial multiplication and non-crossing (laminar) quantum functionals.</p></p><p></p><p>Péter Vrana, Jeroen Zuiddam</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33509</guid>
-<pubDate>Sat, 28 Nov 2026 16:53:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:53:24 GMT</pubDate>
 <title>[16★] Reducing T gates in product formulas with agent loops</title>
 <author>Luis Mantilla Calderón, ..., Taylor L. Patti, Alán Aspuru-Guzik</author>
 <link>https://arxiv.org/abs/2611.33509</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Luis Mantilla Calderón, ..., Taylor L. Patti, Alán Aspuru-Guzik</p><p><b>arXiv ID:</b> 2611.33509 (<a href="https://arxiv.org/abs/2611.33509">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33509">scirate</a>)</p><p><b>Abstract:</b></p><p>Quantum chemistry calculations on a fault-tolerant quantum computer usually require many T\text{T} gates. This cost depends on the simulation method and how precisely its rotations are implemented. In this paper, we used Nemotron 3.5 Lightning, a large language model (LLM), in a coding-agent loop to optimize the structure and rotation-synthesis precision of product formulas (PFs) for quantum phase estimation (QPE). Each of five independent searches optimized a shared protocol across 115 HamLib molecular Hamiltonians spanning 4--16 qubits over 100 code mutations. The searches started from a calibrated, nested second-order PF with uniform synthesis precision. We minimized T95T_{95}, the estimated total T\text{T}-gate cost including QPE queries and repeated attempts for 95%95\% success probability, while requiring chemical accuracy for every training Hamiltonian. We name the best protocol found error-limited optimized Trotter evolution (ELOTE). It achieves chemical accuracy for its training data and achieved median and geometric-mean T95T_{95} reductions of 85.35%85.35\% and 84.82%84.82\%, respectively. ELOTE combines contributions to the same Pauli string, uses a first-order PF, and varies synthesis precision with coefficient magnitude, Pauli support, and diagonal character. We also tested ELOTE on 76 larger Hamiltonians with 18--22 qubits, which met chemical accuracy in every case. For ten reaction energies, we further optimized a shared δ\delta-ELOTE protocol. It reduced geometric-mean T95T_{95} by 58.90%58.90\% relative to ELOTE while preserving chemical accuracy for every signed reaction difference. These classically verified results show cost savings from shared protocols across molecules and reactions, and motivate similar searches in which energy measurements from quantum computers guide explorations in a coding-agent loop.</p></p><p></p><p>Luis Mantilla Calderón, ..., Taylor L. Patti, Alán Aspuru-Guzik</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Luis Mantilla Calderón, ..., Taylor L. Patti, Alán Aspuru-Guzik</p><p><b>arXiv ID:</b> 2611.33509 (<a href="https://arxiv.org/abs/2611.33509">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33509">scirate</a>)</p><p><b>Abstract:</b></p><p>Quantum chemistry calculations on a fault-tolerant quantum computer usually require many TT\text{T} gates. This cost depends on the simulation method and how precisely its rotations are implemented. In this paper, we used Nemotron 3.5 Lightning, a large language model (LLM), in a coding-agent loop to optimize the structure and rotation-synthesis precision of product formulas (PFs) for quantum phase estimation (QPE). Each of five independent searches optimized a shared protocol across 115 HamLib molecular Hamiltonians spanning 4--16 qubits over 100 code mutations. The searches started from a calibrated, nested second-order PF with uniform synthesis precision. We minimized T95T95T_{95}, the estimated total TT\text{T}-gate cost including QPE queries and repeated attempts for 95%95%95\% success probability, while requiring chemical accuracy for every training Hamiltonian. We name the best protocol found error-limited optimized Trotter evolution (ELOTE). It achieves chemical accuracy for its training data and achieved median and geometric-mean T95T95T_{95} reductions of 85.35%85.35%85.35\% and 84.82%84.82%84.82\%, respectively. ELOTE combines contributions to the same Pauli string, uses a first-order PF, and varies synthesis precision with coefficient magnitude, Pauli support, and diagonal character. We also tested ELOTE on 76 larger Hamiltonians with 18--22 qubits, which met chemical accuracy in every case. For ten reaction energies, we further optimized a shared δδ\delta-ELOTE protocol. It reduced geometric-mean T95T95T_{95} by 58.90%58.90%58.90\% relative to ELOTE while preserving chemical accuracy for every signed reaction difference. These classically verified results show cost savings from shared protocols across molecules and reactions, and motivate similar searches in which energy measurements from quantum computers guide explorations in a coding-agent loop.</p></p><p></p><p>Luis Mantilla Calderón, ..., Taylor L. Patti, Alán Aspuru-Guzik</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33337</guid>
-<pubDate>Sat, 28 Nov 2026 16:52:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:52:24 GMT</pubDate>
 <title>[14★] Using a static spacetime subsystem code to calculate Floquet code distance</title>
 <author>Ethan Egger, Milad Marvian</author>
 <link>https://arxiv.org/abs/2611.33337</link>
@@ -86,23 +86,23 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34481</guid>
-<pubDate>Sat, 28 Nov 2026 16:51:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:51:24 GMT</pubDate>
 <title>[13★] High-Throughput GPU Decoding of Quantum Bivariate Bicycle Codes under Circuit-Level Noise</title>
 <author>Aditya Sodhani, Keshab K. Parhi</author>
 <link>https://arxiv.org/abs/2611.34481</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 13 ★</p><p><b>Authors:</b> Aditya Sodhani, Keshab K. Parhi</p><p><b>arXiv ID:</b> 2611.34481 (<a href="https://arxiv.org/abs/2611.34481">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34481">scirate</a>)</p><p><b>Abstract:</b></p><p>Bivariate bicycle (BB) codes reduce the physical-qubit overhead of quantum error correction compared to other codes such as Surface codes, but circuit-level faults create dependencies across measurement rounds that limit decoding throughput. We present a parallel-window GPU decoder that combines reusable fault patterns, compact shared-memory state, and persistent GPU workers using min-sum with Relay-BP recovery. On an RTX 5090, the proposed decoder keeps pace with one syndrome round every 1 μ\mus across all four evaluated codes, up to [[144,12,12]] with 63-144 μ\mus median commit delays. This rate has not been demonstrated in prior circuit-level GPU decoding studies and it provides 120×120\times higher decoding throughput than sequential sliding-window decoding. Checking neighboring detector rounds before accepting a decoding result reduces failure rates by up to 65%. For [[144,12,12]] at p=0.002p=0.002, our proposed decoder achieves 7.58×10−67.58\times 10^{-6} failures per round, 36% lower than the published belief propagation (BP) with syndrome flipping (BP-SF) result.</p></p><p></p><p>Aditya Sodhani, Keshab K. Parhi</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 13 ★</p><p><b>Authors:</b> Aditya Sodhani, Keshab K. Parhi</p><p><b>arXiv ID:</b> 2611.34481 (<a href="https://arxiv.org/abs/2611.34481">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34481">scirate</a>)</p><p><b>Abstract:</b></p><p>Bivariate bicycle (BB) codes reduce the physical-qubit overhead of quantum error correction compared to other codes such as Surface codes, but circuit-level faults create dependencies across measurement rounds that limit decoding throughput. We present a parallel-window GPU decoder that combines reusable fault patterns, compact shared-memory state, and persistent GPU workers using min-sum with Relay-BP recovery. On an RTX 5090, the proposed decoder keeps pace with one syndrome round every 1 μμ\mus across all four evaluated codes, up to [[144,12,12]] with 63-144 μμ\mus median commit delays. This rate has not been demonstrated in prior circuit-level GPU decoding studies and it provides 120×120×120\times higher decoding throughput than sequential sliding-window decoding. Checking neighboring detector rounds before accepting a decoding result reduces failure rates by up to 65%. For [[144,12,12]] at p=0.002p=0.002p=0.002, our proposed decoder achieves 7.58×10−67.58×10−67.58\times 10^{-6} failures per round, 36% lower than the published belief propagation (BP) with syndrome flipping (BP-SF) result.</p></p><p></p><p>Aditya Sodhani, Keshab K. Parhi</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33389</guid>
-<pubDate>Sat, 28 Nov 2026 16:50:32 GMT</pubDate>
-<title>[12★] Constructively Embedding Quantum Error-Correcting Codes</title>
+<pubDate>Sun, 29 Nov 2026 16:50:24 GMT</pubDate>
+<title>[11★] Constructively Embedding Quantum Error-Correcting Codes</title>
 <author>Yucheng He, Todd A. Brun</author>
 <link>https://arxiv.org/abs/2611.33389</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 12 ★</p><p><b>Authors:</b> Yucheng He, Todd A. Brun</p><p><b>arXiv ID:</b> 2611.33389 (<a href="https://arxiv.org/abs/2611.33389">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33389">scirate</a>)</p><p><b>Abstract:</b></p><p>Implementing quantum error-correcting codes (QECCs) requires more than favorable algebraic parameters: the interactions among data qubits and ancillas must also fit physical hardware. Surface codes map naturally onto two-dimensional arrays, but many quantum LDPC codes have Tanner graphs with nonlocal connections. We develop a constructive pipeline that maps a QECC&#x27;s Tanner graph to the targeted hardware lattice in three stages (continuous embedding, grid assignment, and path routing). Continuous embeddings reveal the geometric structure of the code, including differences between stabilizer generator sets of the same code. The discrete stages produce explicit routed layouts that we can characterize and compare using proxy metrics for footprint, communication overhead, and congestion for syndrome extraction. We examine three continuous embedding methods: multidimensional scaling (distance-based), spectral embedding (Laplacian-based), and spring layout (force-based) for the first stage. Experiments across tested codes show how routing geometry, dimension, and scale selection affect the resulting costs. In ablation studies on the radius-2 (R2) HaPPY code, graph-aware methods for continuous embedding and the choice of path-routing algorithm matter more than the grid assignment under our chosen weights in the cost function. Changing the continuous embedding reveals a trade-off: MDS incurs greater communication overhead than spectral embedding over most tested scales, while spring layout can reduce communication overhead at intermediate scales but increases congestion and is less stable across scales.</p></p><p></p><p>Yucheng He, Todd A. Brun</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 11 ★</p><p><b>Authors:</b> Yucheng He, Todd A. Brun</p><p><b>arXiv ID:</b> 2611.33389 (<a href="https://arxiv.org/abs/2611.33389">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33389">scirate</a>)</p><p><b>Abstract:</b></p><p>Implementing quantum error-correcting codes (QECCs) requires more than favorable algebraic parameters: the interactions among data qubits and ancillas must also fit physical hardware. Surface codes map naturally onto two-dimensional arrays, but many quantum LDPC codes have Tanner graphs with nonlocal connections. We develop a constructive pipeline that maps a QECC&#x27;s Tanner graph to the targeted hardware lattice in three stages (continuous embedding, grid assignment, and path routing). Continuous embeddings reveal the geometric structure of the code, including differences between stabilizer generator sets of the same code. The discrete stages produce explicit routed layouts that we can characterize and compare using proxy metrics for footprint, communication overhead, and congestion for syndrome extraction. We examine three continuous embedding methods: multidimensional scaling (distance-based), spectral embedding (Laplacian-based), and spring layout (force-based) for the first stage. Experiments across tested codes show how routing geometry, dimension, and scale selection affect the resulting costs. In ablation studies on the radius-2 (R2) HaPPY code, graph-aware methods for continuous embedding and the choice of path-routing algorithm matter more than the grid assignment under our chosen weights in the cost function. Changing the continuous embedding reveals a trade-off: MDS incurs greater communication overhead than spectral embedding over most tested scales, while spring layout can reduce communication overhead at intermediate scales but increases congestion and is less stable across scales.</p></p><p></p><p>Yucheng He, Todd A. Brun</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34889</guid>
-<pubDate>Sat, 28 Nov 2026 16:49:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:49:24 GMT</pubDate>
 <title>[10★] The Price of Quantum Advantage in Computational Chemistry</title>
 <author>Haejung Koh, ..., Hao Zhang, Matthew Otten</author>
 <link>https://arxiv.org/abs/2611.34889</link>
@@ -110,7 +110,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34468</guid>
-<pubDate>Sat, 28 Nov 2026 16:48:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:48:24 GMT</pubDate>
 <title>[10★] Exponential Analysis for Trace-Distance Errors in Quantum Information Theory</title>
 <author>Hao-Chung Cheng, ..., Shi-Bing Li, Hongsen Qiu</author>
 <link>https://arxiv.org/abs/2611.34468</link>
@@ -118,23 +118,23 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33312</guid>
-<pubDate>Sat, 28 Nov 2026 16:47:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:47:24 GMT</pubDate>
 <title>[10★] Gauge symmetry permits extremely low-depth random unitary circuits</title>
 <author>Yunfei Wang, ..., Alexey V. Gorshkov, Junyu Liu</author>
 <link>https://arxiv.org/abs/2611.33312</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 10 ★</p><p><b>Authors:</b> Yunfei Wang, ..., Alexey V. Gorshkov, Junyu Liu</p><p><b>arXiv ID:</b> 2611.33312 (<a href="https://arxiv.org/abs/2611.33312">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33312">scirate</a>)</p><p><b>Abstract:</b></p><p>Continuous global symmetries can obstruct logarithmic-depth symmetric unitary kk-designs and pseudorandom unitaries (PRUs) through long-range correlations. We ask whether gauge symmetries impose analogous limitations. For U(1)\mathrm{U}(1) lattice gauge theories, we identify a randomization scale cc, the minimum patch size needed for matter to screen every allowed boundary-flux mismatch, and a diffusive scale governing boundary-flux correlations. Glued circuits built from gauge-symmetric unitaries with subdiffusive support are efficiently distinguishable from gauge-symmetric Haar-random unitaries, whereas local controlled designs can be glued into global approximate designs when overlaps exceed the diffusive scale multiplied by a logarithmic factor. Our analysis suggests incomplete screening limits design guarantees to constant order, whereas strictly locally random systems with complete local screening (c=1c=1) admit a local tensor-product description, permitting superpolynomial design orders and logarithmic-depth designs and PRUs. We construct a toy model of charged black-hole evaporation in which insufficient screening makes uninterrupted complete discharge exponentially unlikely in cc, whereas strict local randomization removes this screening obstruction. This motivates a quantum-information analogue of the weak gravity conjecture, requiring the available charged spectrum to support complete local screening in addition to superextremality. We conjecture that this condition allows gauge-symmetric systems to scramble as rapidly as unconstrained ones and support this by constructing logarithmic-depth approximate strong designs and strong PRUs.</p></p><p></p><p>Yunfei Wang, ..., Alexey V. Gorshkov, Junyu Liu</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 10 ★</p><p><b>Authors:</b> Yunfei Wang, ..., Alexey V. Gorshkov, Junyu Liu</p><p><b>arXiv ID:</b> 2611.33312 (<a href="https://arxiv.org/abs/2611.33312">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33312">scirate</a>)</p><p><b>Abstract:</b></p><p>Continuous global symmetries can obstruct logarithmic-depth symmetric unitary kkk-designs and pseudorandom unitaries (PRUs) through long-range correlations. We ask whether gauge symmetries impose analogous limitations. For U(1)U(1)\mathrm{U}(1) lattice gauge theories, we identify a randomization scale ccc, the minimum patch size needed for matter to screen every allowed boundary-flux mismatch, and a diffusive scale governing boundary-flux correlations. Glued circuits built from gauge-symmetric unitaries with subdiffusive support are efficiently distinguishable from gauge-symmetric Haar-random unitaries, whereas local controlled designs can be glued into global approximate designs when overlaps exceed the diffusive scale multiplied by a logarithmic factor. Our analysis suggests incomplete screening limits design guarantees to constant order, whereas strictly locally random systems with complete local screening (c=1c=1c=1) admit a local tensor-product description, permitting superpolynomial design orders and logarithmic-depth designs and PRUs. We construct a toy model of charged black-hole evaporation in which insufficient screening makes uninterrupted complete discharge exponentially unlikely in ccc, whereas strict local randomization removes this screening obstruction. This motivates a quantum-information analogue of the weak gravity conjecture, requiring the available charged spectrum to support complete local screening in addition to superextremality. We conjecture that this condition allows gauge-symmetric systems to scramble as rapidly as unconstrained ones and support this by constructing logarithmic-depth approximate strong designs and strong PRUs.</p></p><p></p><p>Yunfei Wang, ..., Alexey V. Gorshkov, Junyu Liu</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34401</guid>
-<pubDate>Sat, 28 Nov 2026 16:46:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:46:24 GMT</pubDate>
 <title>[9★] Planckian bounds on thermalization times of strongly coupled open quantum systems</title>
 <author>Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet</author>
 <link>https://arxiv.org/abs/2611.34401</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 9 ★</p><p><b>Authors:</b> Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet</p><p><b>arXiv ID:</b> 2611.34401 (<a href="https://arxiv.org/abs/2611.34401">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34401">scirate</a>)</p><p><b>Abstract:</b></p><p>We consider whether the thermalization of strongly coupled open quantum systems, whose equilibrium state is the mean-force Gibbs (MFG) state, is constrained by a fundamental Planckian time scale, ℏ/kBT\hbar/k_B T. By requiring that the same process thermalizes a family of nearby system Hamiltonians, we obtain a lower bound on the thermalization time, irrespective of the specific system-bath dynamics. The bound depends only on the distinguishability of the corresponding MFG states, and can therefore be computed from equilibrium properties alone. In its simplest form, it requires only a static susceptibility and an equilibrium variance of a system observable. We characterize this bound from weak to strong coupling in exactly solvable fermionic models, in the spin-boson model, and in a spin coupled to a two-dimensional Heisenberg antiferromagnet. These models show that strong coupling can lift the Planckian constraint when the MFG state retains little information about the system Hamiltonian, while preserving it when that information is carried by system observables with substantial equilibrium fluctuations at frequencies below kBT/ℏk_B T/\hbar. The bound is complementary to open-system speed limits, since it constrains the acquisition of information rather than the preparation of the target, and can remain informative at strong coupling even when the latter become trivial.</p></p><p></p><p>Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 9 ★</p><p><b>Authors:</b> Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet</p><p><b>arXiv ID:</b> 2611.34401 (<a href="https://arxiv.org/abs/2611.34401">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34401">scirate</a>)</p><p><b>Abstract:</b></p><p>We consider whether the thermalization of strongly coupled open quantum systems, whose equilibrium state is the mean-force Gibbs (MFG) state, is constrained by a fundamental Planckian time scale, ℏ/kBTℏ/kBT\hbar/k_B T. By requiring that the same process thermalizes a family of nearby system Hamiltonians, we obtain a lower bound on the thermalization time, irrespective of the specific system-bath dynamics. The bound depends only on the distinguishability of the corresponding MFG states, and can therefore be computed from equilibrium properties alone. In its simplest form, it requires only a static susceptibility and an equilibrium variance of a system observable. We characterize this bound from weak to strong coupling in exactly solvable fermionic models, in the spin-boson model, and in a spin coupled to a two-dimensional Heisenberg antiferromagnet. These models show that strong coupling can lift the Planckian constraint when the MFG state retains little information about the system Hamiltonian, while preserving it when that information is carried by system observables with substantial equilibrium fluctuations at frequencies below kBT/ℏkBT/ℏk_B T/\hbar. The bound is complementary to open-system speed limits, since it constrains the acquisition of information rather than the preparation of the target, and can remain informative at strong coupling even when the latter become trivial.</p></p><p></p><p>Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34803</guid>
-<pubDate>Sat, 28 Nov 2026 16:45:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:45:24 GMT</pubDate>
 <title>[8★] AC0⊈BQAC0/qpoly\mathsf{AC}^0 \not\subseteq \mathsf{BQAC}^0/\mathsf{qpoly} via Sublinear-Degree Pauli Approximation</title>
 <author>Xiaoming Sun, Jingheng Wang</author>
 <link>https://arxiv.org/abs/2611.34803</link>
@@ -142,7 +142,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33955</guid>
-<pubDate>Sat, 28 Nov 2026 16:44:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:44:24 GMT</pubDate>
 <title>[8★] Gaussian Is All You Need: Renyi Optimizers and Optical Channel Simulation</title>
 <author>Yuan Gao, Gerardo Adesso</author>
 <link>https://arxiv.org/abs/2611.33955</link>
@@ -150,7 +150,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34235</guid>
-<pubDate>Sat, 28 Nov 2026 16:43:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:43:24 GMT</pubDate>
 <title>[7★] Ancilla-Assisted Accelerated Readout of Transmon Qubits</title>
 <author>Christopher Corlett, Noah Linden, Paul Skrzypczyk</author>
 <link>https://arxiv.org/abs/2611.34235</link>
@@ -158,7 +158,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34891</guid>
-<pubDate>Sat, 28 Nov 2026 16:42:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:42:24 GMT</pubDate>
 <title>[5★] Neural Network Decoders For Qubit Loss</title>
 <author>J. Wilson Staples, ..., Yihe Dong, Jeff D. Thompson</author>
 <link>https://arxiv.org/abs/2611.34891</link>
@@ -166,15 +166,23 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33299</guid>
-<pubDate>Sat, 28 Nov 2026 16:41:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:41:24 GMT</pubDate>
 <title>[5★] Quditology: harnessing many levels for quantum information processing</title>
 <author>Abhijit Chakraborty, ..., Barry C. Sanders, Christine A. Muschik</author>
 <link>https://arxiv.org/abs/2611.33299</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 5 ★</p><p><b>Authors:</b> Abhijit Chakraborty, ..., Barry C. Sanders, Christine A. Muschik</p><p><b>arXiv ID:</b> 2611.33299 (<a href="https://arxiv.org/abs/2611.33299">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.33299">scirate</a>)</p><p><b>Abstract:</b></p><p>Quantum computing offers the prospect of surpassing classical computation on certain tasks by leveraging quantum coherence and entanglement. However, a significant gap remains between current quantum hardware and the requirements to transcend what classical computers can achieve, with decoherence limiting the capacity of storing quantum information and the number of logical steps that can be executed reliably. In the long term, fault tolerance bridges this gap, but simply changing the numerical base from binary to higher base d is a viable way to &#x27;squeeze more juice&#x27;---get more quantum information processing---from a quantum computer of given size. Additionally, for quantum simulations, qudits offer a natural encoding scheme for high-dimensional physical degrees of freedom. Here, we review recent experimental progress in high-fidelity preparation, control, and measurement of qudits across various platforms such as trapped ions, superconducting circuits, solid-state nuclear spins, photonic systems, and neutral atoms. We highlight early demonstrations of qudit-based quantum simulation, computation and error suppression enabled by these developments, heralding the transition of qudits from conceptual constructs to viable building blocks for quantum technologies. Finally, we outline key challenges and potential future directions for scalable qudit quantum information processing.</p></p><p></p><p>Abhijit Chakraborty, ..., Barry C. Sanders, Christine A. Muschik</p><p></p>]]></content:encoded>
 </item>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2611.34040</guid>
+<pubDate>Sun, 29 Nov 2026 16:40:24 GMT</pubDate>
+<title>[4★] Minimal input dimension for superactivation of one-shot zero-error quantum capacity</title>
+<author>Andrei Shcherbakov</author>
+<link>https://arxiv.org/abs/2611.34040</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 4 ★</p><p><b>Authors:</b> Andrei Shcherbakov</p><p><b>arXiv ID:</b> 2611.34040 (<a href="https://arxiv.org/abs/2611.34040">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34040">scirate</a>)</p><p><b>Abstract:</b></p><p>The one-shot zero-error quantum capacity ¯Q0\overline{Q}_0 is studied within the framework of noncommutative graphs of quantum channels. The additivity of ¯Q0\overline{Q}_0 is proved for an arbitrary finite collection of channels with two-dimensional input spaces. An explicit pair of noncommutative graphs S,T⊂M3S,T\subset M_3 exhibiting superactivation of the one-shot zero-error quantum capacity is also constructed. Together, these results establish that the minimum input dimension for such superactivation is 33.</p></p><p></p><p>Andrei Shcherbakov</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34792</guid>
-<pubDate>Sat, 28 Nov 2026 16:40:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:39:24 GMT</pubDate>
 <title>[3★] Monotone Crossing Lattices for Exact Binary Optimization Encodings on Rydberg Arrays</title>
 <author>Liyin Hu, ..., Jialin Zhang, Xiaoming Sun</author>
 <link>https://arxiv.org/abs/2611.34792</link>
@@ -182,7 +190,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34668</guid>
-<pubDate>Sat, 28 Nov 2026 16:39:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:38:24 GMT</pubDate>
 <title>[3★] Magic Moments: An Operational Approach of Certifying Nonstabilizerness from Few Copies</title>
 <author>Kunal Sharma, ..., Bivas Mallick, Ananda G. Maity</author>
 <link>https://arxiv.org/abs/2611.34668</link>
@@ -190,23 +198,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34554</guid>
-<pubDate>Sat, 28 Nov 2026 16:38:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:37:24 GMT</pubDate>
 <title>[3★] Why do single photons produce interference fringes? The phase of a mode and the phase of a state</title>
 <author>Andrea Aiello</author>
 <link>https://arxiv.org/abs/2611.34554</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Andrea Aiello</p><p><b>arXiv ID:</b> 2611.34554 (<a href="https://arxiv.org/abs/2611.34554">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34554">scirate</a>)</p><p><b>Abstract:</b></p><p>If the phase of a photon-number state is completely undetermined, how can single photons, sent one at a time through a two-slit apparatus, build up interference fringes? These lecture notes answer this question from first principles. Starting from Maxwell&#x27;s equations, we expand the field in vector modes, quantize it, and introduce the quantity measured by a photodetector. We then show that the word ``phase&#x27;&#x27; refers to two different things: the phase of a mode, fixed by the optical setup, and the phase of the quantum state that excites the mode. Only the first determines the fringes. All calculations are given in full, and problems with solutions are included.</p></p><p></p><p>Andrea Aiello</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2611.34040</guid>
-<pubDate>Sat, 28 Nov 2026 16:37:32 GMT</pubDate>
-<title>[3★] Minimal input dimension for superactivation of one-shot zero-error quantum capacity</title>
-<author>Andrei Shcherbakov</author>
-<link>https://arxiv.org/abs/2611.34040</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Andrei Shcherbakov</p><p><b>arXiv ID:</b> 2611.34040 (<a href="https://arxiv.org/abs/2611.34040">arxiv.org</a> | <a href="https://scirate.com/arxiv/2611.34040">scirate</a>)</p><p><b>Abstract:</b></p><p>The one-shot zero-error quantum capacity ¯Q0\overline{Q}_0 is studied within the framework of noncommutative graphs of quantum channels. The additivity of ¯Q0\overline{Q}_0 is proved for an arbitrary finite collection of channels with two-dimensional input spaces. An explicit pair of noncommutative graphs S,T⊂M3S,T\subset M_3 exhibiting superactivation of the one-shot zero-error quantum capacity is also constructed. Together, these results establish that the minimum input dimension for such superactivation is 33.</p></p><p></p><p>Andrei Shcherbakov</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33461</guid>
-<pubDate>Sat, 28 Nov 2026 16:36:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:36:24 GMT</pubDate>
 <title>[3★] NISQ Preparation of Conditional Thermal States for Precision Thermometry</title>
 <author>Emery Doucet, ..., Sebastian Deffner, Akira Sone</author>
 <link>https://arxiv.org/abs/2611.33461</link>
@@ -214,7 +214,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34865</guid>
-<pubDate>Sat, 28 Nov 2026 16:35:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:35:24 GMT</pubDate>
 <title>[2★] State convertibility in quantum-state texture from a general form of free operations</title>
 <author>Jose Alfredo de Leon</author>
 <link>https://arxiv.org/abs/2611.34865</link>
@@ -222,7 +222,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34788</guid>
-<pubDate>Sat, 28 Nov 2026 16:34:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:34:24 GMT</pubDate>
 <title>[2★] Rugosity as a measurement-induced relative entropy</title>
 <author>Lucas Chibebe Céleri, Diogo de Oliveira Soares-Pinto</author>
 <link>https://arxiv.org/abs/2611.34788</link>
@@ -230,7 +230,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34715</guid>
-<pubDate>Sat, 28 Nov 2026 16:33:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:33:24 GMT</pubDate>
 <title>[2★] Rényi multi-entropy from Riemann surfaces</title>
 <author>Kenya Tasuki</author>
 <link>https://arxiv.org/abs/2611.34715</link>
@@ -238,7 +238,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33472</guid>
-<pubDate>Sat, 28 Nov 2026 16:32:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:32:24 GMT</pubDate>
 <title>[2★] Optimal Controlled Quantum Instrument for Monitored Many-Body Dynamics</title>
 <author>Jimin Li</author>
 <link>https://arxiv.org/abs/2611.33472</link>
@@ -246,7 +246,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33438</guid>
-<pubDate>Sat, 28 Nov 2026 16:31:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:31:24 GMT</pubDate>
 <title>[2★] Estimating the Trotter error via phase analysis</title>
 <author>Maxime Dion, Benjamin D'Anjou</author>
 <link>https://arxiv.org/abs/2611.33438</link>
@@ -254,7 +254,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34922</guid>
-<pubDate>Sat, 28 Nov 2026 16:30:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:30:24 GMT</pubDate>
 <title>[1★] Vacuum correlation measures as CFT partition functions</title>
 <author>Hewei Frederic Jia</author>
 <link>https://arxiv.org/abs/2611.34922</link>
@@ -262,7 +262,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34916</guid>
-<pubDate>Sat, 28 Nov 2026 16:29:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:29:24 GMT</pubDate>
 <title>[1★] Complementary mechanisms of critical quantum metrology</title>
 <author>Nikita Leppenen, Shaked Levy, Ephraim Shahmoon</author>
 <link>https://arxiv.org/abs/2611.34916</link>
@@ -270,7 +270,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34883</guid>
-<pubDate>Sat, 28 Nov 2026 16:28:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:28:24 GMT</pubDate>
 <title>[1★] Transition Path Sampling for Rare Events in Non-Markovian Open Quantum Systems</title>
 <author>Ritesh Pant, ..., Tarun Gera, Doran I. G. B. Raccah</author>
 <link>https://arxiv.org/abs/2611.34883</link>
@@ -278,7 +278,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34742</guid>
-<pubDate>Sat, 28 Nov 2026 16:27:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:27:24 GMT</pubDate>
 <title>[1★] Sharp Transitions of Copy Complexity in Local Certification of Typical Pure States</title>
 <author>Yimeng Cao, Ge Bai</author>
 <link>https://arxiv.org/abs/2611.34742</link>
@@ -286,7 +286,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34433</guid>
-<pubDate>Sat, 28 Nov 2026 16:26:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:26:24 GMT</pubDate>
 <title>[1★] Experimental characterisation of compilation-dependent Grover--Rudolph probability distribution loading on a three-qubit NMR processor</title>
 <author>Antonio Falcó, ..., Juan-Carlos Latorre, Yuefeng Lin</author>
 <link>https://arxiv.org/abs/2611.34433</link>
@@ -294,7 +294,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34321</guid>
-<pubDate>Sat, 28 Nov 2026 16:25:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:25:24 GMT</pubDate>
 <title>[1★] On the performance of nanoscale detection methods in NV-center spectroscopy</title>
 <author>Koushik Paul, Pol Alsina-Bolívar, Jorge Casanova</author>
 <link>https://arxiv.org/abs/2611.34321</link>
@@ -302,7 +302,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34135</guid>
-<pubDate>Sat, 28 Nov 2026 16:24:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:24:24 GMT</pubDate>
 <title>[1★] Real-Time Cryo-CMOS Photon-Number Readout from a Single SNSPD</title>
 <author>Niklas Lamberty, ..., Martin J. Stevens, Tim J. Bartley</author>
 <link>https://arxiv.org/abs/2611.34135</link>
@@ -310,7 +310,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33854</guid>
-<pubDate>Sat, 28 Nov 2026 16:23:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:23:24 GMT</pubDate>
 <title>[1★] Reproducible distributions of energy-relaxation times in superconducting qubits from broadband SWAP spectroscopy</title>
 <author>Joaquin Minguzzi, ..., Matthew H. Matheny, Loren J. Swenson</author>
 <link>https://arxiv.org/abs/2611.33854</link>
@@ -318,7 +318,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33744</guid>
-<pubDate>Sat, 28 Nov 2026 16:22:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:22:24 GMT</pubDate>
 <title>[1★] Late-time OTOCs in Toda conformal field theory</title>
 <author>Giwan Kim, Masahito Yamazaki</author>
 <link>https://arxiv.org/abs/2611.33744</link>
@@ -326,7 +326,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33559</guid>
-<pubDate>Sat, 28 Nov 2026 16:21:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:21:24 GMT</pubDate>
 <title>[1★] Robust Certification of Non-projective Qubit Measurements without Inputs</title>
 <author>Sumit Rout, Paweł Horodecki, Some Sankar Bhattacharya</author>
 <link>https://arxiv.org/abs/2611.33559</link>
@@ -334,7 +334,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33340</guid>
-<pubDate>Sat, 28 Nov 2026 16:20:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:20:24 GMT</pubDate>
 <title>[1★] Quantum Copy Complexity of Testing Monotonicity and Other Properties</title>
 <author>Preksha Naik</author>
 <link>https://arxiv.org/abs/2611.33340</link>
@@ -342,7 +342,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33274</guid>
-<pubDate>Sat, 28 Nov 2026 16:19:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:19:24 GMT</pubDate>
 <title>[1★] Theory of Anomalous Diffusion and Superdiffusion in Integrable Spin Chains</title>
 <author>Jitendra Kethepalli, Andrew Urilyon, Jacopo De Nardis</author>
 <link>https://arxiv.org/abs/2611.33274</link>
@@ -350,7 +350,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34909</guid>
-<pubDate>Sat, 28 Nov 2026 16:18:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:18:24 GMT</pubDate>
 <title>[0★] The thermodynamic budget of objectivity</title>
 <author>Wonyong Chung</author>
 <link>https://arxiv.org/abs/2611.34909</link>
@@ -358,7 +358,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34895</guid>
-<pubDate>Sat, 28 Nov 2026 16:17:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:17:24 GMT</pubDate>
 <title>[0★] Schrödinger's Legacy: The Wave Function and Quantum Reality</title>
 <author>Davide Romano, Massimiliano Badino</author>
 <link>https://arxiv.org/abs/2611.34895</link>
@@ -366,7 +366,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34874</guid>
-<pubDate>Sat, 28 Nov 2026 16:16:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:16:24 GMT</pubDate>
 <title>[0★] Exact monogamy of steering and remote Wigner negativity for multimode Gaussian nodes</title>
 <author>Sudip Chakrabarty</author>
 <link>https://arxiv.org/abs/2611.34874</link>
@@ -374,7 +374,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34853</guid>
-<pubDate>Sat, 28 Nov 2026 16:15:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:15:24 GMT</pubDate>
 <title>[0★] Monotonic probes of asymmetry and robustness of the quantum Mpemba effect</title>
 <author>Riccardo Travaglino, Michele Mazzoni, Pasquale Calabrese</author>
 <link>https://arxiv.org/abs/2611.34853</link>
@@ -382,7 +382,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34768</guid>
-<pubDate>Sat, 28 Nov 2026 16:14:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:14:24 GMT</pubDate>
 <title>[0★] The integrable Lie-Trotter-Suzuki decomposition for nonlinear dynamics: Efficient Hamiltonian simulation of the Stepanoff flow</title>
 <author>Ilon Joseph, ..., Joanna Slawinska, Dimitrios Giannakis</author>
 <link>https://arxiv.org/abs/2611.34768</link>
@@ -390,7 +390,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34755</guid>
-<pubDate>Sat, 28 Nov 2026 16:13:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:13:24 GMT</pubDate>
 <title>[0★] Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks</title>
 <author>Leyan Lyu, Shabnam Jabeen</author>
 <link>https://arxiv.org/abs/2611.34755</link>
@@ -398,7 +398,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34701</guid>
-<pubDate>Sat, 28 Nov 2026 16:12:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:12:24 GMT</pubDate>
 <title>[0★] Direct generation of N00N states with layered semiconductors</title>
 <author>Josip Bajo, ..., Philip Walther, Lee A. Rozema</author>
 <link>https://arxiv.org/abs/2611.34701</link>
@@ -406,7 +406,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34683</guid>
-<pubDate>Sat, 28 Nov 2026 16:11:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:11:24 GMT</pubDate>
 <title>[0★] Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2</title>
 <author>Filipe Martins Vono, Valéria Gonzaga Santos, André Oliveira Naufel de Toledo</author>
 <link>https://arxiv.org/abs/2611.34683</link>
@@ -414,7 +414,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34682</guid>
-<pubDate>Sat, 28 Nov 2026 16:10:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:10:24 GMT</pubDate>
 <title>[0★] Slow mixing of Gibbs sampling for the quantum Curie-Weiss model</title>
 <author>Xiaoyang Huang</author>
 <link>https://arxiv.org/abs/2611.34682</link>
@@ -422,7 +422,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34636</guid>
-<pubDate>Sat, 28 Nov 2026 16:09:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:09:24 GMT</pubDate>
 <title>[0★] Data-enhanced self-learning projective quantum Monte Carlo with Rydberg-atom measurements</title>
 <author>Vichayuth Imchitr, ..., Sebastiano Pilati, Estelle Maeva Inack</author>
 <link>https://arxiv.org/abs/2611.34636</link>
@@ -430,7 +430,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34634</guid>
-<pubDate>Sat, 28 Nov 2026 16:08:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:08:24 GMT</pubDate>
 <title>[0★] LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search</title>
 <author>Maria Ilektra Plakitsi, Sebastian Feld, Akash Kundu</author>
 <link>https://arxiv.org/abs/2611.34634</link>
@@ -438,7 +438,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34520</guid>
-<pubDate>Sat, 28 Nov 2026 16:07:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:07:24 GMT</pubDate>
 <title>[0★] Dynamics of a Charged Particle on a Conformal Helicoidal Surface</title>
 <author>Hassan Hassanabadi, Abdullah Guvendi, Georg Junker</author>
 <link>https://arxiv.org/abs/2611.34520</link>
@@ -446,7 +446,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34486</guid>
-<pubDate>Sat, 28 Nov 2026 16:06:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:06:24 GMT</pubDate>
 <title>[0★] Resource theory of pi-ordered imaginarity and its resource quantifiers</title>
 <author>Yanjun Chu, ..., Chenyang Cui, Shao-Ming Fei</author>
 <link>https://arxiv.org/abs/2611.34486</link>
@@ -454,7 +454,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34475</guid>
-<pubDate>Sat, 28 Nov 2026 16:05:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:05:24 GMT</pubDate>
 <title>[0★] Conditional multiparameter thermometry with neutrino oscillations: MSW energy diversity and a plasma-noise benchmark</title>
 <author>Jilali Loulijat, ..., Mohamed Gouighri, Berihu Teklu</author>
 <link>https://arxiv.org/abs/2611.34475</link>
@@ -462,7 +462,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34474</guid>
-<pubDate>Sat, 28 Nov 2026 16:04:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:04:24 GMT</pubDate>
 <title>[0★] Noise threshold for learning with quantum memory</title>
 <author>Miaojiang Chen, ..., Ahmed Farouk, H. Herbert Song</author>
 <link>https://arxiv.org/abs/2611.34474</link>
@@ -470,7 +470,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34448</guid>
-<pubDate>Sat, 28 Nov 2026 16:03:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:03:24 GMT</pubDate>
 <title>[0★] Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields</title>
 <author>Long Du, Yong-Long Wang</author>
 <link>https://arxiv.org/abs/2611.34448</link>
@@ -478,7 +478,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34429</guid>
-<pubDate>Sat, 28 Nov 2026 16:02:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:02:24 GMT</pubDate>
 <title>[0★] Native higher-order optimization with entropy quantum computing</title>
 <author>Narendra N. Hegade, ..., Bahman Qawami, Wesley Dyk</author>
 <link>https://arxiv.org/abs/2611.34429</link>
@@ -486,7 +486,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34345</guid>
-<pubDate>Sat, 28 Nov 2026 16:01:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:01:24 GMT</pubDate>
 <title>[0★] Intrinsically nonlinear nanomechanical resonator toward the single-phonon Kerr regime</title>
 <author>S. Klingel, ..., T. Cubaynes, W. Wernsdorfer</author>
 <link>https://arxiv.org/abs/2611.34345</link>
@@ -494,7 +494,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34343</guid>
-<pubDate>Sat, 28 Nov 2026 16:00:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 16:00:24 GMT</pubDate>
 <title>[0★] Squeezing-preserving coherent control in Fourier-shaped optical lattices</title>
 <author>Ko-Wei Cheng, Wui Seng Leong, Shau-Yu Lan</author>
 <link>https://arxiv.org/abs/2611.34343</link>
@@ -502,7 +502,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34313</guid>
-<pubDate>Sat, 28 Nov 2026 15:59:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:59:24 GMT</pubDate>
 <title>[0★] Cross-chip transfer in quantum photonic neural networks</title>
 <author>Iqra Bashir, ..., Qi Qin, Keren Li</author>
 <link>https://arxiv.org/abs/2611.34313</link>
@@ -510,7 +510,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34301</guid>
-<pubDate>Sat, 28 Nov 2026 15:58:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:58:24 GMT</pubDate>
 <title>[0★] The transverse spin-gradient approximation in noncollinear spin density functional theory</title>
 <author>Mihály A. Csirik</author>
 <link>https://arxiv.org/abs/2611.34301</link>
@@ -518,7 +518,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34291</guid>
-<pubDate>Sat, 28 Nov 2026 15:57:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:57:24 GMT</pubDate>
 <title>[0★] Search-for-Gradient: Search-Based Restarts for Optimisation in Structured Flat Landscapes of Variational Quantum Algorithms</title>
 <author>Subham Das, ..., Giuseppe Sergioli, Roberto Giuntini</author>
 <link>https://arxiv.org/abs/2611.34291</link>
@@ -526,7 +526,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34266</guid>
-<pubDate>Sat, 28 Nov 2026 15:56:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:56:24 GMT</pubDate>
 <title>[0★] Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation</title>
 <author>Norifumi Matsumoto, ..., Kazunori Maruyama, Hirotaka Oshima</author>
 <link>https://arxiv.org/abs/2611.34266</link>
@@ -534,7 +534,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34217</guid>
-<pubDate>Sat, 28 Nov 2026 15:55:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:55:24 GMT</pubDate>
 <title>[0★] Geometry, masking and selection in Differential Evolution and SOMA on quantum state manifolds</title>
 <author>Vojtěch Novák, Ivan Zelinka</author>
 <link>https://arxiv.org/abs/2611.34217</link>
@@ -542,7 +542,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34195</guid>
-<pubDate>Sat, 28 Nov 2026 15:54:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:54:24 GMT</pubDate>
 <title>[0★] Scaling laws for quantum reflection of hydrogen isotopes on silicon</title>
 <author>Romain Guérout, Serge Reynaud</author>
 <link>https://arxiv.org/abs/2611.34195</link>
@@ -550,7 +550,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34170</guid>
-<pubDate>Sat, 28 Nov 2026 15:53:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:53:24 GMT</pubDate>
 <title>[0★] Beyond-quantum correlations for single system in pseudo-quantum model</title>
 <author>Vishnu Purushothaman, ..., Rohit Sarma Sarkar, A.K. Pan</author>
 <link>https://arxiv.org/abs/2611.34170</link>
@@ -558,7 +558,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34168</guid>
-<pubDate>Sat, 28 Nov 2026 15:52:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:52:24 GMT</pubDate>
 <title>[0★] Coefficient-Range Mitigation on an 8-Bit Coherent Ising Machine</title>
 <author>Manuel Radons, ..., Hiroki Takesue, Andreas Wilke</author>
 <link>https://arxiv.org/abs/2611.34168</link>
@@ -566,7 +566,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34066</guid>
-<pubDate>Sat, 28 Nov 2026 15:51:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:51:24 GMT</pubDate>
 <title>[0★] A Path Integral Method with Far-Field Expansion for Open Quantum Dynamics</title>
 <author>Zhenning Cai</author>
 <link>https://arxiv.org/abs/2611.34066</link>
@@ -574,7 +574,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34060</guid>
-<pubDate>Sat, 28 Nov 2026 15:50:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:50:24 GMT</pubDate>
 <title>[0★] Prethermalization of entanglement entropy in the mixed-field Ising model</title>
 <author>Miguel Gonzalez, ..., Barbara Dietz, Sergej Flach</author>
 <link>https://arxiv.org/abs/2611.34060</link>
@@ -582,7 +582,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34029</guid>
-<pubDate>Sat, 28 Nov 2026 15:49:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:49:24 GMT</pubDate>
 <title>[0★] Quantum Advantage in Privacy-Preserving Hypothesis Testing via Entanglement-Assisted Classical Communication</title>
 <author>Ji-Ho Jung, Seung-Hyun Nam, Si-Hyeon Lee</author>
 <link>https://arxiv.org/abs/2611.34029</link>
@@ -590,7 +590,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.34004</guid>
-<pubDate>Sat, 28 Nov 2026 15:48:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:48:24 GMT</pubDate>
 <title>[0★] Discrete truncated Wigner approximation of the quantum phase transition in the transverse-field Ising model</title>
 <author>Tuan-Vu Truong, Hoang-Long Nguyen</author>
 <link>https://arxiv.org/abs/2611.34004</link>
@@ -598,7 +598,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33987</guid>
-<pubDate>Sat, 28 Nov 2026 15:47:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:47:24 GMT</pubDate>
 <title>[0★] Unified preparation of exact and asymptotic quantum many-body scars from Dicke states</title>
 <author>Yuki Asari, Masaya Kunimi, Tetsuro Nikuni</author>
 <link>https://arxiv.org/abs/2611.33987</link>
@@ -606,7 +606,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33979</guid>
-<pubDate>Sat, 28 Nov 2026 15:46:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:46:24 GMT</pubDate>
 <title>[0★] Coherent quantum-circuit simulation of Mueller dipole branching at small xx: multiplicity fluctuations and DIS phenomenology</title>
 <author>Wei Kou, Xurong Chen</author>
 <link>https://arxiv.org/abs/2611.33979</link>
@@ -614,7 +614,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33942</guid>
-<pubDate>Sat, 28 Nov 2026 15:45:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:45:24 GMT</pubDate>
 <title>[0★] Empirical De-Quantization and Norm-Controlled Spectral Audit of Quantum Cognition Machine Learning in an Emerging Equity Market</title>
 <author>Pavel Chuklanov</author>
 <link>https://arxiv.org/abs/2611.33942</link>
@@ -622,7 +622,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33936</guid>
-<pubDate>Sat, 28 Nov 2026 15:44:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:44:24 GMT</pubDate>
 <title>[0★] Phonon-Aware Electron-to-Nuclear Spin Quantum Memory in NV Centers</title>
 <author>Manjith Baby Sarojam Chellam</author>
 <link>https://arxiv.org/abs/2611.33936</link>
@@ -630,7 +630,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33888</guid>
-<pubDate>Sat, 28 Nov 2026 15:43:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:43:24 GMT</pubDate>
 <title>[0★] Decoherent Histories from Local Spectral Dephasing in Quantum Many-Body Systems</title>
 <author>Jie Gu</author>
 <link>https://arxiv.org/abs/2611.33888</link>
@@ -638,7 +638,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33883</guid>
-<pubDate>Sat, 28 Nov 2026 15:42:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:42:24 GMT</pubDate>
 <title>[0★] TyxonQ: A Workflow Layer for Quantum Computing in Chemistry</title>
 <author>Xiaoran Li, ..., Zhengquan Pan, Kangyu Zheng</author>
 <link>https://arxiv.org/abs/2611.33883</link>
@@ -646,7 +646,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33864</guid>
-<pubDate>Sat, 28 Nov 2026 15:41:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:41:24 GMT</pubDate>
 <title>[0★] How Many Autonomous Encoded Qubits Force an Isotropic Noise Response?</title>
 <author>Xu Chen, Xue Ma</author>
 <link>https://arxiv.org/abs/2611.33864</link>
@@ -654,7 +654,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33853</guid>
-<pubDate>Sat, 28 Nov 2026 15:40:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:40:24 GMT</pubDate>
 <title>[0★] Efficient Quantum Algorithm for the Generalised Geography Game</title>
 <author>Mriganka Sandilya, Shibdas Roy</author>
 <link>https://arxiv.org/abs/2611.33853</link>
@@ -662,7 +662,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33852</guid>
-<pubDate>Sat, 28 Nov 2026 15:39:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:39:24 GMT</pubDate>
 <title>[0★] A bright source of high-dimensional spatially entangled photon pairs based on beam-like Type-II SPDC</title>
 <author>Ming Zhang, ..., Xi-Lin Wang, Hui-Tian Wang</author>
 <link>https://arxiv.org/abs/2611.33852</link>
@@ -670,7 +670,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33806</guid>
-<pubDate>Sat, 28 Nov 2026 15:38:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:38:24 GMT</pubDate>
 <title>[0★] QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference</title>
 <author>Yixiong Chen</author>
 <link>https://arxiv.org/abs/2611.33806</link>
@@ -678,7 +678,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33776</guid>
-<pubDate>Sat, 28 Nov 2026 15:37:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:37:24 GMT</pubDate>
 <title>[0★] Structure theorem for quantum limit cycle attractors: A geometric path-integral approach</title>
 <author>Nana Siddhartha</author>
 <link>https://arxiv.org/abs/2611.33776</link>
@@ -686,7 +686,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33729</guid>
-<pubDate>Sat, 28 Nov 2026 15:36:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:36:24 GMT</pubDate>
 <title>[0★] When Malus' Law Meets the Wigner-Bell Inequality: Violation by Nonseparable Classical Light</title>
 <author>Xiao-Feng Qian</author>
 <link>https://arxiv.org/abs/2611.33729</link>
@@ -694,7 +694,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33723</guid>
-<pubDate>Sat, 28 Nov 2026 15:35:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:35:24 GMT</pubDate>
 <title>[0★] Superconductivity from the Berry connection from many-electron wave functions: U(1)U(1) gauge fluctuation, gauge invariance, and superconductivity</title>
 <author>Hiroyasu Koizumi</author>
 <link>https://arxiv.org/abs/2611.33723</link>
@@ -702,7 +702,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33704</guid>
-<pubDate>Sat, 28 Nov 2026 15:34:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:34:24 GMT</pubDate>
 <title>[0★] On-Demand Tailoring of High-Dimensional Orbital Angular Momentum States via a Phase-Only Hologram</title>
 <author>Hao Sheng, ..., Xi-Lin Wang, Hui-Tian Wang</author>
 <link>https://arxiv.org/abs/2611.33704</link>
@@ -710,7 +710,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33699</guid>
-<pubDate>Sat, 28 Nov 2026 15:33:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:33:24 GMT</pubDate>
 <title>[0★] Dimensional crossover to a slow disordered spin bath below the mean spin spacing</title>
 <author>Chikara Shinei</author>
 <link>https://arxiv.org/abs/2611.33699</link>
@@ -718,7 +718,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33665</guid>
-<pubDate>Sat, 28 Nov 2026 15:32:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:32:24 GMT</pubDate>
 <title>[0★] Amatlas: A 2D Array Architecture for Union-Find Decoding Without Global Coordination</title>
 <author>Takuya Kasamura, ..., Hidetsugu Irie, Junichiro Kadomoto</author>
 <link>https://arxiv.org/abs/2611.33665</link>
@@ -726,7 +726,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33642</guid>
-<pubDate>Sat, 28 Nov 2026 15:31:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:31:24 GMT</pubDate>
 <title>[0★] High-Dimensional Single-Photon Frequency Conversion for Orbital Angular Momentum Comb State</title>
 <author>Sheng-Qiang Jia, ..., Xi-Lin Wang, Hui-Tian Wang</author>
 <link>https://arxiv.org/abs/2611.33642</link>
@@ -734,7 +734,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33590</guid>
-<pubDate>Sat, 28 Nov 2026 15:30:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:30:24 GMT</pubDate>
 <title>[0★] A scalable dense silicon qubit architecture with logical operations</title>
 <author>Masahiro Tadokoro, Tetsuo Kodera</author>
 <link>https://arxiv.org/abs/2611.33590</link>
@@ -742,7 +742,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33481</guid>
-<pubDate>Sat, 28 Nov 2026 15:29:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:29:24 GMT</pubDate>
 <title>[0★] Infrared-absorption magnetometry in a diamond nanocavity: demonstration and limits at the nanoscale</title>
 <author>Nicholas J. Sorensen, ..., Christoph Simon, Paul E. Barclay</author>
 <link>https://arxiv.org/abs/2611.33481</link>
@@ -750,7 +750,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33454</guid>
-<pubDate>Sat, 28 Nov 2026 15:28:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:28:24 GMT</pubDate>
 <title>[0★] A Realistic End-to-End Runtime Crossover Estimation for Quantum-Enhanced Training of Large-Scale Machine Learning Models</title>
 <author>Maximilian Alexander Wolf, ..., Andrea Matic, Jeanette Miriam Lorenz</author>
 <link>https://arxiv.org/abs/2611.33454</link>
@@ -758,7 +758,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33421</guid>
-<pubDate>Sat, 28 Nov 2026 15:27:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:27:24 GMT</pubDate>
 <title>[0★] Extracting Operational Entanglement from a Noise-Protected Many-Body System</title>
 <author>Bhavay Tyagi, Eric R. Bittner, Kevin E. Bassler</author>
 <link>https://arxiv.org/abs/2611.33421</link>
@@ -766,7 +766,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33413</guid>
-<pubDate>Sat, 28 Nov 2026 15:26:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:26:24 GMT</pubDate>
 <title>[0★] How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks</title>
 <author>Seyyed Mohammad Hassan Halataei</author>
 <link>https://arxiv.org/abs/2611.33413</link>
@@ -774,7 +774,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33384</guid>
-<pubDate>Sat, 28 Nov 2026 15:25:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:25:24 GMT</pubDate>
 <title>[0★] Modular fluctuation relations on local causal horizons</title>
 <author>Marcos L. W. Basso</author>
 <link>https://arxiv.org/abs/2611.33384</link>
@@ -782,7 +782,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33360</guid>
-<pubDate>Sat, 28 Nov 2026 15:24:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:24:24 GMT</pubDate>
 <title>[0★] Nitrogen-Vacancy Nuclear Magnetic Resonance Spectroscopy of 15^{15}N Spins in Potassium Nitrite Solution</title>
 <author>Sehrish Iqbal, ..., Sy-Hwang Liou, Abdelghani Laraoui</author>
 <link>https://arxiv.org/abs/2611.33360</link>
@@ -790,7 +790,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33328</guid>
-<pubDate>Sat, 28 Nov 2026 15:23:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:23:24 GMT</pubDate>
 <title>[0★] Chiral Domain-Wall Modes in Topological Adaptive Quantum Dynamics</title>
 <author>Asadullah Bhuiyan, Haining Pan, Chao-Ming Jian</author>
 <link>https://arxiv.org/abs/2611.33328</link>
@@ -798,7 +798,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33317</guid>
-<pubDate>Sat, 28 Nov 2026 15:22:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:22:24 GMT</pubDate>
 <title>[0★] When does a noisy Bell pair attain the Rains bound?</title>
 <author>Matthew Barber, Stefano Pirandola</author>
 <link>https://arxiv.org/abs/2611.33317</link>
@@ -806,7 +806,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33280</guid>
-<pubDate>Sat, 28 Nov 2026 15:21:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:21:24 GMT</pubDate>
 <title>[0★] Parton structure of mesonic states with tensor networks</title>
 <author>Jack Y. Araz, ..., Marco Zaccheddu, Jia-Yue Zhang</author>
 <link>https://arxiv.org/abs/2611.33280</link>
@@ -814,7 +814,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33283</guid>
-<pubDate>Sat, 28 Nov 2026 15:20:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:20:24 GMT</pubDate>
 <title>[0★] Energy plateau cascades from complex-time local quenches in thermal two-dimensional CFTs</title>
 <author>Dmitry S. Ageev, Vladimir A. Bykov</author>
 <link>https://arxiv.org/abs/2611.33283</link>
@@ -822,7 +822,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.33284</guid>
-<pubDate>Sat, 28 Nov 2026 15:19:32 GMT</pubDate>
+<pubDate>Sun, 29 Nov 2026 15:19:24 GMT</pubDate>
 <title>[0★] Structure-factor witnesses of thermal entanglement: exact optimal covariance criteria for the XY chain</title>
 <author>Julia Mathé, ..., Otfried Gühne, Giuseppe Vitagliano</author>
 <link>https://arxiv.org/abs/2611.33284</link>
