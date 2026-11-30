@@ -5,6 +5,22 @@
 <link>https://www.nature.com/search?q=%22quantum+simulation%22+OR+%22quantum+simulator%22+OR+%22quantum+simulating%22+OR+%22quantum+computation%22+OR+%22quantum+computer%22+OR+%22quantum+computing%22+OR+%22quantum+information%22+OR+%22quantum+metrology%22+OR+%22quantum+error+correction%22+OR+%22quantum+entanglement%22+OR+%22quantum+algorithm%22+OR+%22quantum+circuit%22+OR+%22quantum+gate%22+OR+%22quantum+bit%22+OR+%22superconducting+qubit%22+OR+%22trapped+ion%22+OR+%22neutral+atom+quantum+computing%22+OR+%22photonic+quantum+computing%22+OR+%22quantum+cryptography%22+OR+%22quantum+key+distribution%22+OR+%22quantum+communication%22+OR+%22quantum+teleportation%22+OR+%22quantum+repeater%22+OR+%22quantum+sensing%22+OR+%22quantum+advantage%22+OR+%22quantum+machine+learning%22+OR+%22quantum-enhanced%22+OR+%22quantum+memory%22+OR+%22quantum+network%22++OR+%22quantum+superposition%22+OR+%22quantum+interference%22+OR+%22quantum+measurement%22++OR+%22Bell+inequality%22++OR+%22quantum+non-locality%22++OR+%22variational+quantum%22+OR+%22quantum+fault+tolerance%22+OR++%22topological+quantum%22+OR+%22Shor%27s+algorithm%22+OR+%22quantum+supremacy%22+OR+%22quantum+coherence%22+&amp;journal=nphys%2C+nature%2C+nphoton&amp;order=date_desc</link>
 <description>Nature Quantum Physics Articles</description>
 <item>
+<guid isPermaLink="true">https://www.nature.com/articles/d41586-026-03882-7</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<title>Biologists are learning to love quantum computers. Here’s why</title>
+<author>Michael Brooks</author>
+<link>https://www.nature.com/articles/d41586-026-03882-7</link>
+<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/magazine-assets/d41586-026-03882-7/d41586-026-03882-7_54021394.jpg"><p></p><p>Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.</p><p></p><p>Michael Brooks</p><p></p><p>Nature</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://www.nature.com/articles/s41566-026-02061-4</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<title>Entangled photons digitize optical phase</title>
+<author>Caesnan M. G. Leditto</author>
+<link>https://www.nature.com/articles/s41566-026-02061-4</link>
+<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41566-026-02061-4/MediaObjects/41566_2026_2061_Fig1_HTML.png"><p></p><p>A programmable photonic chip that uses entangled photons to convert an optical phase directly into a three-bit number yields a high-performance quantum analogue-to-digital converter. Following noise mitigation by machine learning, the chip provides more information about the phase than conventional single-photon interferometry with the same number of detected photons.</p><p></p><p>Caesnan M. G. Leditto</p><p></p><p>Nature Photonics</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://www.nature.com/articles/d41586-026-03875-6</guid>
 <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
 <title>Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists</title>
@@ -386,22 +402,6 @@
 <author>Zhi-Kang LinLi-Wei WangJian-Hua Jiang</author>
 <link>https://www.nature.com/articles/s41586-026-11099-x</link>
 <content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11099-x/MediaObjects/41586_2026_11099_Fig1_HTML.png"><p></p><p>Experimental evidence indicating that critical gapless topological states can be characterized by the entanglement spectrum and wavefunctions is presented, demonstrating persistence of topology at phase boundaries and extension to higher-dimensional systems.</p><p></p><p>Zhi-Kang LinLi-Wei WangJian-Hua Jiang</p><p></p><p>Nature</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://www.nature.com/articles/d41586-026-03060-9</guid>
-<pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-<title>Nuclear clocks tick for the first time</title>
-<author>Akio Kawasaki</author>
-<link>https://www.nature.com/articles/d41586-026-03060-9</link>
-<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/magazine-assets/d41586-026-03060-9/d41586-026-03060-9_53808198.jpg"><p></p><p>Ultraprecise clocks that use transitions in atomic nuclei to keep time show promise as a next-generation time standard and for probing fundamental physics.</p><p></p><p>Akio Kawasaki</p><p></p><p>Nature</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11122-1</guid>
-<pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-<title>A nuclear clock synchronized to 229Th</title>
-<author>Beichen HuangGaowei YanShiqian Ding</author>
-<link>https://www.nature.com/articles/s41586-026-11122-1</link>
-<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11122-1/MediaObjects/41586_2026_11122_Fig1_HTML.png"><p></p><p>A nuclear clock synchronized to 229Th establishes laser-addressed nuclei as operational clock references and 229Th:CaF2 as a stable, reproducible solid-state platform for compact nuclear clocks and nuclear quantum sensors.</p><p></p><p>Beichen HuangGaowei YanShiqian Ding</p><p></p><p>Nature</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
