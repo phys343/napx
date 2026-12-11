@@ -5,6 +5,14 @@
 <link>https://arxiv.org/search/?searchtype=author&amp;query=Lukin%2C+M+D</link>
 <description>Lukin arXiv Articles</description>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.17243</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+<title>Parallel embedding for efficient magic in high-rate qLDPC codes</title>
+<author>Friederike Butt, Kaavya Sahay, Gefen Baranes, Rohan Mehta, Mikhail D. Lukin</author>
+<link>https://arxiv.org/abs/2612.17243</link>
+<content:encoded><![CDATA[<p>High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging. We introduce a new framework for efficient addressable non-Clifford magic operations on high-rate codes. Our approach is based on embedding small codes into larger qLDPC code blocks. By first reliably preparing small codes in specific resource states using magic-state cultivation, we can, under certain conditions, assign the qubits of the cultivated small codes to positions in a larger host code, enabling postselected code switching while preserving logical information. Selected logical gates on an identical data qLDPC code can then be implemented by transversal entanglement of the host code followed by its measurement. We use our approach to design high-fidelity addressable $\mathrm{T}$, $\sqrt{\mathrm{T}}$, $\mathrm{CS}$ and $\mathrm{CC}Z$ gates on a range of code families including bicycle, tricycle, and ultra-high-rate codes, demonstrating savings of up to a factor of 8 in spacetime volume and up to a factor of 40 in logical error rate compared to state-of-the-art protocols. Further, these components can be integrated into arithmetic and quantum-simulation circuits, resulting in significant reductions in algorithmic spacetime overhead and accumulated logical error. Our results establish a new route towards spacetime efficient fault-tolerant quantum computation with high-rate qLDPC codes.</p><p></p><p>Friederike Butt, Kaavya Sahay, Gefen Baranes, Rohan Mehta, Mikhail D. Lukin</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2611.35125</guid>
 <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
 <title>Quadrupole-induced alignment and sensing with Meissner-levitated micromagnets</title>
@@ -395,14 +403,6 @@
 <author>Gefen Baranes, Madelyn Cain, J. Pablo Bonilla Ataides, Dolev Bluvstein, Josiah Sinclair, Vladan Vuletic, Hengyun Zhou, Mikhail D. Lukin</author>
 <link>https://arxiv.org/abs/2502.20558</link>
 <content:encoded><![CDATA[<p>Qubit loss errors constitute a dominant source of noise in many quantum hardware systems, particularly in neutral atom quantum computers. We develop a theoretical framework to effectively detect and correct loss errors in logical algorithms and leverage such loss information in decoding. Considering general quantum error correction codes and logical circuits, we introduce a delayed-erasure decoder for experimentally-motivated error models which leverages information from delayed loss detection to accurately correct loss errors, even when the precise moment of the error is unknown. Using this decoder, we identify strategies for detecting and correcting loss errors based on the logical circuit structure. For deep circuits prior to logical measurement, we explore methods to integrate loss detection into syndrome extraction with minimal overhead, identifying optimal strategies depending on the qubit loss fraction in the noise and hardware capabilities. In contrast, we find that many key algorithmic subroutines involve frequent gate teleportation, shortening the circuit depth before logical measurement and naturally replacing qubits with no additional experimental overhead. We simulate this setting using a toy model algorithm for small-angle synthesis, and find a significant performance improvement as the loss fraction increases. These results provide a path forward for advancing large-scale fault tolerant quantum computation in systems with loss error detection.</p><p></p><p>Gefen Baranes, Madelyn Cain, J. Pablo Bonilla Ataides, Dolev Bluvstein, Josiah Sinclair, Vladan Vuletic, Hengyun Zhou, Mikhail D. Lukin</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2502.09542</guid>
-<pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
-<title>Constant-Overhead Fault-Tolerant Bell-Pair Distillation using High-Rate Codes</title>
-<author>J. Pablo Bonilla Ataides, Hengyun Zhou, Qian Xu, Gefen Baranes, Bikun Li, Mikhail D. Lukin, Liang Jiang</author>
-<link>https://arxiv.org/abs/2502.09542</link>
-<content:encoded><![CDATA[<p>We present a fault-tolerant Bell-pair distillation scheme achieving constant overhead through high-rate quantum low-density parity-check (qLDPC) codes. Our approach maintains a constant distillation rate equal to the code rate while requiring no additional overhead beyond the physical qubits of the code. Full circuit-level analysis demonstrates fault-tolerance for input Bell pair infidelities below a threshold $\sim 10\%$, readily achievable with near-term capabilities. Unlike previous proposals, our scheme keeps the output Bell pairs encoded in qLDPC codes at each node, eliminating un-encoding overhead and enabling direct use in distributed quantum applications through recent advances in qLDPC computation. These results establish qLDPC-based distillation as a practical route toward resource-efficient quantum networks and distributed quantum computing.</p><p></p><p>J. Pablo Bonilla Ataides, Hengyun Zhou, Qian Xu, Gefen Baranes, Bikun Li, Mikhail D. Lukin, Liang Jiang</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
