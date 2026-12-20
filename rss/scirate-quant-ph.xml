@@ -6,143 +6,199 @@
 <description>arXiv quant-ph Hot Papers</description>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29389</guid>
-<pubDate>Sat, 19 Dec 2026 18:04:35 GMT</pubDate>
-<title>[34★] High-fidelity in-place preparation of logical states in qLDPC codes for universal computation</title>
+<pubDate>Sun, 20 Dec 2026 18:02:44 GMT</pubDate>
+<title>[49★] High-fidelity in-place preparation of logical states in qLDPC codes for universal computation</title>
 <author>Boren Gu, ..., Arthur Pesah, Xiaopeng Li</author>
 <link>https://arxiv.org/abs/2612.29389</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 34 ★</p><p><b>Authors:</b> Boren Gu, ..., Arthur Pesah, Xiaopeng Li</p><p><b>arXiv ID:</b> 2612.29389 (<a href="https://arxiv.org/abs/2612.29389">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29389">scirate</a>)</p><p><b>Abstract:</b></p><p>Gate teleportation offers a route to addressable universal computation in high-rate quantum low-density parity-check codes, but it requires suitable logical resource states within a single resource block. Preparing and transferring these inhomogeneous states can incur substantial overhead, creating a bottleneck for logical computation even when the code provides an efficient quantum memory. In this work, we introduce in-place escape, which addresses this bottleneck by transferring an arbitrary logical state from separate code patches into a shared block by measuring the target stabilisers on the same data qubits. We establish conditions for this transfer to preserve logical information in general stabiliser codes and derive an exact expression for the escape distance against incoming data errors under ideal measurements. These conditions guide the construction of Abelian and non-Abelian two-block group-algebra codes whose clustered logical XX and ZZ operators are inherited from the patches, allowing resources prepared by different methods to be combined while preserving entanglement between them. Ten distance-five colour-code patches yield a [[170,10,17]][[170,10,17]] code, while four distance-seven quantum Golay patches yield a [[92,4,13]][[92,4,13]] code, in both cases retaining the full patch distance during escape. These resource blocks enable TT, SS and controlled-ZZ layers with one or two transversal CNOTs and logical ZZ readouts. Three transversal CNOT layers with stabiliser resources suffice for Hadamard gates, completing an addressable universal gate set. Exact end-to-end non-Clifford simulations of preparation and in-place escape into a [[170,10,17]][[170,10,17]] block yield logical error rates near 10−1010^{-10} per logical |T⟩|T\rangle state under circuit-level depolarising noise at p=10−3p=10^{-3}, with spacetime costs as low as 1.89×1041.89\times10^4 qubit⋅\cdotlayers per output.</p></p><p></p><p>Boren Gu, ..., Arthur Pesah, Xiaopeng Li</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29199</guid>
-<pubDate>Sat, 19 Dec 2026 18:03:35 GMT</pubDate>
-<title>[25★] Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier</title>
-<author>Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</author>
-<link>https://arxiv.org/abs/2612.29199</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 25 ★</p><p><b>Authors:</b> Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</p><p><b>arXiv ID:</b> 2612.29199 (<a href="https://arxiv.org/abs/2612.29199">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29199">scirate</a>)</p><p><b>Abstract:</b></p><p>Reducing the qubit overhead of quantum error correction is a central challenge for fault-tolerant quantum computation. While structured high-rate quantum low-density parity-check (qLDPC) codes promise substantial savings, previous studies mainly focus on Calderbank-Shor-Steane (CSS) codes that separate checks into pure XX and pure ZZ operators. Here, we show that omitting YY operators imposes an intrinsic check-overhead barrier. In contrast, balanced XX, YY, and ZZ checks reduce the number of checks per qubit by up to 25% for the same single-qubit syndrome weight σ\sigma, opening a high-rate regime inaccessible to CSS or two-Pauli constructions. To reach this regime, we construct symplectic group-algebra (SGA) codes by lifting compact base matrices over finite group algebras into commuting mixed-Pauli check matrices. We establish a sharp algebraic separation: fixed-base-shape abelian lifts are capped at code distance d=O(1)d = O(1), whereas non-abelian lifts achieve constant rate and linear distance k,d=Θ(n)k, d = \Theta(n) strictly inside the CSS-inaccessible regime. Pairing symmetry-guided search with our exact binary-symplectic distance certifier (PauliVise), we discover finite-length non-CSS codes that shrink block lengths by up to 58% relative to CSS baselines (e.g., weight-6 [[72,12,8]], weight-10 [[236,61,22]], and weight-12 [[294,148,12]]) and reach design rates up to 2/3. Finally, time-reversed bare-ancilla schedules exploit three-Pauli mixing to suppress hook errors, preserving full circuit distance up to d=12d = 12. In circuit-level memory simulations decoded with our all-GPU three-stage decoder (PauliSieve), the weight-8 [[124,32,12]] code achieves a logical error rate of 3.4×10−123.4 \times 10^{-12} at physical error rate p=10−3p = 10^{-3}. These results establish native non-CSS group-algebra codes as a practical framework for ultra-compact fault-tolerant quantum computing.</p></p><p></p><p>Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.27326</guid>
-<pubDate>Sat, 19 Dec 2026 18:02:35 GMT</pubDate>
-<title>[24★] Factoring on noisy quantum computers without mid-circuit fresh qubits</title>
-<author>Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</author>
-<link>https://arxiv.org/abs/2612.27326</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 24 ★</p><p><b>Authors:</b> Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</p><p><b>arXiv ID:</b> 2612.27326 (<a href="https://arxiv.org/abs/2612.27326">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27326">scirate</a>)</p><p><b>Abstract:</b></p><p>In the theory of quantum fault tolerance, mid-circuit fresh qubit initializations and classical feedback play the crucial role of removing the entropy generated by noise and hence keeping the computation alive. In fact, it has been unclear whether noisy quantum circuits without such primitives can offer computational advantage over classical computation. In this work, we show that any constant-depth quantum computation with unbounded fan-out gates (QNC0f\mathsf{QNC}^0_f) can be simulated by such a noisy quantum circuit. As a corollary, we show that factoring can be solved by a noisy quantum computer without mid-circuit fresh qubits or classical feedback. At the heart of our argument is a new method for the fault tolerant preparation of a logical qubit with smaller depth overhead relative to Aharonov and Ben-Or&#x27;s quantum concatenation scheme.</p></p><p></p><p>Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 49 ★</p><p><b>Authors:</b> Boren Gu, ..., Arthur Pesah, Xiaopeng Li</p><p><b>arXiv ID:</b> 2612.29389 (<a href="https://arxiv.org/abs/2612.29389">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29389">scirate</a>)</p><p><b>Abstract:</b></p><p>Gate teleportation offers a route to addressable universal computation in high-rate quantum low-density parity-check codes, but it requires suitable logical resource states within a single resource block. Preparing and transferring these inhomogeneous states can incur substantial overhead, creating a bottleneck for logical computation even when the code provides an efficient quantum memory. In this work, we introduce in-place escape, which addresses this bottleneck by transferring an arbitrary logical state from separate code patches into a shared block by measuring the target stabilisers on the same data qubits. We establish conditions for this transfer to preserve logical information in general stabiliser codes and derive an exact expression for the escape distance against incoming data errors under ideal measurements. These conditions guide the construction of Abelian and non-Abelian two-block group-algebra codes whose clustered logical XXX and ZZZ operators are inherited from the patches, allowing resources prepared by different methods to be combined while preserving entanglement between them. Ten distance-five colour-code patches yield a [[170,10,17]][[170,10,17]][[170,10,17]] code, while four distance-seven quantum Golay patches yield a [[92,4,13]][[92,4,13]][[92,4,13]] code, in both cases retaining the full patch distance during escape. These resource blocks enable TTT, SSS and controlled-ZZZ layers with one or two transversal CNOTs and logical ZZZ readouts. Three transversal CNOT layers with stabiliser resources suffice for Hadamard gates, completing an addressable universal gate set. Exact end-to-end non-Clifford simulations of preparation and in-place escape into a [[170,10,17]][[170,10,17]][[170,10,17]] block yield logical error rates near 10−1010−1010^{-10} per logical |T⟩|T⟩|T\rangle state under circuit-level depolarising noise at p=10−3p=10−3p=10^{-3}, with spacetime costs as low as 1.89×1041.89×1041.89\times10^4 qubit⋅⋅\cdotlayers per output.</p></p><p></p><p>Boren Gu, ..., Arthur Pesah, Xiaopeng Li</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29331</guid>
-<pubDate>Sat, 19 Dec 2026 18:01:35 GMT</pubDate>
-<title>[22★] Classification of quantum codes from symmetry and duality</title>
+<pubDate>Sun, 20 Dec 2026 18:01:44 GMT</pubDate>
+<title>[44★] Classification of quantum codes from symmetry and duality</title>
 <author>Alexander Essery, Nikolas P. Breuckmann</author>
 <link>https://arxiv.org/abs/2612.29331</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 22 ★</p><p><b>Authors:</b> Alexander Essery, Nikolas P. Breuckmann</p><p><b>arXiv ID:</b> 2612.29331 (<a href="https://arxiv.org/abs/2612.29331">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29331">scirate</a>)</p><p><b>Abstract:</b></p><p>Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations. A foundational result shows that translation-invariant quantum codes in 2D Euclidean space are equivalent to copies of the toric code. This and later results rest on the commutativity of the translation group. In this work we classify equivariant quantum codes, the generalisation of translation-invariant codes beyond commutative symmetry groups, that satisfy Poincaré duality. An equivariant code is determined, up to coarse-graining, ancillas and a constant-depth Clifford circuit, by its group of topological charges, and that group is finite exactly when every charge is mobile. Where earlier work established finiteness using the commutativity of the translation group, we establish it from a more abstract property of the symmetry group related to Poincaré duality, extending the classification beyond Euclidean space. In particular, we show that equivariant CSS codes defined in D-dimensional hyperbolic space, where translations do not commute, are equivalent to copies of homological codes under a constant-depth local Clifford circuit. This extends the classification of Li-Williamson beyond Euclidean space and from qubits to prime-dimensional qudits. Our proof is constructive and yields an explicit bound on the depth of the circuit. We also extend the 2D case to codes with metachecks, generalising the classification of Haah beyond Euclidean space for stabiliser codes. Furthermore, we upper bound the parameter scaling of equivariant stabiliser codes on hyperbolic surfaces, showing they scale at best like homological codes. This is in contrast to constraining locality alone, which permits asymptotically good codes to be embedded into hyperbolic surfaces with constant spatial overhead. The bound is therefore a consequence of symmetry rather than of the geometry.</p></p><p></p><p>Alexander Essery, Nikolas P. Breuckmann</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 44 ★</p><p><b>Authors:</b> Alexander Essery, Nikolas P. Breuckmann</p><p><b>arXiv ID:</b> 2612.29331 (<a href="https://arxiv.org/abs/2612.29331">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29331">scirate</a>)</p><p><b>Abstract:</b></p><p>Many families of quantum codes, such as the toric, colour and bivariate bicycle codes, are symmetric under translations. A foundational result shows that translation-invariant quantum codes in 2D Euclidean space are equivalent to copies of the toric code. This and later results rest on the commutativity of the translation group. In this work we classify equivariant quantum codes, the generalisation of translation-invariant codes beyond commutative symmetry groups, that satisfy Poincaré duality. An equivariant code is determined, up to coarse-graining, ancillas and a constant-depth Clifford circuit, by its group of topological charges, and that group is finite exactly when every charge is mobile. Where earlier work established finiteness using the commutativity of the translation group, we establish it from a more abstract property of the symmetry group related to Poincaré duality, extending the classification beyond Euclidean space. In particular, we show that equivariant CSS codes defined in D-dimensional hyperbolic space, where translations do not commute, are equivalent to copies of homological codes under a constant-depth local Clifford circuit. This extends the classification of Li-Williamson beyond Euclidean space and from qubits to prime-dimensional qudits. Our proof is constructive and yields an explicit bound on the depth of the circuit. We also extend the 2D case to codes with metachecks, generalising the classification of Haah beyond Euclidean space for stabiliser codes. Furthermore, we upper bound the parameter scaling of equivariant stabiliser codes on hyperbolic surfaces, showing they scale at best like homological codes. This is in contrast to constraining locality alone, which permits asymptotically good codes to be embedded into hyperbolic surfaces with constant spatial overhead. The bound is therefore a consequence of symmetry rather than of the geometry.</p></p><p></p><p>Alexander Essery, Nikolas P. Breuckmann</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.27326</guid>
+<pubDate>Sun, 20 Dec 2026 18:00:44 GMT</pubDate>
+<title>[43★] Factoring on noisy quantum computers without mid-circuit fresh qubits</title>
+<author>Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</author>
+<link>https://arxiv.org/abs/2612.27326</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 43 ★</p><p><b>Authors:</b> Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</p><p><b>arXiv ID:</b> 2612.27326 (<a href="https://arxiv.org/abs/2612.27326">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27326">scirate</a>)</p><p><b>Abstract:</b></p><p>In the theory of quantum fault tolerance, mid-circuit fresh qubit initializations and classical feedback play the crucial role of removing the entropy generated by noise and hence keeping the computation alive. In fact, it has been unclear whether noisy quantum circuits without such primitives can offer computational advantage over classical computation. In this work, we show that any constant-depth quantum computation with unbounded fan-out gates (QNC0f\mathsf{QNC}^0_f) can be simulated by such a noisy quantum circuit. As a corollary, we show that factoring can be solved by a noisy quantum computer without mid-circuit fresh qubits or classical feedback. At the heart of our argument is a new method for the fault tolerant preparation of a logical qubit with smaller depth overhead relative to Aharonov and Ben-Or&#x27;s quantum concatenation scheme.</p></p><p></p><p>Anurag Anshu, ..., Quynh T. Nguyen, Christopher A. Pattison</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29199</guid>
+<pubDate>Sun, 20 Dec 2026 17:59:44 GMT</pubDate>
+<title>[33★] Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier</title>
+<author>Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</author>
+<link>https://arxiv.org/abs/2612.29199</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 33 ★</p><p><b>Authors:</b> Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</p><p><b>arXiv ID:</b> 2612.29199 (<a href="https://arxiv.org/abs/2612.29199">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29199">scirate</a>)</p><p><b>Abstract:</b></p><p>Reducing the qubit overhead of quantum error correction is a central challenge for fault-tolerant quantum computation. While structured high-rate quantum low-density parity-check (qLDPC) codes promise substantial savings, previous studies mainly focus on Calderbank-Shor-Steane (CSS) codes that separate checks into pure XX and pure ZZ operators. Here, we show that omitting YY operators imposes an intrinsic check-overhead barrier. In contrast, balanced XX, YY, and ZZ checks reduce the number of checks per qubit by up to 25% for the same single-qubit syndrome weight σ\sigma, opening a high-rate regime inaccessible to CSS or two-Pauli constructions. To reach this regime, we construct symplectic group-algebra (SGA) codes by lifting compact base matrices over finite group algebras into commuting mixed-Pauli check matrices. We establish a sharp algebraic separation: fixed-base-shape abelian lifts are capped at code distance d=O(1)d = O(1), whereas non-abelian lifts achieve constant rate and linear distance k,d=Θ(n)k, d = \Theta(n) strictly inside the CSS-inaccessible regime. Pairing symmetry-guided search with our exact binary-symplectic distance certifier (PauliVise), we discover finite-length non-CSS codes that shrink block lengths by up to 58% relative to CSS baselines (e.g., weight-6 [[72,12,8]], weight-10 [[236,61,22]], and weight-12 [[294,148,12]]) and reach design rates up to 2/3. Finally, time-reversed bare-ancilla schedules exploit three-Pauli mixing to suppress hook errors, preserving full circuit distance up to d=12d = 12. In circuit-level memory simulations decoded with our all-GPU three-stage decoder (PauliSieve), the weight-8 [[124,32,12]] code achieves a logical error rate of 3.4×10−123.4 \times 10^{-12} at physical error rate p=10−3p = 10^{-3}. These results establish native non-CSS group-algebra codes as a practical framework for ultra-compact fault-tolerant quantum computing.</p></p><p></p><p>Xinyang Yu, ..., Shaoyu Yin, Xiaopeng Li</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29388</guid>
-<pubDate>Sat, 19 Dec 2026 18:00:35 GMT</pubDate>
-<title>[17★] Efficient Quantum Spherical Harmonic Transform</title>
+<pubDate>Sun, 20 Dec 2026 17:58:44 GMT</pubDate>
+<title>[32★] Efficient Quantum Spherical Harmonic Transform</title>
 <author>Aram W. Harrow, ..., Louis Schatzki, Alexander Schmidhuber</author>
 <link>https://arxiv.org/abs/2612.29388</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 17 ★</p><p><b>Authors:</b> Aram W. Harrow, ..., Louis Schatzki, Alexander Schmidhuber</p><p><b>arXiv ID:</b> 2612.29388 (<a href="https://arxiv.org/abs/2612.29388">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29388">scirate</a>)</p><p><b>Abstract:</b></p><p>We construct efficient quantum circuits for a fundamental transform in theoretical physics defined by the spherical harmonics. This transform switches between angular momentum labels and the spherical harmonic wavefunctions within a bandlimit BB up to an error ε\varepsilon in time poly(logB,log1/ε)(\log B, \log 1/\varepsilon). Our starting point is the Jordan--Schwinger representation of angular momentum in terms of two quantum harmonic oscillators. We use an efficient quantum Hermite transform to switch to the position basis of each oscillator. Using the Herglotz generating function, we show that a quadratic change of coordinates in this basis allows us to reduce the remaining problem to a standard two-dimensional quantum Fourier transform.</p></p><p></p><p>Aram W. Harrow, ..., Louis Schatzki, Alexander Schmidhuber</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29412</guid>
-<pubDate>Sat, 19 Dec 2026 17:59:35 GMT</pubDate>
-<title>[16★] Information-Optimal Correlated Decoding of Quantum LDPC Codes</title>
-<author>Zac Tobias, Benedikt Placke</author>
-<link>https://arxiv.org/abs/2612.29412</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Zac Tobias, Benedikt Placke</p><p><b>arXiv ID:</b> 2612.29412 (<a href="https://arxiv.org/abs/2612.29412">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29412">scirate</a>)</p><p><b>Abstract:</b></p><p>We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate XX and ZZ components. Such mappings discard correlations between error mechanisms, which correlated decoders aim to recover through syndrome-dependent reweighting. We formulate the goal of reweighting as minimising the Kullback--Leibler divergence between the distribution over errors induced by the original DEM and that of the simplified DEM, conditioned on the observed syndrome. For a fixed mapping, we show that the resulting information-optimal weights are those for which the simplified DEM reproduces the marginal probabilities of individual error mechanisms predicted by the original DEM. We derive two algorithms for approximating these optimal weights: one based on belief propagation, and one that uses error configurations returned by the decoder of the simplified DEM, generalising existing multi-pass decoding schemes. We demonstrate our framework across a range of codes and decoders. For the split X/ZX/Z decoding problem of the gross code, our BP-based algorithm reduces the logical error rates of Tesseract and Relay-BP by factors of up to 16 and 20, respectively. For the surface code, both algorithms outperform existing correlated matching schemes and BeliefMatching. For the colour code, our approach substantially improves Chromobius.</p></p><p></p><p>Zac Tobias, Benedikt Placke</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 32 ★</p><p><b>Authors:</b> Aram W. Harrow, ..., Louis Schatzki, Alexander Schmidhuber</p><p><b>arXiv ID:</b> 2612.29388 (<a href="https://arxiv.org/abs/2612.29388">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29388">scirate</a>)</p><p><b>Abstract:</b></p><p>We construct efficient quantum circuits for a fundamental transform in theoretical physics defined by the spherical harmonics. This transform switches between angular momentum labels and the spherical harmonic wavefunctions within a bandlimit BB up to an error ε\varepsilon in time poly(logB,log1/ε)(\log B, \log 1/\varepsilon). Our starting point is the Jordan--Schwinger representation of angular momentum in terms of two quantum harmonic oscillators. We use an efficient quantum Hermite transform to switch to the position basis of each oscillator. Using the Herglotz generating function, we show that a quadratic change of coordinates in this basis allows us to reduce the remaining problem to a standard two-dimensional quantum Fourier transform.</p></p><p></p><p>Aram W. Harrow, ..., Louis Schatzki, Alexander Schmidhuber</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29357</guid>
-<pubDate>Sat, 19 Dec 2026 17:58:35 GMT</pubDate>
-<title>[16★] Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes</title>
+<pubDate>Sun, 20 Dec 2026 17:57:44 GMT</pubDate>
+<title>[24★] Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes</title>
 <author>Stergios Koutsioumpas, Mark Webster</author>
 <link>https://arxiv.org/abs/2612.29357</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Stergios Koutsioumpas, Mark Webster</p><p><b>arXiv ID:</b> 2612.29357 (<a href="https://arxiv.org/abs/2612.29357">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29357">scirate</a>)</p><p><b>Abstract:</b></p><p>Code automorphisms have important applications in cryptography, decoding and logical operations for quantum error-correcting codes. Finding code automorphisms can be done using Leon&#x27;s algorithm or by mapping to a graph automorphism problem. For general codes, existing methods for calculating automorphisms (such as Magma) involve the enumeration of all codewords, limiting them to relatively small codes. We extend the range of codes where automorphism groups can be generated exactly by using the Brouwer--Zimmermann algorithm to generate weight classes. For larger codes, we use heuristic methods based on the random information-set algorithm, complemented by the Lee--Brickell, Canteaut--Chabaud and Stern algorithms. An important application of these methods is finding a generating set of low-weight detectors for a given detector error model, which we illustrate. For quantum codes, analysis of the group of logical actions we can implement fault-tolerantly is an important problem. Given a set of logical Clifford generators, we show how to compute the logical group order and test whether a desired logical Clifford is in the group using stabiliser-chain algorithms. We also give computational methods for extracting fold-transversal gates from involutive automorphisms and determining the logical groups they generate. We benchmark our methods using classical and quantum codes from codetables.de: for smaller codes where Magma gives a result, our results are fast and accurate, whilst allowing much larger codes to be analysed. We then apply our methods to bivariate bicycle, Tanner, QGPU and affine-permutation qLDPC code families. In particular, for affine-permutation codes on up to 9216 qubits we obtain fold-extended logical Clifford groups of order exceeding 105710^{57}.</p></p><p></p><p>Stergios Koutsioumpas, Mark Webster</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 24 ★</p><p><b>Authors:</b> Stergios Koutsioumpas, Mark Webster</p><p><b>arXiv ID:</b> 2612.29357 (<a href="https://arxiv.org/abs/2612.29357">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29357">scirate</a>)</p><p><b>Abstract:</b></p><p>Code automorphisms have important applications in cryptography, decoding and logical operations for quantum error-correcting codes. Finding code automorphisms can be done using Leon&#x27;s algorithm or by mapping to a graph automorphism problem. For general codes, existing methods for calculating automorphisms (such as Magma) involve the enumeration of all codewords, limiting them to relatively small codes. We extend the range of codes where automorphism groups can be generated exactly by using the Brouwer--Zimmermann algorithm to generate weight classes. For larger codes, we use heuristic methods based on the random information-set algorithm, complemented by the Lee--Brickell, Canteaut--Chabaud and Stern algorithms. An important application of these methods is finding a generating set of low-weight detectors for a given detector error model, which we illustrate. For quantum codes, analysis of the group of logical actions we can implement fault-tolerantly is an important problem. Given a set of logical Clifford generators, we show how to compute the logical group order and test whether a desired logical Clifford is in the group using stabiliser-chain algorithms. We also give computational methods for extracting fold-transversal gates from involutive automorphisms and determining the logical groups they generate. We benchmark our methods using classical and quantum codes from codetables.de: for smaller codes where Magma gives a result, our results are fast and accurate, whilst allowing much larger codes to be analysed. We then apply our methods to bivariate bicycle, Tanner, QGPU and affine-permutation qLDPC code families. In particular, for affine-permutation codes on up to 9216 qubits we obtain fold-extended logical Clifford groups of order exceeding 105710^{57}.</p></p><p></p><p>Stergios Koutsioumpas, Mark Webster</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29412</guid>
+<pubDate>Sun, 20 Dec 2026 17:56:44 GMT</pubDate>
+<title>[23★] Information-Optimal Correlated Decoding of Quantum LDPC Codes</title>
+<author>Zac Tobias, Benedikt Placke</author>
+<link>https://arxiv.org/abs/2612.29412</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 23 ★</p><p><b>Authors:</b> Zac Tobias, Benedikt Placke</p><p><b>arXiv ID:</b> 2612.29412 (<a href="https://arxiv.org/abs/2612.29412">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29412">scirate</a>)</p><p><b>Abstract:</b></p><p>We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate XX and ZZ components. Such mappings discard correlations between error mechanisms, which correlated decoders aim to recover through syndrome-dependent reweighting. We formulate the goal of reweighting as minimising the Kullback--Leibler divergence between the distribution over errors induced by the original DEM and that of the simplified DEM, conditioned on the observed syndrome. For a fixed mapping, we show that the resulting information-optimal weights are those for which the simplified DEM reproduces the marginal probabilities of individual error mechanisms predicted by the original DEM. We derive two algorithms for approximating these optimal weights: one based on belief propagation, and one that uses error configurations returned by the decoder of the simplified DEM, generalising existing multi-pass decoding schemes. We demonstrate our framework across a range of codes and decoders. For the split X/ZX/Z decoding problem of the gross code, our BP-based algorithm reduces the logical error rates of Tesseract and Relay-BP by factors of up to 16 and 20, respectively. For the surface code, both algorithms outperform existing correlated matching schemes and BeliefMatching. For the colour code, our approach substantially improves Chromobius.</p></p><p></p><p>Zac Tobias, Benedikt Placke</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28012</guid>
-<pubDate>Sat, 19 Dec 2026 17:57:35 GMT</pubDate>
-<title>[16★] Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem</title>
+<pubDate>Sun, 20 Dec 2026 17:55:44 GMT</pubDate>
+<title>[19★] Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem</title>
 <author>Guo Zhang, Ying Li</author>
 <link>https://arxiv.org/abs/2612.28012</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 16 ★</p><p><b>Authors:</b> Guo Zhang, Ying Li</p><p><b>arXiv ID:</b> 2612.28012 (<a href="https://arxiv.org/abs/2612.28012">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28012">scirate</a>)</p><p><b>Abstract:</b></p><p>Fault tolerance is essential for reliable large-scale quantum computation. To reduce qubit and time overheads, circuit compilers can introduce feedback that optimizes resource use during execution. Inspired by the many-worlds formulation of quantum mechanics, we represent such adaptive circuits as branching trees of measurement histories. This representation preserves the locality and timing of elementary operations even when feedback changes which qubits interact in the gate pattern. On these trees, we formulate an adversarial local stochastic noise model in which the fault support encountered during execution can depend on earlier measurement outcomes. We define gadget failures using faults on the realized branch. Our bounds on logical error probabilities account for how faults alter the probabilities of the measurement outcomes that select the branch. We then apply the analysis to quantum low-density parity-check codes, covering homological measurements and magic-state injection into surface codes. We establish positive physical fault thresholds for a range of fault-tolerant gadgets. These results allow us to assess fault tolerance even when feedback reconfigures the pattern of qubit interactions across the processor.</p></p><p></p><p>Guo Zhang, Ying Li</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 19 ★</p><p><b>Authors:</b> Guo Zhang, Ying Li</p><p><b>arXiv ID:</b> 2612.28012 (<a href="https://arxiv.org/abs/2612.28012">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28012">scirate</a>)</p><p><b>Abstract:</b></p><p>Fault tolerance is essential for reliable large-scale quantum computation. To reduce qubit and time overheads, circuit compilers can introduce feedback that optimizes resource use during execution. Inspired by the many-worlds formulation of quantum mechanics, we represent such adaptive circuits as branching trees of measurement histories. This representation preserves the locality and timing of elementary operations even when feedback changes which qubits interact in the gate pattern. On these trees, we formulate an adversarial local stochastic noise model in which the fault support encountered during execution can depend on earlier measurement outcomes. We define gadget failures using faults on the realized branch. Our bounds on logical error probabilities account for how faults alter the probabilities of the measurement outcomes that select the branch. We then apply the analysis to quantum low-density parity-check codes, covering homological measurements and magic-state injection into surface codes. We establish positive physical fault thresholds for a range of fault-tolerant gadgets. These results allow us to assess fault tolerance even when feedback reconfigures the pattern of qubit interactions across the processor.</p></p><p></p><p>Guo Zhang, Ying Li</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29297</guid>
-<pubDate>Sat, 19 Dec 2026 17:56:35 GMT</pubDate>
-<title>[13★] The Quantum Limit for Learning a Fourier Component of Random Displacements</title>
+<pubDate>Sun, 20 Dec 2026 17:54:44 GMT</pubDate>
+<title>[17★] The Quantum Limit for Learning a Fourier Component of Random Displacements</title>
 <author>Anthony M. Polloreno, Graeme Smith</author>
 <link>https://arxiv.org/abs/2612.29297</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 13 ★</p><p><b>Authors:</b> Anthony M. Polloreno, Graeme Smith</p><p><b>arXiv ID:</b> 2612.29297 (<a href="https://arxiv.org/abs/2612.29297">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29297">scirate</a>)</p><p><b>Abstract:</b></p><p>The reported exponential advantage of a qubit echo in sensing random displacements depends on how photons are counted. At a prescribed Fourier frequency kk, a Gaussian sensor averaging kk photons per trial can match the echo&#x27;s linear scaling by squeezing strongly on a fraction of trials. At high frequency and high accuracy, three interfering momentum packets attain the quantum minimax mean squared error. Fresh Gaussian probes and Gaussian measurements incur e/2\mathrm{e}/2 times this error even with feedback. At fixed confidence, a collective readout saves a larger factor in trials.</p></p><p></p><p>Anthony M. Polloreno, Graeme Smith</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 17 ★</p><p><b>Authors:</b> Anthony M. Polloreno, Graeme Smith</p><p><b>arXiv ID:</b> 2612.29297 (<a href="https://arxiv.org/abs/2612.29297">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29297">scirate</a>)</p><p><b>Abstract:</b></p><p>The reported exponential advantage of a qubit echo in sensing random displacements depends on how photons are counted. At a prescribed Fourier frequency kk, a Gaussian sensor averaging kk photons per trial can match the echo&#x27;s linear scaling by squeezing strongly on a fraction of trials. At high frequency and high accuracy, three interfering momentum packets attain the quantum minimax mean squared error. Fresh Gaussian probes and Gaussian measurements incur e/2\mathrm{e}/2 times this error even with feedback. At fixed confidence, a collective readout saves a larger factor in trials.</p></p><p></p><p>Anthony M. Polloreno, Graeme Smith</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27660</guid>
-<pubDate>Sat, 19 Dec 2026 17:55:35 GMT</pubDate>
-<title>[10★] Common Access in Quantum Gray-Wyner Coding</title>
+<pubDate>Sun, 20 Dec 2026 17:53:44 GMT</pubDate>
+<title>[14★] Common Access in Quantum Gray-Wyner Coding</title>
 <author>Anthony M. Polloreno, Graeme Smith</author>
 <link>https://arxiv.org/abs/2612.27660</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 10 ★</p><p><b>Authors:</b> Anthony M. Polloreno, Graeme Smith</p><p><b>arXiv ID:</b> 2612.27660 (<a href="https://arxiv.org/abs/2612.27660">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27660">scirate</a>)</p><p><b>Abstract:</b></p><p>How much private communication can one extra qubit of common communication save? We study lossless Gray-Wyner coding for a quantum source with an inaccessible reference. When one receiver forwards a register to the other and we charge the wider hop once, the saving is at most three private qubits. Three Bell pairs attain the bound. When the sender encodes before learning which receiver will request an output, the saving per common qubit is unbounded even for three-qubit sources. The two networks impose different reconstruction requirements. We characterize their rate regions and compare the auxiliaries that replace the classical common description. Serial access admits a stationary generator and observer, each finite in any trial. Delayed choice admits a finite stationary formula with announced omissions and a countable-memory formula for complete words. We show why restricting the latter generator to finite dimension changes its answer. For coherent records we determine the entire minimum-total face under both error criteria. We also give the region for a copied classical message with independent entanglement assistance and prove strong additivity of the entanglement of purification for a doubly symmetric binary source.</p></p><p></p><p>Anthony M. Polloreno, Graeme Smith</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29316</guid>
-<pubDate>Sat, 19 Dec 2026 17:54:35 GMT</pubDate>
-<title>[6★] Optimal learning of quantum spin chains at any temperature</title>
-<author>Leeseok Kim, Luis Pedro García-Pintos</author>
-<link>https://arxiv.org/abs/2612.29316</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 6 ★</p><p><b>Authors:</b> Leeseok Kim, Luis Pedro García-Pintos</p><p><b>arXiv ID:</b> 2612.29316 (<a href="https://arxiv.org/abs/2612.29316">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29316">scirate</a>)</p><p><b>Abstract:</b></p><p>Learning the parameters of a many-body Hamiltonian from its Gibbs states is a fundamental task in quantum science. Despite substantial effort, whether optimal protocols exist across all temperature regimes has remained open even for one-dimensional (1D) systems. We close this gap by proposing a sample- and time-optimal protocol that learns unknown 1D finite-range Hamiltonians from their Gibbs states at any temperature β−1\beta^{-1}, using only local Pauli measurements. Building on the framework of Anshu et al. [\hrefhttps://www.nature.com/articles/s41567-021-01232-0Nature Physics \textbf17, 931-935 (2021)], we achieve optimal sample complexity by exploiting the spatial locality of thermal correlations to bound the propagation of errors from local expectation values to Hamiltonian parameters independently of the system size. Optimal time complexity follows from a new classical algorithm that computes all required local expectation values of nn-qubit 1D Gibbs states to accuracy ζ\zeta in time O(neO(β)ζ−p)\mathcal O(ne^{\mathcal O(\beta)}\zeta^{-p}) for any fixed p&gt;0p&gt;0. The same construction yields a classical algorithm for approximating the full Gibbs state in time eO(β)poly(n,1/ε)e^{\mathcal O(\beta)}\operatorname{poly}(n,1/\varepsilon), yielding, to our knowledge, the first polynomial-time guarantee for β=O(logn)\beta=\mathcal O(\log n).</p></p><p></p><p>Leeseok Kim, Luis Pedro García-Pintos</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29274</guid>
-<pubDate>Sat, 19 Dec 2026 17:53:35 GMT</pubDate>
-<title>[6★] The cost of independence in quantum state preparation and channel simulation</title>
-<author>Ludovico Lami, ..., Xin Wang, Chengkai Zhu</author>
-<link>https://arxiv.org/abs/2612.29274</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 6 ★</p><p><b>Authors:</b> Ludovico Lami, ..., Xin Wang, Chengkai Zhu</p><p><b>arXiv ID:</b> 2612.29274 (<a href="https://arxiv.org/abs/2612.29274">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29274">scirate</a>)</p><p><b>Abstract:</b></p><p>We show that, among all multipartite states with given bipartite marginals, the product of those marginals minimizes the entanglement cost. We establish an analogous result for the parallel simulation of quantum channels with prescribed marginal channels. This implies that correlations cannot lower the entanglement cost; however, we show that they can affect the rate at which the optimal fidelity of entanglement dilution decays when the supply of entanglement falls below this cost. Specifically, we prove that correlations among kk pairs can reduce the strong converse exponent by a factor of at most kk, and that this bound is tight. As applications, we characterize the parallel entanglement cost of a quantum channel as the asymptotic quantum communication rate per port guaranteed when only the common marginal channel is known, and the receiver has access to a complete environment measurement record. We further derive expressions for the classical and potential classical capacities of quantum channels in terms of entanglement cost and conditional entanglement cost, respectively.</p></p><p></p><p>Ludovico Lami, ..., Xin Wang, Chengkai Zhu</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.28529</guid>
-<pubDate>Sat, 19 Dec 2026 17:52:35 GMT</pubDate>
-<title>[4★] Classical capacity of low-noise quantum channels</title>
-<author>Munan Zhang, Kun Fang</author>
-<link>https://arxiv.org/abs/2612.28529</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 4 ★</p><p><b>Authors:</b> Munan Zhang, Kun Fang</p><p><b>arXiv ID:</b> 2612.28529 (<a href="https://arxiv.org/abs/2612.28529">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28529">scirate</a>)</p><p><b>Abstract:</b></p><p>The classical capacity of a quantum channel is the highest rate at which classical information can be transmitted with vanishing error probability. The Holevo--Schumacher--Westmoreland theorem expresses this capacity as the regularized Holevo information. We prove that regularization is unnecessary for all sufficiently low-noise channels, where the noise level is quantified by the optimal recovery error. We show that the largest noise threshold guaranteeing the single-letter formula for every channel of input dimension dd is 2−Θ(d)2^{-\Theta(d)}. This contrasts sharply with a recent result on quantum capacity, for which the corresponding threshold is Ω(1/d)\Omega(1/d).</p></p><p></p><p>Munan Zhang, Kun Fang</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.27864</guid>
-<pubDate>Sat, 19 Dec 2026 17:51:35 GMT</pubDate>
-<title>[4★] Variational error-generator optimization of quantum simulation circuits</title>
-<author>Minh C. Tran, Lukasz Cincio, Kunal Sharma</author>
-<link>https://arxiv.org/abs/2612.27864</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 4 ★</p><p><b>Authors:</b> Minh C. Tran, Lukasz Cincio, Kunal Sharma</p><p><b>arXiv ID:</b> 2612.27864 (<a href="https://arxiv.org/abs/2612.27864">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27864">scirate</a>)</p><p><b>Abstract:</b></p><p>We propose a framework for optimizing quantum circuits using their error generators in approximating time evolution unitaries. The error generator, expressed in the Pauli basis, can be efficiently approximated for each part of the circuit via the Magnus expansion and accumulated for the entire evolution using Pauli propagation. We demonstrate the framework in choosing the optimal Trotterization sequence and, subsequently, variationally minimizing the error in approximating time evolutions. Measuring error in the generator norm also turns each variational update into a quadratic optimization, resulting in faster descent than tensor-network alternatives. We apply this framework to simulate several one- and two-dimensional many-body Hamiltonians with short- and long-range interactions. We consider both unitary and state-dependent settings. In these examples, we observe several times smaller error relative to both second-order product formulas and tensor-network optimizations. This framework offers a promising route to shallower quantum-simulation circuits through classical optimization tailored to the Hamiltonian and the target state.</p></p><p></p><p>Minh C. Tran, Lukasz Cincio, Kunal Sharma</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 14 ★</p><p><b>Authors:</b> Anthony M. Polloreno, Graeme Smith</p><p><b>arXiv ID:</b> 2612.27660 (<a href="https://arxiv.org/abs/2612.27660">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27660">scirate</a>)</p><p><b>Abstract:</b></p><p>How much private communication can one extra qubit of common communication save? We study lossless Gray-Wyner coding for a quantum source with an inaccessible reference. When one receiver forwards a register to the other and we charge the wider hop once, the saving is at most three private qubits. Three Bell pairs attain the bound. When the sender encodes before learning which receiver will request an output, the saving per common qubit is unbounded even for three-qubit sources. The two networks impose different reconstruction requirements. We characterize their rate regions and compare the auxiliaries that replace the classical common description. Serial access admits a stationary generator and observer, each finite in any trial. Delayed choice admits a finite stationary formula with announced omissions and a countable-memory formula for complete words. We show why restricting the latter generator to finite dimension changes its answer. For coherent records we determine the entire minimum-total face under both error criteria. We also give the region for a copied classical message with independent entanglement assistance and prove strong additivity of the entanglement of purification for a doubly symmetric binary source.</p></p><p></p><p>Anthony M. Polloreno, Graeme Smith</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29166</guid>
-<pubDate>Sat, 19 Dec 2026 17:50:35 GMT</pubDate>
-<title>[3★] Quantum Thermal States Are Globally Markov at Any Temperature</title>
+<pubDate>Sun, 20 Dec 2026 17:52:44 GMT</pubDate>
+<title>[11★] Quantum Thermal States Are Globally Markov at Any Temperature</title>
 <author>Hideaki Nishikawa, Tomotaka Kuwahara</author>
 <link>https://arxiv.org/abs/2612.29166</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Hideaki Nishikawa, Tomotaka Kuwahara</p><p><b>arXiv ID:</b> 2612.29166 (<a href="https://arxiv.org/abs/2612.29166">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29166">scirate</a>)</p><p><b>Abstract:</b></p><p>We prove that the quantum Gibbs state of any short-range interacting spin system is an approximate quantum Markov network at every positive temperature. For an arbitrary partition of the entire system into AA, BB, and CC, the conditional mutual information between AA and CC conditioned on BB is at most O(βmin(|∂A|,|∂C|))e−R/ξβ\mathcal{O}(\beta\min(|\partial A|,|\partial C|)) e^{-R/\xi_\beta}, where RR is the distance between AA and CC, |∂A||\partial A| and |∂C||\partial C| are the sizes of their boundaries, and the Markov length is ξβ=O(β)\xi_\beta=\mathcal{O}(\beta). The bound holds on arbitrary interaction graphs, hence in all dimensions and for regions AA and CC of arbitrary size, without any assumption on the spectral gap, mixing, or decay of correlations. It establishes the global Markov property, the strongest form of the quantum Markov conjecture, and implies the exponential clustering of the squashed entanglement between arbitrary subsystems. Physically, the classical Markov property reflects the factorization of the Boltzmann weight across BB. We show that its quantum counterpart is the factorization of the real-time evolution over the thermal time β\beta, which noncommutativity can violate only through signals that cross BB and are hence suppressed by the Lieb-Robinson bound. We formulate this factorization as an exact decomposition of the time-evolution operator into ordered products, which strengthens the Haah-Hastings-Kothari-Low decomposition.</p></p><p></p><p>Hideaki Nishikawa, Tomotaka Kuwahara</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 11 ★</p><p><b>Authors:</b> Hideaki Nishikawa, Tomotaka Kuwahara</p><p><b>arXiv ID:</b> 2612.29166 (<a href="https://arxiv.org/abs/2612.29166">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29166">scirate</a>)</p><p><b>Abstract:</b></p><p>We prove that the quantum Gibbs state of any short-range interacting spin system is an approximate quantum Markov network at every positive temperature. For an arbitrary partition of the entire system into AA, BB, and CC, the conditional mutual information between AA and CC conditioned on BB is at most O(βmin(|∂A|,|∂C|))e−R/ξβ\mathcal{O}(\beta\min(|\partial A|,|\partial C|)) e^{-R/\xi_\beta}, where RR is the distance between AA and CC, |∂A||\partial A| and |∂C||\partial C| are the sizes of their boundaries, and the Markov length is ξβ=O(β)\xi_\beta=\mathcal{O}(\beta). The bound holds on arbitrary interaction graphs, hence in all dimensions and for regions AA and CC of arbitrary size, without any assumption on the spectral gap, mixing, or decay of correlations. It establishes the global Markov property, the strongest form of the quantum Markov conjecture, and implies the exponential clustering of the squashed entanglement between arbitrary subsystems. Physically, the classical Markov property reflects the factorization of the Boltzmann weight across BB. We show that its quantum counterpart is the factorization of the real-time evolution over the thermal time β\beta, which noncommutativity can violate only through signals that cross BB and are hence suppressed by the Lieb-Robinson bound. We formulate this factorization as an exact decomposition of the time-evolution operator into ordered products, which strengthens the Haah-Hastings-Kothari-Low decomposition.</p></p><p></p><p>Hideaki Nishikawa, Tomotaka Kuwahara</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29339</guid>
-<pubDate>Sat, 19 Dec 2026 17:49:35 GMT</pubDate>
-<title>[2★] Wigner's friend doesn't know quantum mechanics</title>
-<author>Alessio Serafini</author>
-<link>https://arxiv.org/abs/2612.29339</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> Alessio Serafini</p><p><b>arXiv ID:</b> 2612.29339 (<a href="https://arxiv.org/abs/2612.29339">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29339">scirate</a>)</p><p><b>Abstract:</b></p><p>Like others before me, I would argue that the `paradoxes&#x27; that may arise from extended Wigner&#x27;s friend scenarios are proof that unwitnessed quantum measurements must result in an empirically relevant dephasing of the original quantum state (rather than pointing at any inconsistency in quantum theory itself). Although this has been essentially already remarked along similar lines of thought, I have deluded myself into believing that the present rendition of the argument is particularly clear, streamlined and possibly even of interest to some. The discussion around these friends of Wigner&#x27;s also naturally calls for reiterating the effectiveness of a rigorous operational description of the theory, which is laid out here and discussed in some detail. I of course do not claim that the latter, like any other description or interpretation of unaltered, orthodox quantum theory, is free from the measurement problem, which ultimately looms over this whole debate (as well as neighbouring ones) like an implacable sword of Damocles.</p></p><p></p><p>Alessio Serafini</p><p></p>]]></content:encoded>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29316</guid>
+<pubDate>Sun, 20 Dec 2026 17:51:44 GMT</pubDate>
+<title>[10★] Optimal learning of quantum spin chains at any temperature</title>
+<author>Leeseok Kim, Luis Pedro García-Pintos</author>
+<link>https://arxiv.org/abs/2612.29316</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 10 ★</p><p><b>Authors:</b> Leeseok Kim, Luis Pedro García-Pintos</p><p><b>arXiv ID:</b> 2612.29316 (<a href="https://arxiv.org/abs/2612.29316">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29316">scirate</a>)</p><p><b>Abstract:</b></p><p>Learning the parameters of a many-body Hamiltonian from its Gibbs states is a fundamental task in quantum science. Despite substantial effort, whether optimal protocols exist across all temperature regimes has remained open even for one-dimensional (1D) systems. We close this gap by proposing a sample- and time-optimal protocol that learns unknown 1D finite-range Hamiltonians from their Gibbs states at any temperature β−1\beta^{-1}, using only local Pauli measurements. Building on the framework of Anshu et al. [\hrefhttps://www.nature.com/articles/s41567-021-01232-0Nature Physics \textbf17, 931-935 (2021)], we achieve optimal sample complexity by exploiting the spatial locality of thermal correlations to bound the propagation of errors from local expectation values to Hamiltonian parameters independently of the system size. Optimal time complexity follows from a new classical algorithm that computes all required local expectation values of nn-qubit 1D Gibbs states to accuracy ζ\zeta in time O(neO(β)ζ−p)\mathcal O(ne^{\mathcal O(\beta)}\zeta^{-p}) for any fixed p&gt;0p&gt;0. The same construction yields a classical algorithm for approximating the full Gibbs state in time eO(β)poly(n,1/ε)e^{\mathcal O(\beta)}\operatorname{poly}(n,1/\varepsilon), yielding, to our knowledge, the first polynomial-time guarantee for β=O(logn)\beta=\mathcal O(\log n).</p></p><p></p><p>Leeseok Kim, Luis Pedro García-Pintos</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29274</guid>
+<pubDate>Sun, 20 Dec 2026 17:50:44 GMT</pubDate>
+<title>[9★] The cost of independence in quantum state preparation and channel simulation</title>
+<author>Ludovico Lami, ..., Xin Wang, Chengkai Zhu</author>
+<link>https://arxiv.org/abs/2612.29274</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 9 ★</p><p><b>Authors:</b> Ludovico Lami, ..., Xin Wang, Chengkai Zhu</p><p><b>arXiv ID:</b> 2612.29274 (<a href="https://arxiv.org/abs/2612.29274">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29274">scirate</a>)</p><p><b>Abstract:</b></p><p>We show that, among all multipartite states with given bipartite marginals, the product of those marginals minimizes the entanglement cost. We establish an analogous result for the parallel simulation of quantum channels with prescribed marginal channels. This implies that correlations cannot lower the entanglement cost; however, we show that they can affect the rate at which the optimal fidelity of entanglement dilution decays when the supply of entanglement falls below this cost. Specifically, we prove that correlations among kk pairs can reduce the strong converse exponent by a factor of at most kk, and that this bound is tight. As applications, we characterize the parallel entanglement cost of a quantum channel as the asymptotic quantum communication rate per port guaranteed when only the common marginal channel is known, and the receiver has access to a complete environment measurement record. We further derive expressions for the classical and potential classical capacities of quantum channels in terms of entanglement cost and conditional entanglement cost, respectively.</p></p><p></p><p>Ludovico Lami, ..., Xin Wang, Chengkai Zhu</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.28529</guid>
+<pubDate>Sun, 20 Dec 2026 17:49:44 GMT</pubDate>
+<title>[6★] Classical capacity of low-noise quantum channels</title>
+<author>Munan Zhang, Kun Fang</author>
+<link>https://arxiv.org/abs/2612.28529</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 6 ★</p><p><b>Authors:</b> Munan Zhang, Kun Fang</p><p><b>arXiv ID:</b> 2612.28529 (<a href="https://arxiv.org/abs/2612.28529">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28529">scirate</a>)</p><p><b>Abstract:</b></p><p>The classical capacity of a quantum channel is the highest rate at which classical information can be transmitted with vanishing error probability. The Holevo--Schumacher--Westmoreland theorem expresses this capacity as the regularized Holevo information. We prove that regularization is unnecessary for all sufficiently low-noise channels, where the noise level is quantified by the optimal recovery error. We show that the largest noise threshold guaranteeing the single-letter formula for every channel of input dimension dd is 2−Θ(d)2^{-\Theta(d)}. This contrasts sharply with a recent result on quantum capacity, for which the corresponding threshold is Ω(1/d)\Omega(1/d).</p></p><p></p><p>Munan Zhang, Kun Fang</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.27864</guid>
+<pubDate>Sun, 20 Dec 2026 17:48:44 GMT</pubDate>
+<title>[5★] Variational error-generator optimization of quantum simulation circuits</title>
+<author>Minh C. Tran, Lukasz Cincio, Kunal Sharma</author>
+<link>https://arxiv.org/abs/2612.27864</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 5 ★</p><p><b>Authors:</b> Minh C. Tran, Lukasz Cincio, Kunal Sharma</p><p><b>arXiv ID:</b> 2612.27864 (<a href="https://arxiv.org/abs/2612.27864">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27864">scirate</a>)</p><p><b>Abstract:</b></p><p>We propose a framework for optimizing quantum circuits using their error generators in approximating time evolution unitaries. The error generator, expressed in the Pauli basis, can be efficiently approximated for each part of the circuit via the Magnus expansion and accumulated for the entire evolution using Pauli propagation. We demonstrate the framework in choosing the optimal Trotterization sequence and, subsequently, variationally minimizing the error in approximating time evolutions. Measuring error in the generator norm also turns each variational update into a quadratic optimization, resulting in faster descent than tensor-network alternatives. We apply this framework to simulate several one- and two-dimensional many-body Hamiltonians with short- and long-range interactions. We consider both unitary and state-dependent settings. In these examples, we observe several times smaller error relative to both second-order product formulas and tensor-network optimizations. This framework offers a promising route to shallower quantum-simulation circuits through classical optimization tailored to the Hamiltonian and the target state.</p></p><p></p><p>Minh C. Tran, Lukasz Cincio, Kunal Sharma</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29324</guid>
-<pubDate>Sat, 19 Dec 2026 17:48:35 GMT</pubDate>
-<title>[2★] Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes</title>
+<pubDate>Sun, 20 Dec 2026 17:47:44 GMT</pubDate>
+<title>[4★] Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes</title>
 <author>Lukas Haller, Roderich Moessner, Pieter W. Claeys</author>
 <link>https://arxiv.org/abs/2612.29324</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> Lukas Haller, Roderich Moessner, Pieter W. Claeys</p><p><b>arXiv ID:</b> 2612.29324 (<a href="https://arxiv.org/abs/2612.29324">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29324">scirate</a>)</p><p><b>Abstract:</b></p><p>The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC). For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide. We present a complete classification of the equivalence classes known as local complementation orbits for all labeled DH graphs. This directly yields an entanglement classification for the corresponding graph states that extends to all stabilizer states of entanglement width at most one. We show that these classes are fully determined by bipartite entanglement. In graph-theoretical terms, a DH graph is related by local complementations to every graph with the same cut-rank function, proving for DH graphs a conjecture of Bouchet that is false in general. Our classification builds on the split decomposition of graphs. We find a local complementation invariant bit for every junction of the strong split tree of the graph, i.e. every inner node with no graph vertex attached. The strong split tree and these bits completely specify each orbit, and a strong split tree with β\beta junctions carries exactly 2β2^\beta orbits. The tree and the bits are both determined by bipartite entanglement, with each bit given by the parity of the entanglement across a single bipartition read off from the tree. The classification is constructive and gives efficient algorithms to decide local equivalence in linear time, reach a normal form, and compute orbit sizes.</p></p><p></p><p>Lukas Haller, Roderich Moessner, Pieter W. Claeys</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 4 ★</p><p><b>Authors:</b> Lukas Haller, Roderich Moessner, Pieter W. Claeys</p><p><b>arXiv ID:</b> 2612.29324 (<a href="https://arxiv.org/abs/2612.29324">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29324">scirate</a>)</p><p><b>Abstract:</b></p><p>The classification of graphs is an important problem in both graph theory and quantum information. Graphs support a notion of local equivalence through local complementation, with the corresponding graph states in quantum information supporting a similar notion of equivalence under stochastic local operations and classical communication (SLOCC). For distance-hereditary (DH) graphs, whose graph states include GHZ, linear cluster, and repeater states, the two notions are known to coincide. We present a complete classification of the equivalence classes known as local complementation orbits for all labeled DH graphs. This directly yields an entanglement classification for the corresponding graph states that extends to all stabilizer states of entanglement width at most one. We show that these classes are fully determined by bipartite entanglement. In graph-theoretical terms, a DH graph is related by local complementations to every graph with the same cut-rank function, proving for DH graphs a conjecture of Bouchet that is false in general. Our classification builds on the split decomposition of graphs. We find a local complementation invariant bit for every junction of the strong split tree of the graph, i.e. every inner node with no graph vertex attached. The strong split tree and these bits completely specify each orbit, and a strong split tree with β\beta junctions carries exactly 2β2^\beta orbits. The tree and the bits are both determined by bipartite entanglement, with each bit given by the parity of the entanglement across a single bipartition read off from the tree. The classification is constructive and gives efficient algorithms to decide local equivalence in linear time, reach a normal form, and compute orbit sizes.</p></p><p></p><p>Lukas Haller, Roderich Moessner, Pieter W. Claeys</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29339</guid>
+<pubDate>Sun, 20 Dec 2026 17:46:44 GMT</pubDate>
+<title>[3★] Wigner's friend doesn't know quantum mechanics</title>
+<author>Alessio Serafini</author>
+<link>https://arxiv.org/abs/2612.29339</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Alessio Serafini</p><p><b>arXiv ID:</b> 2612.29339 (<a href="https://arxiv.org/abs/2612.29339">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29339">scirate</a>)</p><p><b>Abstract:</b></p><p>Like others before me, I would argue that the `paradoxes&#x27; that may arise from extended Wigner&#x27;s friend scenarios are proof that unwitnessed quantum measurements must result in an empirically relevant dephasing of the original quantum state (rather than pointing at any inconsistency in quantum theory itself). Although this has been essentially already remarked along similar lines of thought, I have deluded myself into believing that the present rendition of the argument is particularly clear, streamlined and possibly even of interest to some. The discussion around these friends of Wigner&#x27;s also naturally calls for reiterating the effectiveness of a rigorous operational description of the theory, which is laid out here and discussed in some detail. I of course do not claim that the latter, like any other description or interpretation of unaltered, orthodox quantum theory, is free from the measurement problem, which ultimately looms over this whole debate (as well as neighbouring ones) like an implacable sword of Damocles.</p></p><p></p><p>Alessio Serafini</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.28380</guid>
+<pubDate>Sun, 20 Dec 2026 17:45:44 GMT</pubDate>
+<title>[3★] Unstructured Random Circuits Form Unitary Designs Quickly</title>
+<author>Zhi Li</author>
+<link>https://arxiv.org/abs/2612.28380</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Zhi Li</p><p><b>arXiv ID:</b> 2612.28380 (<a href="https://arxiv.org/abs/2612.28380">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28380">scirate</a>)</p><p><b>Abstract:</b></p><p>How fast can unstructured random unitary circuits approach unitary design? We establish bounds that are jointly optimal in the number of qubits nn, the unitary design order kk, and the relative error ε\varepsilon across the entire range of kk, for both all-to-all 22-local and 1D1\mathrm{D} brickwall random circuits. In particular, for 2≤k≤3.99n2 \le k \le 3.99^n, our results establish that all-to-all circuits form ε\varepsilon-approximate relative kk-designs using Θ(n(k+log(n/ε)))\Theta\bigl(n(k + \log(n/\varepsilon))\bigr) gates, whereas 1D1\mathrm{D} brickwall circuits achieve the same in depth Θ(k+log(n/ε))\Theta\bigl(k + \log(n/\varepsilon)\bigr).</p></p><p></p><p>Zhi Li</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.27300</guid>
+<pubDate>Sun, 20 Dec 2026 17:44:44 GMT</pubDate>
+<title>[3★] EquaCert: Verifying Completeness Results for Quantum Circuits in Agda</title>
+<author>Xiaoning Bian, ..., John van de Wetering, Yuan Feng</author>
+<link>https://arxiv.org/abs/2612.27300</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 3 ★</p><p><b>Authors:</b> Xiaoning Bian, ..., John van de Wetering, Yuan Feng</p><p><b>arXiv ID:</b> 2612.27300 (<a href="https://arxiv.org/abs/2612.27300">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27300">scirate</a>)</p><p><b>Abstract:</b></p><p>A set of circuit equations is complete if every equation between circuits with the same semantics follows from it, and minimal if no equation can be derived from the others. Proofs of these properties involve long case analyses that can span hundreds of pages, making the details hard to check by hand. To address this, we extend an existing Agda library into EquaCert, a framework that divides the work between humans and machines. Humans set up shared definitions of circuits, matrix semantics, and group presentations. LLM coding agents then state each paper&#x27;s main theorem over these definitions and write the proofs following the papers&#x27; arguments, and Agda checks them. A human therefore need only compare each formalization&#x27;s equations, gate semantics, and theorem statement with those of the paper. Using EquaCert, we check the main results of sixteen papers, fifteen on completeness and one on minimality. These results cover discrete gate sets such as Clifford, Clifford+T, and Toffoli-Hadamard, on qubits or qudits of every odd prime dimension. We verify fourteen of them and fix mathematical errors we find in the remaining two. We demonstrate EquaCert&#x27;s ability to help prove new results by presenting a new complete equational theory: seven equations that are complete for four-bit reversible circuits over the gate set X, CX, CCX. We expect EquaCert to help with other open completeness problems, especially for quantum circuits in higher dimensions. To further promote adoptability, we also provide a Lean version of EquaCert, with its theorems stated over Mathlib&#x27;s standard definitions.</p></p><p></p><p>Xiaoning Bian, ..., John van de Wetering, Yuan Feng</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29409</guid>
+<pubDate>Sun, 20 Dec 2026 17:43:44 GMT</pubDate>
+<title>[2★] The price of reversing unknown quantum noise</title>
+<author>Chenxu Li, Caisheng Cheng</author>
+<link>https://arxiv.org/abs/2612.29409</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> Chenxu Li, Caisheng Cheng</p><p><b>arXiv ID:</b> 2612.29409 (<a href="https://arxiv.org/abs/2612.29409">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29409">scirate</a>)</p><p><b>Abstract:</b></p><p>An unknown unitary can be inverted exactly with finitely many black-box queries. For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes&#x27; rule, and one may expect that it, too, can be implemented exactly from finitely many queries to the unknown channel. We show that this fails already for unital noise, even with the aid from indefinite causal order. At the uniform prior, the worst-case cost for unital channels in dimension dd of Kraus rank at most rr is Θ(d2r/ε)\Theta(d^2r/\varepsilon) ordinary queries for error 0&lt;ε≤1/40&lt;\varepsilon\le1/4 and 2≤r≤d22\le r\le d^2. Raising the rank cap from one to two thus changes an exact task of cost Θ(d2)\Theta(d^2) into one whose cost diverges with the precision. The transpose-channel decoder of quantum error correction inherits the exact impossibility and the ordinary-query lower bounds. Access to the environment output of a forward dilation suffices for the quantum switch but does not suffice for universal exact Petz recovery with finitely many calls. For unital channels at the uniform prior, a unitary extension suffices.</p></p><p></p><p>Chenxu Li, Caisheng Cheng</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29320</guid>
+<pubDate>Sun, 20 Dec 2026 17:42:44 GMT</pubDate>
+<title>[2★] Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors</title>
+<author>Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</author>
+<link>https://arxiv.org/abs/2612.29320</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</p><p><b>arXiv ID:</b> 2612.29320 (<a href="https://arxiv.org/abs/2612.29320">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29320">scirate</a>)</p><p><b>Abstract:</b></p><p>As superconducting quantum processors grow in size, modelling large (sub)systems becomes essential to device design and calibration, since residual couplings between nearby modes produce effects that models of small subsystems cannot capture. Such modelling is intrinsically challenging. The Hilbert space grows exponentially with the number of modes, which restricts exact diagonalization to small subsystems. Further, the relevant states (such as computational basis states) are excited dressed states that must often be identified with the bare states from which they originate, in a spectrum that becomes denser with system size. Here, we introduce the shift-invert matrix-product-state branch analysis (SIMBA), which tracks the dressed eigenstate from a chosen bare product state as interactions are gradually turned on. At every step, the state and energy obtained at the previous step serve as the initial state and target energy of a shift-invert calculation on matrix product states. Expressing the Floquet problem in Shirley space extends the method to driven systems. We illustrate SIMBA on two-dimensional arrays of transmon qubits connected by tunable transmon couplers. We compute all single-excitation dressed states of an array of 77 qubits and 136 couplers, with a Hilbert space of dimension ∼10111\sim10^{111}, and identify which of them delocalize. In a 5×55\times5 array, we resolve the shifts of the residual ZZ interaction induced by two excited couplers with an estimated error of at most 10 Hz. In the same array under readout drive, with a Hilbert space of dimension ∼1036\sim10^{36}, we locate a measurement-induced transition in which the excitation of the measured qubit is transferred to two couplers. These examples illustrate the kind of information that SIMBA gives access to for devices beyond the reach of exact diagonalization.</p></p><p></p><p>Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29299</guid>
+<pubDate>Sun, 20 Dec 2026 17:41:44 GMT</pubDate>
+<title>[2★] Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors</title>
+<author>William Gay, Fernando Granha Jeronimo</author>
+<link>https://arxiv.org/abs/2612.29299</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> William Gay, Fernando Granha Jeronimo</p><p><b>arXiv ID:</b> 2612.29299 (<a href="https://arxiv.org/abs/2612.29299">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29299">scirate</a>)</p><p><b>Abstract:</b></p><p>How much noise can a quantum computer withstand when the noise is chosen by an adversary? We prove that universal quantum computation can tolerate adversarial faults on a constant fraction of all physical qubits at every time step, with constant space overhead. The adversary may choose its targets adaptively, act coherently and keep a quantum memory, and the simulation is nevertheless exact. We assume encoded inputs, ideal final decoding and free noiseless classical computation. This gives an adversarial counterpart of the constant-overhead quantum fault-tolerance theorem. In fact the space overhead can be made arbitrarily close to one. For every fixed 0&lt;ε≤1/20 &lt; \varepsilon \le 1/2 and all sufficiently large LL, every unitary Clifford-Toffoli circuit on LL qubits with tt Toffoli gates has an exact encoded simulation on N≤(1+ε)LN\le(1+\varepsilon)L physical qubits, ancillas included, with depth ε−O(1)(L+t)\varepsilon^{-O(1)}(L+t), that tolerates a fault budget of εO(1)N\varepsilon^{O(1)}N at input and in every layer. Previously, Breuckmann, Golowich, and Vazirani achieved an almost-linear fault budget with polynomial width, so that the guaranteed fraction of faults vanishes as the computer grows. We raise the fraction to a constant and reduce the width to (1+ε)L(1+\varepsilon)L, at the cost of a sequential simulation.</p></p><p></p><p>William Gay, Fernando Granha Jeronimo</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.28837</guid>
+<pubDate>Sun, 20 Dec 2026 17:40:44 GMT</pubDate>
+<title>[2★] Statistical mechanics of quantum resources in doped Clifford matchgate circuits</title>
+<author>Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</author>
+<link>https://arxiv.org/abs/2612.28837</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</p><p><b>arXiv ID:</b> 2612.28837 (<a href="https://arxiv.org/abs/2612.28837">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28837">scirate</a>)</p><p><b>Abstract:</b></p><p>Quantum resources characterize the nonclassical nature of quantum many-body systems. Quantified by nonlinear functionals of the state, their out-of-equilibrium behavior has been studied mostly numerically in small systems, leaving the thermodynamic limit largely unexplored. Here, we study a class of dynamical models that admit a simple, unifying statistical-mechanical framework to keep track of multiple quantum resources at once: doped Clifford matchgate circuits. These models intersperse unitary gates that are free for both fermionic non-Gaussianity and nonstabilizerness with controlled injection (doping) of non-Gaussianity and/or magic. Their analytical tractability stems from the baseline: without doping, the evolution reduces to a diffusive model of Majorana pairs (arcs), previously used to capture diffusive entanglement growth and here extended to the participation entropy. Doping at rate qq with SWAP gates breaks Gaussianity while preserving the Clifford structure, driving the late-time evolution to random stabilizer states and revealing a sharp hierarchy of timescales at low doping: non-Gaussianity becomes extensive first on tNG∼q−1t_{\rm NG}\sim q^{-1} following a parameter-free analytical growth law; the participation entropy equilibrates parametrically later, requiring times at least of order q−1lnNq^{-1}\ln N; and entanglement, strictly bounded above by non-Gaussianity beyond the Gaussian contribution, saturates to a volume law on the timescale tsat∼N/√qt_{\rm sat}\sim N/\sqrt{q}, parametrically exceeding both tNGt_{\rm NG} and the q−1lnNq^{-1}\ln N saturation scale of non-Gaussianity. Finally, when both stabilizerness and Gaussianity are broken via ZZZZ-rotated fSWAP doping, unraveling the circuit into Clifford trajectories extends this description at a rescaled doping rate, reproducing the leading non-Gaussianity growth and the subsystem purity up to trajectory-interference terms.</p></p><p></p><p>Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.28634</guid>
+<pubDate>Sun, 20 Dec 2026 17:39:44 GMT</pubDate>
+<title>[2★] Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots</title>
+<author>André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</author>
+<link>https://arxiv.org/abs/2612.28634</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 2 ★</p><p><b>Authors:</b> André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</p><p><b>arXiv ID:</b> 2612.28634 (<a href="https://arxiv.org/abs/2612.28634">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28634">scirate</a>)</p><p><b>Abstract:</b></p><p>Since its publication in 1994, Shor&#x27;s algorithm, which factors integers in quantum polynomial time, has been studied extensively. At the logical level, where the quantum machine is assumed to be noise-free, successive works have reduced the number of logical qubits needed to factor RSA-2048. In the last decade, it went from around 6,000 to around 1,400, at the price of an increase in Toffoli count from about three billion to about 6.5 billion (roughly 0.7 billion per shot on average). These improvements target the three main stages of the algorithm. The classical pre-processing sets up a sound basis and precomputed values. The quantum computation evaluates a periodic function and recovers its period. Finally, the classical post-processing recovers the factors from this period through classical computation. In this work, we propose one improvement at each of these stages. The first comes from an analysis of how RSA-2048 moduli are generated in practice. Their structure lets us save a handful of qubits. The second changes encodings in the computation basis to the phase encoding for some arithmetic, saving a couple of dozen qubits. The third recasts the classical post-processing as a multi-logarithm problem with small exponents, which recovers the logarithm from fewer runs on the quantum computer. Together, these three improvements yield significant savings. At the same qubit count as the state-of-the-art, they reduce the Toffoli count by up to 20%. At the same number of Toffoli gates as the state-of-the-art, they reduce the qubit count by about 100 logical qubits. Pushing the space-time trade-off further, the number of logical qubits can be reduced to about 1,200, at the cost of slightly fewer than four times as many Toffoli gates.</p></p><p></p><p>André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27374</guid>
-<pubDate>Sat, 19 Dec 2026 17:47:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:38:44 GMT</pubDate>
 <title>[2★] Optimal multifunction estimation in quantum sensor networks</title>
 <author>Lorcán O Conlon, ..., Jacob Bringewatt, Alexey V. Gorshkov</author>
 <link>https://arxiv.org/abs/2612.27374</link>
@@ -150,7 +206,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29436</guid>
-<pubDate>Sat, 19 Dec 2026 17:46:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:37:44 GMT</pubDate>
 <title>[1★] Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics</title>
 <author>Guglielmo Pellitteri, Antonio D'Abbruzzo, Vasco Cavina</author>
 <link>https://arxiv.org/abs/2612.29436</link>
@@ -158,23 +214,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29426</guid>
-<pubDate>Sat, 19 Dec 2026 17:45:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:36:44 GMT</pubDate>
 <title>[1★] Quantum phase-space lithography</title>
 <author>Wonyong Chung</author>
 <link>https://arxiv.org/abs/2612.29426</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Wonyong Chung</p><p><b>arXiv ID:</b> 2612.29426 (<a href="https://arxiv.org/abs/2612.29426">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29426">scirate</a>)</p><p><b>Abstract:</b></p><p>For an electron in a strong perpendicular magnetic field, the guiding-center coordinates form a canonical pair, [ˆX,ˆY]=+i\lB2[\hat X,\hat Y]=+i\lB^2: the drift plane is a phase space whose both coordinates are laboratory coordinates, and the frozen-index guiding-center mode has no frequency of its own, so a laboratory-static electrode pattern is its complete Hamiltonian. We develop this fact into a quantitative design method, quantum phase-space lithography: a constructive transfer function mapping gate voltages to projected guiding-center Hamiltonians through the electrostatic standoff kernel and the Landau form factor. There is no rotating frame, no resonant drive, and no rotating-wave approximation anywhere. Jointly programmed static magnetic and electric field profiles supply input and output on one exactly solvable theory backbone. The method&#x27;s first target is the quantum Hall plateau transition, whose critical theory has stayed unsettled through thirty-five years. No experiment separates the interactions, disorder correlations, and dephasing, because every sample is many-electron and no material retunes its own disorder. Drawn disorder removes all three: a one-electron experiment has no interactions by construction; a drawn random landscape resamples at a thousand realizations per chip. The second program is a drawn lattice realizing the Hofstadter problem with flux per cell set by pitch and field. The same write chain realizes the hardware-encoded Gottesman--Kitaev--Preskill lattice. Every opening measurement runs without guiding-center phase coherence, which is the one number no existing measurement determines. The coherence time at lithographic standoffs has a calculable Johnson floor, an unmeasured surface channel, and a self-hosted measurement that is the program&#x27;s opening experiment.</p></p><p></p><p>Wonyong Chung</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29409</guid>
-<pubDate>Sat, 19 Dec 2026 17:44:35 GMT</pubDate>
-<title>[1★] The price of reversing unknown quantum noise</title>
-<author>Chenxu Li, Caisheng Cheng</author>
-<link>https://arxiv.org/abs/2612.29409</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Chenxu Li, Caisheng Cheng</p><p><b>arXiv ID:</b> 2612.29409 (<a href="https://arxiv.org/abs/2612.29409">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29409">scirate</a>)</p><p><b>Abstract:</b></p><p>An unknown unitary can be inverted exactly with finitely many black-box queries. For noisy channels the canonical reversal is the Petz recovery map, the quantum analogue of Bayes&#x27; rule, and one may expect that it, too, can be implemented exactly from finitely many queries to the unknown channel. We show that this fails already for unital noise, even with the aid from indefinite causal order. At the uniform prior, the worst-case cost for unital channels in dimension dd of Kraus rank at most rr is Θ(d2r/ε)\Theta(d^2r/\varepsilon) ordinary queries for error 0&lt;ε≤1/40&lt;\varepsilon\le1/4 and 2≤r≤d22\le r\le d^2. Raising the rank cap from one to two thus changes an exact task of cost Θ(d2)\Theta(d^2) into one whose cost diverges with the precision. The transpose-channel decoder of quantum error correction inherits the exact impossibility and the ordinary-query lower bounds. Access to the environment output of a forward dilation suffices for the quantum switch but does not suffice for universal exact Petz recovery with finitely many calls. For unital channels at the uniform prior, a unitary extension suffices.</p></p><p></p><p>Chenxu Li, Caisheng Cheng</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29236</guid>
-<pubDate>Sat, 19 Dec 2026 17:43:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:35:44 GMT</pubDate>
 <title>[1★] Classical capacity of quantum channels: Optimal signals and regularization</title>
 <author>Siddhartha Das</author>
 <link>https://arxiv.org/abs/2612.29236</link>
@@ -182,23 +230,23 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29163</guid>
-<pubDate>Sat, 19 Dec 2026 17:42:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:34:44 GMT</pubDate>
 <title>[1★] Quantum Interior Point Methods for Second-Order Cone Optimization Problems</title>
 <author>Brandon Augustino, ..., Tamás Terlaky, Luis Zuluaga</author>
 <link>https://arxiv.org/abs/2612.29163</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Brandon Augustino, ..., Tamás Terlaky, Luis Zuluaga</p><p><b>arXiv ID:</b> 2612.29163 (<a href="https://arxiv.org/abs/2612.29163">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29163">scirate</a>)</p><p><b>Abstract:</b></p><p>We present an inexact-feasible quantum interior point method for second-order conic optimization problems. Our analysis establishes the polynomial convergence for a short-step primal-dual algorithm based on the Monteiro-Zhang (MZ) family of directions. These results combine recent progress in quantum linear system solvers and the block-encoding technique with a classical optimization tool known as iterative refinement. In the presence of quantum-accessible storage (also known as QRAM), we are able to obtain speedups in terms of the size of the problem, at the price of a quadratic dependence on an upper bound for the condition number of the constraint matrix A.</p></p><p></p><p>Brandon Augustino, ..., Tamás Terlaky, Luis Zuluaga</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.28837</guid>
-<pubDate>Sat, 19 Dec 2026 17:41:35 GMT</pubDate>
-<title>[1★] Statistical mechanics of quantum resources in doped Clifford matchgate circuits</title>
-<author>Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</author>
-<link>https://arxiv.org/abs/2612.28837</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</p><p><b>arXiv ID:</b> 2612.28837 (<a href="https://arxiv.org/abs/2612.28837">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28837">scirate</a>)</p><p><b>Abstract:</b></p><p>Quantum resources characterize the nonclassical nature of quantum many-body systems. Quantified by nonlinear functionals of the state, their out-of-equilibrium behavior has been studied mostly numerically in small systems, leaving the thermodynamic limit largely unexplored. Here, we study a class of dynamical models that admit a simple, unifying statistical-mechanical framework to keep track of multiple quantum resources at once: doped Clifford matchgate circuits. These models intersperse unitary gates that are free for both fermionic non-Gaussianity and nonstabilizerness with controlled injection (doping) of non-Gaussianity and/or magic. Their analytical tractability stems from the baseline: without doping, the evolution reduces to a diffusive model of Majorana pairs (arcs), previously used to capture diffusive entanglement growth and here extended to the participation entropy. Doping at rate qq with SWAP gates breaks Gaussianity while preserving the Clifford structure, driving the late-time evolution to random stabilizer states and revealing a sharp hierarchy of timescales at low doping: non-Gaussianity becomes extensive first on tNG∼q−1t_{\rm NG}\sim q^{-1} following a parameter-free analytical growth law; the participation entropy equilibrates parametrically later, requiring times at least of order q−1lnNq^{-1}\ln N; and entanglement, strictly bounded above by non-Gaussianity beyond the Gaussian contribution, saturates to a volume law on the timescale tsat∼N/√qt_{\rm sat}\sim N/\sqrt{q}, parametrically exceeding both tNGt_{\rm NG} and the q−1lnNq^{-1}\ln N saturation scale of non-Gaussianity. Finally, when both stabilizerness and Gaussianity are broken via ZZZZ-rotated fSWAP doping, unraveling the circuit into Clifford trajectories extends this description at a rescaled doping rate, reproducing the leading non-Gaussianity growth and the subsystem purity up to trajectory-interference terms.</p></p><p></p><p>Emanuele Tirrito, ..., Alessio Paviglianiti, Xhek Turkeshi</p><p></p>]]></content:encoded>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.29085</guid>
+<pubDate>Sun, 20 Dec 2026 17:33:44 GMT</pubDate>
+<title>[1★] ProcessTensors.jl: An ITensor-native framework for non-Markovian open quantum dynamics</title>
+<author>Gauthameshwar S., ..., Dario Poletti, Kavan Modi</author>
+<link>https://arxiv.org/abs/2612.29085</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Gauthameshwar S., ..., Dario Poletti, Kavan Modi</p><p><b>arXiv ID:</b> 2612.29085 (<a href="https://arxiv.org/abs/2612.29085">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29085">scirate</a>)</p><p><b>Abstract:</b></p><p>We present ProcessTensors.jl, a Julia package for constructing and interrogating process tensors using ITensor. Alongside the software, we present the theory of quantum stochastic processes from the ground up, taking a pedagogical approach that connects mathematical expressions to tensor diagrams, tagged ITensor indices, and working code. Through guided examples, we demonstrate how to construct process tensors, apply sequences of quantum instruments, and design multi-time experiments using testers with ancillary quantum systems. While the package offers research-grade numerical tools, both the software and this paper are designed to enable students and researchers with little prior experience in the field to incorporate process tensors into their own research. We review the current landscape of process tensor software, benchmark our implementation of the Automated Compression of Environments (ACE) algorithm against the original C++ implementation, and outline future extensions, including improved ACE compression, driven and dissipative bath modes, Gaussian PT-TEMPO, and chain-mapped environments. Our broader aim is to make process tensor methods accessible to a wider scientific community and encourage their development and application across diverse areas of physics.</p></p><p></p><p>Gauthameshwar S., ..., Dario Poletti, Kavan Modi</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28487</guid>
-<pubDate>Sat, 19 Dec 2026 17:40:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:32:44 GMT</pubDate>
 <title>[1★] Echoes of the Past: Two Modes of Collapse in Quantum Statistical Complexity</title>
 <author>Rishi Sundar, ..., Bryony Cluskey, Thomas J. Elliott</author>
 <link>https://arxiv.org/abs/2612.28487</link>
@@ -206,7 +254,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28325</guid>
-<pubDate>Sat, 19 Dec 2026 17:39:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:31:44 GMT</pubDate>
 <title>[1★] On Noise Robustness in Quantum Computational Sensing</title>
 <author>Satyam Pandey, Prabhat Anand, M. Girish Chandra</author>
 <link>https://arxiv.org/abs/2612.28325</link>
@@ -214,31 +262,39 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28146</guid>
-<pubDate>Sat, 19 Dec 2026 17:38:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:30:44 GMT</pubDate>
 <title>[1★] Quadratic Approximate Degradability Is Universal Near the Identity</title>
 <author>Yen-Chi Lee, Min-Hsiu Hsieh</author>
 <link>https://arxiv.org/abs/2612.28146</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Yen-Chi Lee, Min-Hsiu Hsieh</p><p><b>arXiv ID:</b> 2612.28146 (<a href="https://arxiv.org/abs/2612.28146">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28146">scirate</a>)</p><p><b>Abstract:</b></p><p>How accurately can a receiver reconstruct the environment output of a quantum channel near the identity? For every finite-dimensional channel N:A→A\mathcal{N}:A\to A with ε=‖N−idA‖⋄\varepsilon=\|\mathcal{N}-\mathrm{id}_A\|_{\diamond}, we construct an approximate degrading map with diamond-norm error at most 6ε26\varepsilon^2, a bound independent of both the system dimension and the Kraus rank. Our construction uses a first-order correction to the noise Kraus operators and improves the exponent in the general bound of Leditzky, Leung, and Smith from 3/23/2 to 22. For mixtures Np=(1−p)id+pΦ\mathcal{N}_p=(1-p)\mathrm{id}+p\Phi with an arbitrary fixed channel Φ\Phi, we derive an exact formula for the quadratic coefficient of the optimal reconstruction error as p↓0p\downarrow0. This coefficient depends only on the commutators of the Kraus operators of Φ\Phi and vanishes if and only if these operators commute pairwise. Taking Φ\Phi to be a reset channel shows that the exponent 22 is optimal in every fixed dimension d≥2d\geq 2. For every fixed Φ\Phi, the same first-order correction attains the optimal quadratic coefficient when applied directly to the Kraus representation induced by the mixture.</p></p><p></p><p>Yen-Chi Lee, Min-Hsiu Hsieh</p><p></p>]]></content:encoded>
 </item>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.28059</guid>
+<pubDate>Sun, 20 Dec 2026 17:29:44 GMT</pubDate>
+<title>[1★] Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality</title>
+<author>Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</author>
+<link>https://arxiv.org/abs/2612.28059</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</p><p><b>arXiv ID:</b> 2612.28059 (<a href="https://arxiv.org/abs/2612.28059">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28059">scirate</a>)</p><p><b>Abstract:</b></p><p>Entanglement, steering, and Bell nonlocality are distinct forms of quantum correlations that underpin our current understanding of quantum theory. A central problem is to characterise and identify the quantum states capable of exhibiting these correlations, which is in general a very difficult task. Even for the simplest case of two qubits, while entanglement is easily characterised by partial transposition, deciding whether a given two-qubit state can manifest Bell nonlocality or steering is considerably more challenging. In this work, we gather, refine, and implement in a user-friendly way computational methods that either certify the existence of local hidden-state (LHS) and local hidden-variable (LHV) models or demonstrate violations of steering and Bell inequalities for two-qubit states under projective measurements. Our code is openly available as a Julia package named Capibara.jl. We apply these methods to estimate, with respect to the Hilbert-Schmidt measure, the relative volumes of two-qubit states that are unsteerable, one-way steerable, and Bell local, values we contrast with the volume of separable qubit pairs. Moreover, we obtain LHV models for partially entangled two-qubit states subjected to different noise models. In particular, we construct an exact LHV model for all projective measurements on the two-qubit Werner state with visibility η≈0.69106\eta \approx 0.69106. This model additionally certifies an analytical upper bound on the Grothendieck constant of order three, KG(3)&lt;1.44705K_G(3) &lt; 1.44705.</p></p><p></p><p>Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.27899</guid>
+<pubDate>Sun, 20 Dec 2026 17:28:44 GMT</pubDate>
+<title>[1★] An Efficient End-to-End Quantum Algorithm for the Steady Stokes Equations</title>
+<author>Haochen Lyu, Dong An, Yong Xu</author>
+<link>https://arxiv.org/abs/2612.27899</link>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Haochen Lyu, Dong An, Yong Xu</p><p><b>arXiv ID:</b> 2612.27899 (<a href="https://arxiv.org/abs/2612.27899">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27899">scirate</a>)</p><p><b>Abstract:</b></p><p>We develop an end-to-end quantum algorithm for solving the dd-dimensional steady Stokes equations. Starting from a marker-and-cell (MAC) discretization, our algorithm constructs efficiently implementable quantum inputs for the resulting saddle-point system and applies quantum linear system solver to prepare the solution state, from which physically relevant quantities can be extracted, completing the computational pipeline from discretization to observable estimation. We further establish the end-to-end algorithmic complexity for computing the target physical observables. In particular, for a given tolerance ϵ\epsilon, estimating a regional kinetic energy fraction costs ˜O(ϵ−2)\widetilde{O}\left(\epsilon^{-2}\right), achieving a polynomial improvement in accuracy in the unpreconditioned setting over the classical minimum residual (MINRES) method in dimensions d≥3d\ge 3.</p></p><p></p><p>Haochen Lyu, Dong An, Yong Xu</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27338</guid>
-<pubDate>Sat, 19 Dec 2026 17:37:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:27:44 GMT</pubDate>
 <title>[1★] A unified algebraic framework for quantum reference frames</title>
 <author>Alberto Spalvieri, ..., Anne-Catherine de la Hamette, Časlav Brukner</author>
 <link>https://arxiv.org/abs/2612.27338</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Alberto Spalvieri, ..., Anne-Catherine de la Hamette, Časlav Brukner</p><p><b>arXiv ID:</b> 2612.27338 (<a href="https://arxiv.org/abs/2612.27338">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27338">scirate</a>)</p><p><b>Abstract:</b></p><p>We present a simple unified algebraic framework that reproduces all current approaches to ideal quantum reference frames (QRFs) for NN particles on a line. The framework rests on three conceptual elements: (I) the degree of belief in an external structure, (II) the choice of quantum reference systems and the observables defined relative to them, as described from the perspective of a hypothetical external agent, and (III) the set of observables actually directly accessible to the internal agents. Within it, all these approaches to QRFs are recovered using only standard quantum information tools. The result is a clear overview of the landscape of approaches and their connections, complemented by an interactive meta-map. We find that, in this setting, all approaches are realizations of standard quantum mechanics in different tensor product structures and with different accessible information. In particular, the distinction between physical and gauge symmetries in some of these approaches reduces to a difference in belief about the external structure, with no operational consequences for internal agents. Finally, we discuss the limitations of this idealized setting, in which a Heisenberg cut shared by all agents sidesteps the description of preparation and measurement within the perspectives, and argue that genuinely new features require non-ideal frames or perspective-dependent Heisenberg cuts.</p></p><p></p><p>Alberto Spalvieri, ..., Anne-Catherine de la Hamette, Časlav Brukner</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.27300</guid>
-<pubDate>Sat, 19 Dec 2026 17:36:35 GMT</pubDate>
-<title>[1★] EquaCert: Verifying Completeness Results for Quantum Circuits in Agda</title>
-<author>Xiaoning Bian, ..., John van de Wetering, Yuan Feng</author>
-<link>https://arxiv.org/abs/2612.27300</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 1 ★</p><p><b>Authors:</b> Xiaoning Bian, ..., John van de Wetering, Yuan Feng</p><p><b>arXiv ID:</b> 2612.27300 (<a href="https://arxiv.org/abs/2612.27300">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27300">scirate</a>)</p><p><b>Abstract:</b></p><p>A set of circuit equations is complete if every equation between circuits with the same semantics follows from it, and minimal if no equation can be derived from the others. Proofs of these properties involve long case analyses that can span hundreds of pages, making the details hard to check by hand. To address this, we extend an existing Agda library into EquaCert, a framework that divides the work between humans and machines. Humans set up shared definitions of circuits, matrix semantics, and group presentations. LLM coding agents then state each paper&#x27;s main theorem over these definitions and write the proofs following the papers&#x27; arguments, and Agda checks them. A human therefore need only compare each formalization&#x27;s equations, gate semantics, and theorem statement with those of the paper. Using EquaCert, we check the main results of sixteen papers, fifteen on completeness and one on minimality. These results cover discrete gate sets such as Clifford, Clifford+T, and Toffoli-Hadamard, on qubits or qudits of every odd prime dimension. We verify fourteen of them and fix mathematical errors we find in the remaining two. We demonstrate EquaCert&#x27;s ability to help prove new results by presenting a new complete equational theory: seven equations that are complete for four-bit reversible circuits over the gate set X, CX, CCX. We expect EquaCert to help with other open completeness problems, especially for quantum circuits in higher dimensions. To further promote adoptability, we also provide a Lean version of EquaCert, with its theorems stated over Mathlib&#x27;s standard definitions.</p></p><p></p><p>Xiaoning Bian, ..., John van de Wetering, Yuan Feng</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27233</guid>
-<pubDate>Sat, 19 Dec 2026 17:35:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:26:44 GMT</pubDate>
 <title>[1★] On the Low-Noise Quantum Capacity of the Depolarizing Channel</title>
 <author>Hassan Khodaiemehr, Chen Feng</author>
 <link>https://arxiv.org/abs/2612.27233</link>
@@ -246,7 +302,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29440</guid>
-<pubDate>Sat, 19 Dec 2026 17:34:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:25:44 GMT</pubDate>
 <title>[0★] Algebraic structures from lattice surgery on Hopf-algebra surface codes</title>
 <author>Da-Chuan Lu</author>
 <link>https://arxiv.org/abs/2612.29440</link>
@@ -254,7 +310,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29433</guid>
-<pubDate>Sat, 19 Dec 2026 17:33:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:24:44 GMT</pubDate>
 <title>[0★] Imaging spin-glass formation one flip at a time</title>
 <author>David Atri Schuller, ..., Brendan P. Marsh, Benjamin L. Lev</author>
 <link>https://arxiv.org/abs/2612.29433</link>
@@ -262,7 +318,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29425</guid>
-<pubDate>Sat, 19 Dec 2026 17:32:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:23:44 GMT</pubDate>
 <title>[0★] Mixed electric-magnetic basis for Hamiltonian SU(3) simulations</title>
 <author>Irian D'Andrea, Dorota M. Grabowska, Christian W. Bauer</author>
 <link>https://arxiv.org/abs/2612.29425</link>
@@ -270,7 +326,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29419</guid>
-<pubDate>Sat, 19 Dec 2026 17:31:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:22:44 GMT</pubDate>
 <title>[0★] Squeezing and upconversion with adiabatic guiding-center control</title>
 <author>Wonyong Chung</author>
 <link>https://arxiv.org/abs/2612.29419</link>
@@ -278,7 +334,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29417</guid>
-<pubDate>Sat, 19 Dec 2026 17:30:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:21:44 GMT</pubDate>
 <title>[0★] Continuous non-invertible symmetries in the Potts model</title>
 <author>Arkya Chatterjee, Nathanan Tantivasadakarn</author>
 <link>https://arxiv.org/abs/2612.29417</link>
@@ -286,7 +342,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29407</guid>
-<pubDate>Sat, 19 Dec 2026 17:29:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:20:44 GMT</pubDate>
 <title>[0★] Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model</title>
 <author>Ashirbad Padhan, ..., Michele Filippone, Nicolas Laflorencie</author>
 <link>https://arxiv.org/abs/2612.29407</link>
@@ -294,7 +350,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29381</guid>
-<pubDate>Sat, 19 Dec 2026 17:28:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:19:44 GMT</pubDate>
 <title>[0★] 3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states</title>
 <author>Joshua Lin, ..., Alessandro Lovato, Yong Zhao</author>
 <link>https://arxiv.org/abs/2612.29381</link>
@@ -302,7 +358,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29371</guid>
-<pubDate>Sat, 19 Dec 2026 17:27:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:18:44 GMT</pubDate>
 <title>[0★] The Thermodynamic Value of Prediction with Quantum Memory</title>
 <author>Franz Gerhold, Lukas J. Fiderer</author>
 <link>https://arxiv.org/abs/2612.29371</link>
@@ -310,7 +366,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29370</guid>
-<pubDate>Sat, 19 Dec 2026 17:26:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:17:44 GMT</pubDate>
 <title>[0★] False vacuum decay near a tricritical point on quantum hardware</title>
 <author>Joana Fraxanet, ..., Simon Williams, Matthew Wingate</author>
 <link>https://arxiv.org/abs/2612.29370</link>
@@ -318,7 +374,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29365</guid>
-<pubDate>Sat, 19 Dec 2026 17:25:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:16:44 GMT</pubDate>
 <title>[0★] Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality</title>
 <author>Yu-Ping Lin, ..., Lars Tornberg, Anders Broo</author>
 <link>https://arxiv.org/abs/2612.29365</link>
@@ -326,7 +382,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29350</guid>
-<pubDate>Sat, 19 Dec 2026 17:24:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:15:44 GMT</pubDate>
 <title>[0★] Certified mirror randomized benchmarking without assuming exponential decay</title>
 <author>Nicolo Colombo</author>
 <link>https://arxiv.org/abs/2612.29350</link>
@@ -334,39 +390,23 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29332</guid>
-<pubDate>Sat, 19 Dec 2026 17:23:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:14:44 GMT</pubDate>
 <title>[0★] Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks</title>
 <author>Shmuel Lorber, Yonatan Dubi</author>
 <link>https://arxiv.org/abs/2612.29332</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Shmuel Lorber, Yonatan Dubi</p><p><b>arXiv ID:</b> 2612.29332 (<a href="https://arxiv.org/abs/2612.29332">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29332">scirate</a>)</p><p><b>Abstract:</b></p><p>In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected changes. Examples include the LH2 light-harvesting complex, where excitations enter at different sites, and quantum classification networks, where each input vector is a different injected state. Standard methods recompute the non-equilibrium steady state (NESS) for every injected state, and a weak source makes each calculation stiff, both resulting in increased computational cost. We show that when excitations are injected from a vacuum state into a source state ρ0\rho_0 and eventually return to it, the Liouvillian depends on ρ0\rho_0 only through a rank-one term, L=A+γ|ρ0⟩⟩⟨⟨0|\mathcal{L}=A+\gamma|\rho_0\rangle\rangle\langle\langle 0|, where AA does not depend on the source (and hence only evaluated once). The source-specific NESS is then exactly ρst=A−1ρ0/Tr(A−1ρ0)\rho_{\mathrm{st}}=A^{-1}\rho_0/\mathrm{Tr}(A^{-1}\rho_0) (which holds if the network has no dark or trapped states). One factorization therefore serves every source, reducing computational cost substantially. Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at machine precision for injection rates sixteen orders of magnitude below the internal dynamics. The same factorization gives exact gradients of any steady-state observable at the cost of one extra solve, which opens NESS optimization to gradient-based methods. For quantum classification networks, it speeds up training by up to ∼\sim350-fold relative to the published null-space route (a dense SVD for every input), and by up to 39-fold relative to a sparse direct solve for every input.</p></p><p></p><p>Shmuel Lorber, Yonatan Dubi</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29320</guid>
-<pubDate>Sat, 19 Dec 2026 17:22:35 GMT</pubDate>
-<title>[0★] Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors</title>
-<author>Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</author>
-<link>https://arxiv.org/abs/2612.29320</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</p><p><b>arXiv ID:</b> 2612.29320 (<a href="https://arxiv.org/abs/2612.29320">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29320">scirate</a>)</p><p><b>Abstract:</b></p><p>As superconducting quantum processors grow in size, modelling large (sub)systems becomes essential to device design and calibration, since residual couplings between nearby modes produce effects that models of small subsystems cannot capture. Such modelling is intrinsically challenging. The Hilbert space grows exponentially with the number of modes, which restricts exact diagonalization to small subsystems. Further, the relevant states (such as computational basis states) are excited dressed states that must often be identified with the bare states from which they originate, in a spectrum that becomes denser with system size. Here, we introduce the shift-invert matrix-product-state branch analysis (SIMBA), which tracks the dressed eigenstate from a chosen bare product state as interactions are gradually turned on. At every step, the state and energy obtained at the previous step serve as the initial state and target energy of a shift-invert calculation on matrix product states. Expressing the Floquet problem in Shirley space extends the method to driven systems. We illustrate SIMBA on two-dimensional arrays of transmon qubits connected by tunable transmon couplers. We compute all single-excitation dressed states of an array of 77 qubits and 136 couplers, with a Hilbert space of dimension ∼10111\sim10^{111}, and identify which of them delocalize. In a 5×55\times5 array, we resolve the shifts of the residual ZZ interaction induced by two excited couplers with an estimated error of at most 10 Hz. In the same array under readout drive, with a Hilbert space of dimension ∼1036\sim10^{36}, we locate a measurement-induced transition in which the excitation of the measured qubit is transferred to two couplers. These examples illustrate the kind of information that SIMBA gives access to for devices beyond the reach of exact diagonalization.</p></p><p></p><p>Baptiste Hoyau, ..., Benjamin Levitan, Alexandre Blais</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29315</guid>
-<pubDate>Sat, 19 Dec 2026 17:21:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:13:44 GMT</pubDate>
 <title>[0★] Structure constants in conformal field theories from entanglement bootstrap</title>
 <author>Joydeep Naskar</author>
 <link>https://arxiv.org/abs/2612.29315</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Joydeep Naskar</p><p><b>arXiv ID:</b> 2612.29315 (<a href="https://arxiv.org/abs/2612.29315">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29315">scirate</a>)</p><p><b>Abstract:</b></p><p>We show how to estimate operator product expansion (OPE) coefficients of a conformal field theory (CFT) from a single critical ground state. Using the entanglement bootstrap, we reconstruct the dilatation operator from the modular Hamiltonians of spherical caps and compute matrix elements of microscopic densities between its eigenstates. For the three-dimensional Ising, O(2)O(2) and O(3)O(3) Wilson--Fisher CFTs on the fuzzy sphere, the leading scalar and current estimates agree at the percent level with those obtained from Hamiltonian eigenstates at the same size.</p></p><p></p><p>Joydeep Naskar</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29299</guid>
-<pubDate>Sat, 19 Dec 2026 17:20:35 GMT</pubDate>
-<title>[0★] Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors</title>
-<author>William Gay, Fernando Granha Jeronimo</author>
-<link>https://arxiv.org/abs/2612.29299</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> William Gay, Fernando Granha Jeronimo</p><p><b>arXiv ID:</b> 2612.29299 (<a href="https://arxiv.org/abs/2612.29299">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29299">scirate</a>)</p><p><b>Abstract:</b></p><p>How much noise can a quantum computer withstand when the noise is chosen by an adversary? We prove that universal quantum computation can tolerate adversarial faults on a constant fraction of all physical qubits at every time step, with constant space overhead. The adversary may choose its targets adaptively, act coherently and keep a quantum memory, and the simulation is nevertheless exact. We assume encoded inputs, ideal final decoding and free noiseless classical computation. This gives an adversarial counterpart of the constant-overhead quantum fault-tolerance theorem. In fact the space overhead can be made arbitrarily close to one. For every fixed 0&lt;ε≤1/20 &lt; \varepsilon \le 1/2 and all sufficiently large LL, every unitary Clifford-Toffoli circuit on LL qubits with tt Toffoli gates has an exact encoded simulation on N≤(1+ε)LN\le(1+\varepsilon)L physical qubits, ancillas included, with depth ε−O(1)(L+t)\varepsilon^{-O(1)}(L+t), that tolerates a fault budget of εO(1)N\varepsilon^{O(1)}N at input and in every layer. Previously, Breuckmann, Golowich, and Vazirani achieved an almost-linear fault budget with polynomial width, so that the guaranteed fraction of faults vanishes as the computer grows. We raise the fraction to a constant and reduce the width to (1+ε)L(1+\varepsilon)L, at the cost of a sequential simulation.</p></p><p></p><p>William Gay, Fernando Granha Jeronimo</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29264</guid>
-<pubDate>Sat, 19 Dec 2026 17:19:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:12:44 GMT</pubDate>
 <title>[0★] Estimating molecular ground state energies using a quantum Gaussian-filtered search</title>
 <author>Wendy M. Billings, Martin Head-Gordon, K. Birgitta Whaley</author>
 <link>https://arxiv.org/abs/2612.29264</link>
@@ -374,7 +414,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29234</guid>
-<pubDate>Sat, 19 Dec 2026 17:18:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:11:44 GMT</pubDate>
 <title>[0★] The Page curve in a random pure Gaussian model</title>
 <author>Erik Aurell, Hong-Li Zeng</author>
 <link>https://arxiv.org/abs/2612.29234</link>
@@ -382,7 +422,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29232</guid>
-<pubDate>Sat, 19 Dec 2026 17:17:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:10:44 GMT</pubDate>
 <title>[0★] Pump-probing of the self-tuning nonlinear bound states in the continuum</title>
 <author>Andrey V. Malyshev</author>
 <link>https://arxiv.org/abs/2612.29232</link>
@@ -390,7 +430,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29228</guid>
-<pubDate>Sat, 19 Dec 2026 17:16:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:09:44 GMT</pubDate>
 <title>[0★] Out-of-equilibrium entanglement Hamiltonian for free fermions with self-similar dynamics</title>
 <author>Riccarda Bonsignori, Viktor Eisler, Stefano Scopa</author>
 <link>https://arxiv.org/abs/2612.29228</link>
@@ -398,7 +438,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29201</guid>
-<pubDate>Sat, 19 Dec 2026 17:15:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:08:44 GMT</pubDate>
 <title>[0★] Andreev Hole Spin Qubit</title>
 <author>D. Michel Pino, ..., José Carlos Abadillo-Uriel, Ramón Aguado</author>
 <link>https://arxiv.org/abs/2612.29201</link>
@@ -406,7 +446,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29192</guid>
-<pubDate>Sat, 19 Dec 2026 17:14:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:07:44 GMT</pubDate>
 <title>[0★] Event-chain Monte Carlo for path-integral quantum mechanics</title>
 <author>Rachel Kane, James P. Edwards, Michael F. Faulkner</author>
 <link>https://arxiv.org/abs/2612.29192</link>
@@ -414,7 +454,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29157</guid>
-<pubDate>Sat, 19 Dec 2026 17:13:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:06:44 GMT</pubDate>
 <title>[0★] Topological tomography of entanglement wedges from complexity</title>
 <author>Huiyuan Wang, ..., Robert B. Mann, Ming Zhang</author>
 <link>https://arxiv.org/abs/2612.29157</link>
@@ -422,7 +462,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29116</guid>
-<pubDate>Sat, 19 Dec 2026 17:12:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:05:44 GMT</pubDate>
 <title>[0★] Photonic cluster states across time and frequency</title>
 <author>Émilie Gillet, ..., Raúl Leonardo Rincón Celis, Valentina Parigi</author>
 <link>https://arxiv.org/abs/2612.29116</link>
@@ -430,23 +470,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29098</guid>
-<pubDate>Sat, 19 Dec 2026 17:11:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:04:44 GMT</pubDate>
 <title>[0★] Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems</title>
 <author>J. Amira Geuther, Jeremy O. Richardson</author>
 <link>https://arxiv.org/abs/2612.29098</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> J. Amira Geuther, Jeremy O. Richardson</p><p><b>arXiv ID:</b> 2612.29098 (<a href="https://arxiv.org/abs/2612.29098">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29098">scirate</a>)</p><p><b>Abstract:</b></p><p>Ring-polymer molecular dynamics (RPMD) is a widely used method for modeling nuclear quantum effects in complex molecular systems. However, vibrational spectra computed with RPMD are frequently corrupted by unphysical peak splitting when ring-polymer normal modes come into resonance with physical vibrations. A partial solution has been offered by thermostatting the internal modes, which suppresses these splittings. However, it does so at the expense of broadening spectral lines. Here, we show that there is a gauge freedom in the path-integral dynamics that allows us to systematically shift the internal modes away from physical frequencies. This gauge RPMD formulation avoids spurious resonances without introducing artificial friction or line broadening. Operating without additional computational cost relative to standard RPMD, this approach provides a clean, accurate and efficient solution for calculating vibrational spectra in large condensed-phase systems.</p></p><p></p><p>J. Amira Geuther, Jeremy O. Richardson</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.29085</guid>
-<pubDate>Sat, 19 Dec 2026 17:10:35 GMT</pubDate>
-<title>[0★] ProcessTensors.jl: An ITensor-native framework for non-Markovian open quantum dynamics</title>
-<author>Gauthameshwar S., ..., Dario Poletti, Kavan Modi</author>
-<link>https://arxiv.org/abs/2612.29085</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Gauthameshwar S., ..., Dario Poletti, Kavan Modi</p><p><b>arXiv ID:</b> 2612.29085 (<a href="https://arxiv.org/abs/2612.29085">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.29085">scirate</a>)</p><p><b>Abstract:</b></p><p>We present ProcessTensors.jl, a Julia package for constructing and interrogating process tensors using ITensor. Alongside the software, we present the theory of quantum stochastic processes from the ground up, taking a pedagogical approach that connects mathematical expressions to tensor diagrams, tagged ITensor indices, and working code. Through guided examples, we demonstrate how to construct process tensors, apply sequences of quantum instruments, and design multi-time experiments using testers with ancillary quantum systems. While the package offers research-grade numerical tools, both the software and this paper are designed to enable students and researchers with little prior experience in the field to incorporate process tensors into their own research. We review the current landscape of process tensor software, benchmark our implementation of the Automated Compression of Environments (ACE) algorithm against the original C++ implementation, and outline future extensions, including improved ACE compression, driven and dissipative bath modes, Gaussian PT-TEMPO, and chain-mapped environments. Our broader aim is to make process tensor methods accessible to a wider scientific community and encourage their development and application across diverse areas of physics.</p></p><p></p><p>Gauthameshwar S., ..., Dario Poletti, Kavan Modi</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29066</guid>
-<pubDate>Sat, 19 Dec 2026 17:09:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:03:44 GMT</pubDate>
 <title>[0★] Non-Gaussianity from a Gaussian Quantum Switch</title>
 <author>Simon Dengis, Valentina Parigi, Mattia Walschaers</author>
 <link>https://arxiv.org/abs/2612.29066</link>
@@ -454,7 +486,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29061</guid>
-<pubDate>Sat, 19 Dec 2026 17:08:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:02:44 GMT</pubDate>
 <title>[0★] The Demon in the Doorway: Quantum Nonergodicity of Connected Stadia</title>
 <author>Akash D. Anandam, Eric J. Heller, Roland Ketzmerick</author>
 <link>https://arxiv.org/abs/2612.29061</link>
@@ -462,7 +494,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29058</guid>
-<pubDate>Sat, 19 Dec 2026 17:07:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:01:44 GMT</pubDate>
 <title>[0★] Coherent-core simulation of interacting fermionic dynamics</title>
 <author>Pablo Bermejo, M. Cerezo</author>
 <link>https://arxiv.org/abs/2612.29058</link>
@@ -470,7 +502,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29044</guid>
-<pubDate>Sat, 19 Dec 2026 17:06:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 17:00:44 GMT</pubDate>
 <title>[0★] T center as an optical interface for gate-defined quantum dot spins in silicon</title>
 <author>Tereza Vakhtel, ..., Maximilian Rimbach-Russ, Sofia M. Patomäki</author>
 <link>https://arxiv.org/abs/2612.29044</link>
@@ -478,7 +510,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29040</guid>
-<pubDate>Sat, 19 Dec 2026 17:05:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:59:44 GMT</pubDate>
 <title>[0★] CSS Floquet Codes in a Spin-Photon Hybrid Architecture</title>
 <author>Théo Dessertaine, ..., Samuel T. Mister, Boris Bourdoncle</author>
 <link>https://arxiv.org/abs/2612.29040</link>
@@ -486,7 +518,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29018</guid>
-<pubDate>Sat, 19 Dec 2026 17:04:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:58:44 GMT</pubDate>
 <title>[0★] Ultracold atom accelerometer in the Raman double diffraction regime in microgravity</title>
 <author>Romain Calviac, ..., Clément Metayer, Baptiste Battelier</author>
 <link>https://arxiv.org/abs/2612.29018</link>
@@ -494,7 +526,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28991</guid>
-<pubDate>Sat, 19 Dec 2026 17:03:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:57:44 GMT</pubDate>
 <title>[0★] Metastable-state lifetimes in Jaynes-Cummings amplitude bistability</title>
 <author>Th. K. Mavrogordatos</author>
 <link>https://arxiv.org/abs/2612.28991</link>
@@ -502,7 +534,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28990</guid>
-<pubDate>Sat, 19 Dec 2026 17:02:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:56:44 GMT</pubDate>
 <title>[0★] The Sharp Quantum Young Inequality for Bosonic Convolution</title>
 <author>Yonglong Li</author>
 <link>https://arxiv.org/abs/2612.28990</link>
@@ -510,7 +542,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28959</guid>
-<pubDate>Sat, 19 Dec 2026 17:01:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:55:44 GMT</pubDate>
 <title>[0★] Charge-Conserving Full Eigenstate Thermalization Hypothesis</title>
 <author>Ning Sun</author>
 <link>https://arxiv.org/abs/2612.28959</link>
@@ -518,7 +550,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28926</guid>
-<pubDate>Sat, 19 Dec 2026 17:00:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:54:44 GMT</pubDate>
 <title>[0★] Quantum strong Mpemba effect across Liouvillian exceptional points in the anisotropic Rabi model with two-photon relaxation</title>
 <author>Qing-Feng Gong, ..., Zi-Cheng Liu, Zi-Min Li</author>
 <link>https://arxiv.org/abs/2612.28926</link>
@@ -526,7 +558,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28873</guid>
-<pubDate>Sat, 19 Dec 2026 16:59:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:53:44 GMT</pubDate>
 <title>[0★] Density-enhanced entanglement protection in the strongly anharmonic continuously monitored Bose-Hubbard model</title>
 <author>Gonzalo Martín-Vázquez</author>
 <link>https://arxiv.org/abs/2612.28873</link>
@@ -534,7 +566,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28871</guid>
-<pubDate>Sat, 19 Dec 2026 16:58:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:52:44 GMT</pubDate>
 <title>[0★] Finite squeezing analysis of all-Gaussian universality with the Gottesman-Kitaev-Preskill code</title>
 <author>Eduardo Bardales España, ..., Alessandro Ferraro, Giulia Ferrini</author>
 <link>https://arxiv.org/abs/2612.28871</link>
@@ -542,7 +574,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28854</guid>
-<pubDate>Sat, 19 Dec 2026 16:57:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:51:44 GMT</pubDate>
 <title>[0★] Physical Principles of Quantum Information --- Lecture Notes</title>
 <author>Gianluca Passarelli</author>
 <link>https://arxiv.org/abs/2612.28854</link>
@@ -550,7 +582,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28823</guid>
-<pubDate>Sat, 19 Dec 2026 16:56:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:50:44 GMT</pubDate>
 <title>[0★] Time scaling and delay estimation with Hong-Ou-Mandel interferometry using photon pairs and classical light</title>
 <author>Marc Younes, Eloi Descamps, Nicolas Fabre</author>
 <link>https://arxiv.org/abs/2612.28823</link>
@@ -558,7 +590,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28810</guid>
-<pubDate>Sat, 19 Dec 2026 16:55:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:49:44 GMT</pubDate>
 <title>[0★] Polarization-controlled transverse electron scattering in optical near fields</title>
 <author>Paul Bittorf, ..., Mitja Funk, Nahid Talebi</author>
 <link>https://arxiv.org/abs/2612.28810</link>
@@ -566,7 +598,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28800</guid>
-<pubDate>Sat, 19 Dec 2026 16:54:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:48:44 GMT</pubDate>
 <title>[0★] Moment nullity and isomoment states in continuous-variable quantum systems</title>
 <author>Shan Ma</author>
 <link>https://arxiv.org/abs/2612.28800</link>
@@ -574,7 +606,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28782</guid>
-<pubDate>Sat, 19 Dec 2026 16:53:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:47:44 GMT</pubDate>
 <title>[0★] Perfect Quantum State Transfer from a Krylov-Space Perspective</title>
 <author>Parsa Kafashi, Niloofar Vardian</author>
 <link>https://arxiv.org/abs/2612.28782</link>
@@ -582,7 +614,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28761</guid>
-<pubDate>Sat, 19 Dec 2026 16:52:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:46:44 GMT</pubDate>
 <title>[0★] Exact Reversibility of Bipartite Mixed-State Entanglement in Arbitrary Dimensions: Generic Classification and Sharp Thresholds</title>
 <author>Wei Song, Xiao-Lan Zong</author>
 <link>https://arxiv.org/abs/2612.28761</link>
@@ -590,7 +622,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28728</guid>
-<pubDate>Sat, 19 Dec 2026 16:51:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:45:44 GMT</pubDate>
 <title>[0★] Efficient Symbolic Execution of Dynamic and Static Quantum Circuits in the Phase Domain</title>
 <author>Karl Aaron Rudkowski, Abhoy Kole, Rolf Drechsler</author>
 <link>https://arxiv.org/abs/2612.28728</link>
@@ -598,7 +630,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28721</guid>
-<pubDate>Sat, 19 Dec 2026 16:50:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:44:44 GMT</pubDate>
 <title>[0★] From disorder endured to disorder harnessed: the transmission matrix for imaging, quantum optics and computing in complex media</title>
 <author>Sylvain Gigan</author>
 <link>https://arxiv.org/abs/2612.28721</link>
@@ -606,7 +638,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28715</guid>
-<pubDate>Sat, 19 Dec 2026 16:49:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:43:44 GMT</pubDate>
 <title>[0★] ultsim: an ultra-fast simulator of stabilizer circuits with measurement, built on canonical ZX rewriting</title>
 <author>Aly Nasrallah, Yaroslav Kholodov</author>
 <link>https://arxiv.org/abs/2612.28715</link>
@@ -614,7 +646,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28710</guid>
-<pubDate>Sat, 19 Dec 2026 16:48:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:42:44 GMT</pubDate>
 <title>[0★] Parametric control of steady-state quantum correlations in a non-Hermitian cavity dimer</title>
 <author>Faisal Farooq, Muzaffar Qadir Lone</author>
 <link>https://arxiv.org/abs/2612.28710</link>
@@ -622,7 +654,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28702</guid>
-<pubDate>Sat, 19 Dec 2026 16:47:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:41:44 GMT</pubDate>
 <title>[0★] On C^*-extreme points and maximal dilations of unital strongly entanglement-breaking maps</title>
 <author>Bui Ngoc Muoi</author>
 <link>https://arxiv.org/abs/2612.28702</link>
@@ -630,7 +662,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28682</guid>
-<pubDate>Sat, 19 Dec 2026 16:46:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:40:44 GMT</pubDate>
 <title>[0★] Radial peak splitting and measurement asymmetry of Gaussian quantum discord in a model of the Schwarzschild quantum atmosphere</title>
 <author>Siwei Li, Xiaofen Huang</author>
 <link>https://arxiv.org/abs/2612.28682</link>
@@ -638,7 +670,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28672</guid>
-<pubDate>Sat, 19 Dec 2026 16:45:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:39:44 GMT</pubDate>
 <title>[0★] Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological θθ\theta-term</title>
 <author>Giovanni Cataldi, ..., Pietro Silvi, Lena Funcke</author>
 <link>https://arxiv.org/abs/2612.28672</link>
@@ -646,23 +678,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28659</guid>
-<pubDate>Sat, 19 Dec 2026 16:44:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:38:44 GMT</pubDate>
 <title>[0★] Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins</title>
 <author>Daniel Q. L. Nguyen, ..., Stefano Bosco, Maximilian Rimbach-Russ</author>
 <link>https://arxiv.org/abs/2612.28659</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Daniel Q. L. Nguyen, ..., Stefano Bosco, Maximilian Rimbach-Russ</p><p><b>arXiv ID:</b> 2612.28659 (<a href="https://arxiv.org/abs/2612.28659">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28659">scirate</a>)</p><p><b>Abstract:</b></p><p>Exchange-based two-qubit gates in semiconductor spin-qubit processors are particularly susceptible to local charge noise. Here, we show that shuttling an exchange-coupled double quantum dot during the gate can intrinsically suppress the resulting phase errors. We develop a linear-response theory of the exchange interaction to spatially and temporally fluctuating electrostatic potentials and identify two complementary mechanisms of error suppression. First, motion averages exchange fluctuations from spatially separated noise sources through motional narrowing. Second, the exchange response to a local perturbation changes sign as the perturbation passes from a dot to the interdot barrier. Shuttling along the interdot axis therefore intrinsically refocuses slowly varying perturbations, allowing the resulting over- and under-rotations to cancel within a single passage. For realistic 1/f1/f1/f charge noise, we predict a tenfold reduction in the exchange phase variance relative to a stationary gate after a shuttled distance of less than 1 μ1 μ1~\mum in parallel lanes. Shuttling along the interdot axis yields an additional order of magnitude over the same distance and up to three orders of magnitude at longer but realistic shuttling distances. Significant suppression persists in the presence of substantial static charge disorder. We further propose a discrete implementation compatible with sparse qubit arrays. Our results establish qubit motion as a resource for suppressing exchange noise during entangling operations.</p></p><p></p><p>Daniel Q. L. Nguyen, ..., Stefano Bosco, Maximilian Rimbach-Russ</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.28634</guid>
-<pubDate>Sat, 19 Dec 2026 16:43:35 GMT</pubDate>
-<title>[0★] Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots</title>
-<author>André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</author>
-<link>https://arxiv.org/abs/2612.28634</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</p><p><b>arXiv ID:</b> 2612.28634 (<a href="https://arxiv.org/abs/2612.28634">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28634">scirate</a>)</p><p><b>Abstract:</b></p><p>Since its publication in 1994, Shor&#x27;s algorithm, which factors integers in quantum polynomial time, has been studied extensively. At the logical level, where the quantum machine is assumed to be noise-free, successive works have reduced the number of logical qubits needed to factor RSA-2048. In the last decade, it went from around 6,000 to around 1,400, at the price of an increase in Toffoli count from about three billion to about 6.5 billion (roughly 0.7 billion per shot on average). These improvements target the three main stages of the algorithm. The classical pre-processing sets up a sound basis and precomputed values. The quantum computation evaluates a periodic function and recovers its period. Finally, the classical post-processing recovers the factors from this period through classical computation. In this work, we propose one improvement at each of these stages. The first comes from an analysis of how RSA-2048 moduli are generated in practice. Their structure lets us save a handful of qubits. The second changes encodings in the computation basis to the phase encoding for some arithmetic, saving a couple of dozen qubits. The third recasts the classical post-processing as a multi-logarithm problem with small exponents, which recovers the logarithm from fewer runs on the quantum computer. Together, these three improvements yield significant savings. At the same qubit count as the state-of-the-art, they reduce the Toffoli count by up to 20%. At the same number of Toffoli gates as the state-of-the-art, they reduce the qubit count by about 100 logical qubits. Pushing the space-time trade-off further, the number of logical qubits can be reduced to about 1,200, at the cost of slightly fewer than four times as many Toffoli gates.</p></p><p></p><p>André Chailloux, ..., Rémi de la Vieuville, Axel Pappalardo</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28631</guid>
-<pubDate>Sat, 19 Dec 2026 16:42:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:37:44 GMT</pubDate>
 <title>[0★] Optical potential shaping and photon recoil suppression through coherent scattering</title>
 <author>Carlos Gonzalez-Ballestero, Iurie Coroli, Uroš Delić</author>
 <link>https://arxiv.org/abs/2612.28631</link>
@@ -670,7 +694,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28592</guid>
-<pubDate>Sat, 19 Dec 2026 16:41:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:36:44 GMT</pubDate>
 <title>[0★] Updated Results of 3+1D Hamiltonian Lattice Gauge Theories with a θθ\theta-Term</title>
 <author>Emil Otis Rosanowski, ..., Pietro Silvi, Carlo A. Trugenberger</author>
 <link>https://arxiv.org/abs/2612.28592</link>
@@ -678,7 +702,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28586</guid>
-<pubDate>Sat, 19 Dec 2026 16:40:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:35:44 GMT</pubDate>
 <title>[0★] A linewidth sum rule reveals hidden noise correlations in molecular aggregates</title>
 <author>Eric R. Bittner, Carlos Silva-Acuña</author>
 <link>https://arxiv.org/abs/2612.28586</link>
@@ -686,7 +710,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28570</guid>
-<pubDate>Sat, 19 Dec 2026 16:39:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:34:44 GMT</pubDate>
 <title>[0★] Revealing Entanglement Across Multiqubit Bipartitions with Two-Qubit Measurements</title>
 <author>Dong-Dong Dong, ..., Liu Ye, Dong Wang</author>
 <link>https://arxiv.org/abs/2612.28570</link>
@@ -694,7 +718,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28549</guid>
-<pubDate>Sat, 19 Dec 2026 16:38:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:33:44 GMT</pubDate>
 <title>[0★] Minimizing the sampling budget for cavity-assisted nondestructive atom-number readout using Bayesian inference and unsupervised clustering</title>
 <author>Xiao-Xiao Song, Jian-Song Pan, Yonggang Yan</author>
 <link>https://arxiv.org/abs/2612.28549</link>
@@ -702,7 +726,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28426</guid>
-<pubDate>Sat, 19 Dec 2026 16:37:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:32:44 GMT</pubDate>
 <title>[0★] Two-dimensional spatial discrimination of two configurations of pairs of weak incoherent sources</title>
 <author>Salvatore Muratore, Vincenzo Tamma</author>
 <link>https://arxiv.org/abs/2612.28426</link>
@@ -710,7 +734,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28418</guid>
-<pubDate>Sat, 19 Dec 2026 16:36:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:31:44 GMT</pubDate>
 <title>[0★] Quantum jumps, excitation capacity, and the order of interference photon blockade</title>
 <author>M. Y. Abd-Rabbou, Cong-Feng Qiao</author>
 <link>https://arxiv.org/abs/2612.28418</link>
@@ -718,23 +742,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28408</guid>
-<pubDate>Sat, 19 Dec 2026 16:35:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:30:44 GMT</pubDate>
 <title>[0★] Quantum Undercurrents: Hidden Schmidt Circulation in Stationary States</title>
 <author>Qian-Rui Lee, Daw-Wei Wang</author>
 <link>https://arxiv.org/abs/2612.28408</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Qian-Rui Lee, Daw-Wei Wang</p><p><b>arXiv ID:</b> 2612.28408 (<a href="https://arxiv.org/abs/2612.28408">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28408">scirate</a>)</p><p><b>Abstract:</b></p><p>A local phase flip can reveal probability currents hidden from both marginals of a stationary bipartite state. In finite dimensions, these quantum undercurrents circulate among a reduced state&#x27;s full eigenspaces (blocks) without changing their populations. At the instant we flip one block, neither marginal changes. We then monitor another fixed block under the original Hamiltonian. Multiplying its initial population slope by ℏ/2ℏ/2\hbar/2 gives its pre-flip current into the flipped block. A nonzero slope certifies both a quantum undercurrent and discord on the measured subsystem. Even at fixed Hamiltonian, marginals, and nonzero discord on that subsystem, the same test yields opposite slopes for two separable stationary states and zero for a third. Full dephasing in the measured marginal&#x27;s eigenbasis maps all three to one stationary state with unchanged marginals. The current magnitude and interaction strength give lower bounds on interblock coherence and pure-state entanglement entropy. For two distinguishable particles on a translation-invariant triangle, the ordering of three distinct interaction energies fixes the direction of Gibbs-state momentum circulation in every total-momentum sector at any finite positive temperature. Joint position snapshots and calibrated energies for each relative displacement yield the circulation summed over sectors. At zero hopping, a classical site mixture carries momentum circulation within one block but no undercurrent. When independent measurements resolve three distinct single-particle momentum probabilities, the snapshots reveal a quantum undercurrent and its direction.</p></p><p></p><p>Qian-Rui Lee, Daw-Wei Wang</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.28380</guid>
-<pubDate>Sat, 19 Dec 2026 16:34:35 GMT</pubDate>
-<title>[0★] Unstructured Random Circuits Form Unitary Designs Quickly</title>
-<author>Zhi Li</author>
-<link>https://arxiv.org/abs/2612.28380</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Zhi Li</p><p><b>arXiv ID:</b> 2612.28380 (<a href="https://arxiv.org/abs/2612.28380">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28380">scirate</a>)</p><p><b>Abstract:</b></p><p>How fast can unstructured random unitary circuits approach unitary design? We establish bounds that are jointly optimal in the number of qubits nnn, the unitary design order kkk, and the relative error εε\varepsilon across the entire range of kkk, for both all-to-all 222-local and 1D1D1\mathrm{D} brickwall random circuits. In particular, for 2≤k≤3.99n2≤k≤3.99n2 \le k \le 3.99^n, our results establish that all-to-all circuits form εε\varepsilon-approximate relative kkk-designs using Θ(n(k+log(n/ε)))Θ(n(k+log(n/ε)))\Theta\bigl(n(k + \log(n/\varepsilon))\bigr) gates, whereas 1D1D1\mathrm{D} brickwall circuits achieve the same in depth Θ(k+log(n/ε))Θ(k+log(n/ε))\Theta\bigl(k + \log(n/\varepsilon)\bigr).</p></p><p></p><p>Zhi Li</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28337</guid>
-<pubDate>Sat, 19 Dec 2026 16:33:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:29:44 GMT</pubDate>
 <title>[0★] MLIRQ: An Extensible Compiler Infrastructure for Quantum Computing</title>
 <author>Jiyuan Wang</author>
 <link>https://arxiv.org/abs/2612.28337</link>
@@ -742,7 +758,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28270</guid>
-<pubDate>Sat, 19 Dec 2026 16:32:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:28:44 GMT</pubDate>
 <title>[0★] Krylov-based Quantum Sampling for Combinatorial Optimization</title>
 <author>Changjae Im, Daniel K. Park</author>
 <link>https://arxiv.org/abs/2612.28270</link>
@@ -750,7 +766,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28247</guid>
-<pubDate>Sat, 19 Dec 2026 16:31:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:27:44 GMT</pubDate>
 <title>[0★] SU(3)SU(3)SU(3) Concurrence for Two-Qutrit System</title>
 <author>Surajit Sen, Tushar Kanti Dey</author>
 <link>https://arxiv.org/abs/2612.28247</link>
@@ -758,7 +774,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28246</guid>
-<pubDate>Sat, 19 Dec 2026 16:30:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:26:44 GMT</pubDate>
 <title>[0★] Comp-BP: a high-accuracy belief propagation decoder for real-time decoding of quantum stabilizer codes</title>
 <author>Zhengzhong Yi, ..., Xinpeng Yang, Fusheng Chen</author>
 <link>https://arxiv.org/abs/2612.28246</link>
@@ -766,7 +782,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28205</guid>
-<pubDate>Sat, 19 Dec 2026 16:29:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:25:44 GMT</pubDate>
 <title>[0★] An Exactly Solvable Oscillator Realization of E91: Bell-Correlation Degradation under a von Neumann Eavesdropping Attack</title>
 <author>S. P. Sorella</author>
 <link>https://arxiv.org/abs/2612.28205</link>
@@ -774,7 +790,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28203</guid>
-<pubDate>Sat, 19 Dec 2026 16:28:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:24:44 GMT</pubDate>
 <title>[0★] Selective probabilistic perfect state transfer and realization of state-restoring operator</title>
 <author>E.B. Fel'dman, ..., J. Wu, A.I. Zenchuk</author>
 <link>https://arxiv.org/abs/2612.28203</link>
@@ -782,7 +798,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28191</guid>
-<pubDate>Sat, 19 Dec 2026 16:27:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:23:44 GMT</pubDate>
 <title>[0★] Diting: Improved Correlated Matching with High Accuracy for Surface Codes</title>
 <author>Zhengzhong Yi, ..., Yuwei Ma, Fusheng Chen</author>
 <link>https://arxiv.org/abs/2612.28191</link>
@@ -790,7 +806,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28187</guid>
-<pubDate>Sat, 19 Dec 2026 16:26:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:22:44 GMT</pubDate>
 <title>[0★] A Common Probability Completion for Quantum Correlations, Steering, and Multipartite States</title>
 <author>Xiang Zhou</author>
 <link>https://arxiv.org/abs/2612.28187</link>
@@ -798,7 +814,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28173</guid>
-<pubDate>Sat, 19 Dec 2026 16:25:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:21:44 GMT</pubDate>
 <title>[0★] Estimating the real part of thin-film Kerr susceptibility from cavity photon correlations</title>
 <author>Guo-Hua Lv, ..., Hong-Fu Wang, Shou Zhang</author>
 <link>https://arxiv.org/abs/2612.28173</link>
@@ -806,39 +822,31 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28118</guid>
-<pubDate>Sat, 19 Dec 2026 16:24:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:20:44 GMT</pubDate>
 <title>[0★] Emergence of geometric phases in sequential weak measurements</title>
 <author>Isabela Dias, Erik Sjöqvist</author>
 <link>https://arxiv.org/abs/2612.28118</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Isabela Dias, Erik Sjöqvist</p><p><b>arXiv ID:</b> 2612.28118 (<a href="https://arxiv.org/abs/2612.28118">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28118">scirate</a>)</p><p><b>Abstract:</b></p><p>The emergence of geometric phases in arbitrarily long sequences of weakly measured projectors is demonstrated. We show that a single sequence of weak measurements of rank-one projectors provides access to a family of distinct geometric phases. Mixed correlations of complex pointer operators and their Hermitian conjugates selectively probe the interference between alternative measurement histories, whose relative phases correspond to geometric phases associated with closed loops determined by partitions of the measurement sequence.</p></p><p></p><p>Isabela Dias, Erik Sjöqvist</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.28059</guid>
-<pubDate>Sat, 19 Dec 2026 16:23:35 GMT</pubDate>
-<title>[0★] Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality</title>
-<author>Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</author>
-<link>https://arxiv.org/abs/2612.28059</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</p><p><b>arXiv ID:</b> 2612.28059 (<a href="https://arxiv.org/abs/2612.28059">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28059">scirate</a>)</p><p><b>Abstract:</b></p><p>Entanglement, steering, and Bell nonlocality are distinct forms of quantum correlations that underpin our current understanding of quantum theory. A central problem is to characterise and identify the quantum states capable of exhibiting these correlations, which is in general a very difficult task. Even for the simplest case of two qubits, while entanglement is easily characterised by partial transposition, deciding whether a given two-qubit state can manifest Bell nonlocality or steering is considerably more challenging. In this work, we gather, refine, and implement in a user-friendly way computational methods that either certify the existence of local hidden-state (LHS) and local hidden-variable (LHV) models or demonstrate violations of steering and Bell inequalities for two-qubit states under projective measurements. Our code is openly available as a Julia package named Capibara.jl. We apply these methods to estimate, with respect to the Hilbert-Schmidt measure, the relative volumes of two-qubit states that are unsteerable, one-way steerable, and Bell local, values we contrast with the volume of separable qubit pairs. Moreover, we obtain LHV models for partially entangled two-qubit states subjected to different noise models. In particular, we construct an exact LHV model for all projective measurements on the two-qubit Werner state with visibility η≈0.69106\eta \approx 0.69106. This model additionally certifies an analytical upper bound on the Grothendieck constant of order three, KG(3)&lt;1.44705K_G(3) &lt; 1.44705.</p></p><p></p><p>Lucas E. A. Porto, Sébastien Designolle, Marco Túlio Quintino</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28052</guid>
-<pubDate>Sat, 19 Dec 2026 16:22:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:19:44 GMT</pubDate>
 <title>[0★] Device-independent PAC learning of quantum states</title>
 <author>Maiyuren Srikumar, Angela Karanjai, Stephen D. Bartlett</author>
 <link>https://arxiv.org/abs/2612.28052</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Maiyuren Srikumar, Angela Karanjai, Stephen D. Bartlett</p><p><b>arXiv ID:</b> 2612.28052 (<a href="https://arxiv.org/abs/2612.28052">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28052">scirate</a>)</p><p><b>Abstract:</b></p><p>Probably Approximately Correct (PAC) learning of quantum states provides a rigorous notion of learning an unknown quantum state from finitely many samples. Existing approaches assume knowledge of the Hilbert space structure, making them inherently device-dependent. We establish information-theoretic bounds for PAC-learning quantum states in the device-independent setting. Using the Cabello-Severini-Winter exclusivity-graph framework, we show that the sample complexity of device-independent PAC-learning is governed by graph-theoretic parameters encoding the measurement outcome structure. Specifically, quantum correlations require O(ϑ(G))O(\vartheta(G)) samples, where ϑ(G)\vartheta(G) is the Lovasz number of the exclusivity graph that represents measurement outcomes as vertices and edges as outcomes that cannot occur simultaneously. Our results reveal connections between contextuality and state learnability, with implications for both quantum foundations - where we find that richer contextual correlations characterised by the exclusivity graph demand more samples to achieve the same PAC guarantee - and practical bounds where we have measurement data but devices specifications are unknown.</p></p><p></p><p>Maiyuren Srikumar, Angela Karanjai, Stephen D. Bartlett</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Maiyuren Srikumar, Angela Karanjai, Stephen D. Bartlett</p><p><b>arXiv ID:</b> 2612.28052 (<a href="https://arxiv.org/abs/2612.28052">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.28052">scirate</a>)</p><p><b>Abstract:</b></p><p>Probably Approximately Correct (PAC) learning of quantum states provides a rigorous notion of learning an unknown quantum state from finitely many samples. Existing approaches assume knowledge of the Hilbert space structure, making them inherently device-dependent. We establish information-theoretic bounds for PAC-learning quantum states in the device-independent setting. Using the Cabello-Severini-Winter exclusivity-graph framework, we show that the sample complexity of device-independent PAC-learning is governed by graph-theoretic parameters encoding the measurement outcome structure. Specifically, quantum correlations require O(ϑ(G))O(ϑ(G))O(\vartheta(G)) samples, where ϑ(G)ϑ(G)\vartheta(G) is the Lovasz number of the exclusivity graph that represents measurement outcomes as vertices and edges as outcomes that cannot occur simultaneously. Our results reveal connections between contextuality and state learnability, with implications for both quantum foundations - where we find that richer contextual correlations characterised by the exclusivity graph demand more samples to achieve the same PAC guarantee - and practical bounds where we have measurement data but devices specifications are unknown.</p></p><p></p><p>Maiyuren Srikumar, Angela Karanjai, Stephen D. Bartlett</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27982</guid>
-<pubDate>Sat, 19 Dec 2026 16:21:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:18:44 GMT</pubDate>
 <title>[0★] Laser-threshold magnetic readout with metastable spin pairs</title>
 <author>Qiang Sun, David A. Broadway, Andrew D. Greentree</author>
 <link>https://arxiv.org/abs/2612.27982</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Qiang Sun, David A. Broadway, Andrew D. Greentree</p><p><b>arXiv ID:</b> 2612.27982 (<a href="https://arxiv.org/abs/2612.27982">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27982">scirate</a>)</p><p><b>Abstract:</b></p><p>Optically detected magnetic resonance allows solid-state spins to measure magnetic fields at room temperature. Standard fluorescence readout relies on spontaneous emission that spreads over a wide solid angle and is only partly collected, and low spin contrast and weak optical coupling further limit its sensitivity. Laser-threshold magnetometry replaces spontaneous emission with spin-dependent gain in an optical cavity. A spin-dependent shift of the lasing threshold can switch the intensity of a single guided mode. Earlier studies focused on nitrogen-vacancy centres in diamond, where broad emission bandwidth, photoionisation and photonic-integration challenges constrain gain-based operation. Here we explore laser-threshold magnetometry with metastable charge-transfer spin pairs, a general class of spin-1/2 optical cycles, demonstrated by carbon-related emitters in two-dimensional hexagonal boron nitride as an example. Resonant microwave mixing releases population stored in a slow-return pair state back into a separate bright cycle, raising its gain and lowering the lasing threshold at fixed cavity loss. For a selective rate class at loss-to-gain ratio χ=0.01\chi=0.01, resonant mixing opens a pump window equal to 9.25% of the microwave-off threshold. On the bright lasing branch, the cavity amplifies this threshold shift into a continuous field response, giving a shot-noise-limited sensitivity of 66 pT/√Hz\sqrt{\rm Hz} at a detected photon rate equivalent to 1 mW. The analytical model turns measured spin kinetics into concrete targets for cavity quality factor, modal overlap and gain-active density. Metastable spin pairs thus emerge as a promising gain medium for laser-threshold magnetometry, opening a route to room-temperature, chip-integrated magnetometers.</p></p><p></p><p>Qiang Sun, David A. Broadway, Andrew D. Greentree</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Qiang Sun, David A. Broadway, Andrew D. Greentree</p><p><b>arXiv ID:</b> 2612.27982 (<a href="https://arxiv.org/abs/2612.27982">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27982">scirate</a>)</p><p><b>Abstract:</b></p><p>Optically detected magnetic resonance allows solid-state spins to measure magnetic fields at room temperature. Standard fluorescence readout relies on spontaneous emission that spreads over a wide solid angle and is only partly collected, and low spin contrast and weak optical coupling further limit its sensitivity. Laser-threshold magnetometry replaces spontaneous emission with spin-dependent gain in an optical cavity. A spin-dependent shift of the lasing threshold can switch the intensity of a single guided mode. Earlier studies focused on nitrogen-vacancy centres in diamond, where broad emission bandwidth, photoionisation and photonic-integration challenges constrain gain-based operation. Here we explore laser-threshold magnetometry with metastable charge-transfer spin pairs, a general class of spin-1/2 optical cycles, demonstrated by carbon-related emitters in two-dimensional hexagonal boron nitride as an example. Resonant microwave mixing releases population stored in a slow-return pair state back into a separate bright cycle, raising its gain and lowering the lasing threshold at fixed cavity loss. For a selective rate class at loss-to-gain ratio χ=0.01χ=0.01\chi=0.01, resonant mixing opens a pump window equal to 9.25% of the microwave-off threshold. On the bright lasing branch, the cavity amplifies this threshold shift into a continuous field response, giving a shot-noise-limited sensitivity of 66 pT/√HzHz−−−√\sqrt{\rm Hz} at a detected photon rate equivalent to 1 mW. The analytical model turns measured spin kinetics into concrete targets for cavity quality factor, modal overlap and gain-active density. Metastable spin pairs thus emerge as a promising gain medium for laser-threshold magnetometry, opening a route to room-temperature, chip-integrated magnetometers.</p></p><p></p><p>Qiang Sun, David A. Broadway, Andrew D. Greentree</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27936</guid>
-<pubDate>Sat, 19 Dec 2026 16:20:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:17:44 GMT</pubDate>
 <title>[0★] Hamiltonian-Native Joint-Embedding Predictive Architectures</title>
 <author>Ziqing Guo, Xiaoyu Huo, Ziwen Pan</author>
 <link>https://arxiv.org/abs/2612.27936</link>
@@ -846,7 +854,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27933</guid>
-<pubDate>Sat, 19 Dec 2026 16:19:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:16:44 GMT</pubDate>
 <title>[0★] All-optical generation and entanglement swapping of bosonic qutrits with Schrödinger-cat states</title>
 <author>Shohei Kiryu, ..., Junko Ishi-Hayase, Masahiro Takeoka</author>
 <link>https://arxiv.org/abs/2612.27933</link>
@@ -854,15 +862,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27921</guid>
-<pubDate>Sat, 19 Dec 2026 16:18:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:15:44 GMT</pubDate>
 <title>[0★] Chiral three-state Potts topological order in a honeycomb qutrit model</title>
 <author>Kazem Bitaghsir Fadafan, ..., Babak Haghighat, Shailesh Lal</author>
 <link>https://arxiv.org/abs/2612.27921</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Kazem Bitaghsir Fadafan, ..., Babak Haghighat, Shailesh Lal</p><p><b>arXiv ID:</b> 2612.27921 (<a href="https://arxiv.org/abs/2612.27921">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27921">scirate</a>)</p><p><b>Abstract:</b></p><p>We construct a local qutrit Hamiltonian on a honeycomb torus by coupling critical three-state Potts chains along neighboring rows. The interchain interaction preserves exact plaquette fluxes and is designed to produce a gapped bulk and chiral boundary by pairing chiral/anti-chiral parafermionic modes. Exact flux conservation enables finite-size diagonalization, complemented on larger tori by coherent tensor-network variational states and energy-based neural-network controls. In the physical qutrit basis, the bulk modular commutator is consistent with the chiral central charge c−=4/5c_-=4/5. Minimum-entanglement bases on three noncontractible winding cuts recover the modular SS-matrices and relative twist phase of Fibonacci and Abelian Z3\mathbb{Z}_3 topological order. At flux-pinning strength U=10U=10, we deterministically certify a physical gap above the six lowest states on 4×44\times 4 (Δphys≃2.172\Delta_{\mathrm{phys}}\simeq 2.172), 6×46\times 4, 4×64\times 6, and 4×84\times 8 tori (with variational neutral spacings of 2.05-2.60 on 4×64\times 6 and 4×84\times 8), and prove a volume-independent energy cost of at least 2.7892.789 per flux defect. Together, these spectral and entanglement results provide finite-volume evidence for Fib⊠¯SU(3)1\mathrm{Fib}\boxtimes\overline{\mathrm{SU}(3)_1} chiral Potts topological order in a microscopic spin model.</p></p><p></p><p>Kazem Bitaghsir Fadafan, ..., Babak Haghighat, Shailesh Lal</p><p></p>]]></content:encoded>
+<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Kazem Bitaghsir Fadafan, ..., Babak Haghighat, Shailesh Lal</p><p><b>arXiv ID:</b> 2612.27921 (<a href="https://arxiv.org/abs/2612.27921">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27921">scirate</a>)</p><p><b>Abstract:</b></p><p>We construct a local qutrit Hamiltonian on a honeycomb torus by coupling critical three-state Potts chains along neighboring rows. The interchain interaction preserves exact plaquette fluxes and is designed to produce a gapped bulk and chiral boundary by pairing chiral/anti-chiral parafermionic modes. Exact flux conservation enables finite-size diagonalization, complemented on larger tori by coherent tensor-network variational states and energy-based neural-network controls. In the physical qutrit basis, the bulk modular commutator is consistent with the chiral central charge c−=4/5c−=4/5c_-=4/5. Minimum-entanglement bases on three noncontractible winding cuts recover the modular SSS-matrices and relative twist phase of Fibonacci and Abelian Z3\mathbb{Z}_3 topological order. At flux-pinning strength U=10U=10, we deterministically certify a physical gap above the six lowest states on 4×44\times 4 (Δphys≃2.172\Delta_{\mathrm{phys}}\simeq 2.172), 6×46\times 4, 4×64\times 6, and 4×84\times 8 tori (with variational neutral spacings of 2.05-2.60 on 4×64\times 6 and 4×84\times 8), and prove a volume-independent energy cost of at least 2.7892.789 per flux defect. Together, these spectral and entanglement results provide finite-volume evidence for Fib⊠¯SU(3)1\mathrm{Fib}\boxtimes\overline{\mathrm{SU}(3)_1} chiral Potts topological order in a microscopic spin model.</p></p><p></p><p>Kazem Bitaghsir Fadafan, ..., Babak Haghighat, Shailesh Lal</p><p></p>]]></content:encoded>
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27917</guid>
-<pubDate>Sat, 19 Dec 2026 16:17:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:14:44 GMT</pubDate>
 <title>[0★] Complete Proof of the Peres Conjecture for Contextuality</title>
 <author>De-Ze Bu, Fu-Lin Wu, Zhen-Peng Xu</author>
 <link>https://arxiv.org/abs/2612.27917</link>
@@ -870,23 +878,15 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27915</guid>
-<pubDate>Sat, 19 Dec 2026 16:16:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:13:44 GMT</pubDate>
 <title>[0★] Methods in Theoretical Quantum Optics</title>
 <author>Andrea Aiello</author>
 <link>https://arxiv.org/abs/2612.27915</link>
 <content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Andrea Aiello</p><p><b>arXiv ID:</b> 2612.27915 (<a href="https://arxiv.org/abs/2612.27915">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27915">scirate</a>)</p><p><b>Abstract:</b></p><p>These lecture notes, based on a graduate course given at the University of Erlangen-Nuremberg, present the mathematical methods that theoretical quantum optics uses every day, with complete derivations. After the quantum harmonic oscillator and the quantization of the electromagnetic field, the notes develop the algebra of bosonic operators: functions of operators, normal and antinormal ordering, and the disentangling of operator exponentials. The disentangling problem is solved by three independent methods, compared side by side: differential equations for the coefficients, faithful two-dimensional representations of SU(2) and SU(1,1), and the technique of integration within an ordered product (IWOP) introduced by Fan Hong-yi, which is rarely covered in standard textbooks. A theorem on the normal ordering of products of exponentials gives the normally ordered vacuum projector, which yields an independent derivation of the position eigenstates. Quantum observables are compared with classical random variables through the spectral theorem in Dirac notation, which leads to quasi-probability distributions for incompatible observables. The phase-space part treats the Wigner function as a Liouville representation built on the Weyl operators, coherent states and their Bargmann representation, the reconstruction of an operator from its diagonal coherent-state matrix elements, and the Glauber-Sudarshan P function. The notes close with functional derivatives, the quantum beam splitter, and positive operator-valued measures with Naimark&#x27;s theorem. Three appendices summarize linear spaces, probability and commutator identities. Every lecture and appendix ends with exercises with complete solutions, 116 in all.</p></p><p></p><p>Andrea Aiello</p><p></p>]]></content:encoded>
 </item>
 <item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.27899</guid>
-<pubDate>Sat, 19 Dec 2026 16:15:35 GMT</pubDate>
-<title>[0★] An Efficient End-to-End Quantum Algorithm for the Steady Stokes Equations</title>
-<author>Haochen Lyu, Dong An, Yong Xu</author>
-<link>https://arxiv.org/abs/2612.27899</link>
-<content:encoded><![CDATA[<p><p><b>Scites:</b> 0 ★</p><p><b>Authors:</b> Haochen Lyu, Dong An, Yong Xu</p><p><b>arXiv ID:</b> 2612.27899 (<a href="https://arxiv.org/abs/2612.27899">arxiv.org</a> | <a href="https://scirate.com/arxiv/2612.27899">scirate</a>)</p><p><b>Abstract:</b></p><p>We develop an end-to-end quantum algorithm for solving the dd-dimensional steady Stokes equations. Starting from a marker-and-cell (MAC) discretization, our algorithm constructs efficiently implementable quantum inputs for the resulting saddle-point system and applies quantum linear system solver to prepare the solution state, from which physically relevant quantities can be extracted, completing the computational pipeline from discretization to observable estimation. We further establish the end-to-end algorithmic complexity for computing the target physical observables. In particular, for a given tolerance ϵ\epsilon, estimating a regional kinetic energy fraction costs ˜O(ϵ−2)\widetilde{O}\left(\epsilon^{-2}\right), achieving a polynomial improvement in accuracy in the unpreconditioned setting over the classical minimum residual (MINRES) method in dimensions d≥3d\ge 3.</p></p><p></p><p>Haochen Lyu, Dong An, Yong Xu</p><p></p>]]></content:encoded>
-</item>
-<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27862</guid>
-<pubDate>Sat, 19 Dec 2026 16:14:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:12:44 GMT</pubDate>
 <title>[0★] Sharp spectral-moment thresholds for generating NPT entanglement in qutrit-qudit systems</title>
 <author>Yukai Song</author>
 <link>https://arxiv.org/abs/2612.27862</link>
@@ -894,7 +894,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27851</guid>
-<pubDate>Sat, 19 Dec 2026 16:13:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:11:44 GMT</pubDate>
 <title>[0★] Quantum chaos in two-dimensional constrained systems with subsystem symmetries</title>
 <author>Akshay Panda, ..., K. Sengupta, Anwesha Chattopadhyay</author>
 <link>https://arxiv.org/abs/2612.27851</link>
@@ -902,7 +902,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27833</guid>
-<pubDate>Sat, 19 Dec 2026 16:12:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:10:44 GMT</pubDate>
 <title>[0★] Spectral mechanisms of charging in a two-giant-atom waveguide quantum battery</title>
 <author>Xin-Yuan Yang, ..., Qing-Ao Xiang, Ya-Ju Song</author>
 <link>https://arxiv.org/abs/2612.27833</link>
@@ -910,7 +910,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27800</guid>
-<pubDate>Sat, 19 Dec 2026 16:11:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:09:44 GMT</pubDate>
 <title>[0★] SOuPE: a Stevens Operator Utility Package for Everyone</title>
 <author>E. Constable, ..., S. DeBrion, R. Ballou</author>
 <link>https://arxiv.org/abs/2612.27800</link>
@@ -918,7 +918,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27781</guid>
-<pubDate>Sat, 19 Dec 2026 16:10:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:08:44 GMT</pubDate>
 <title>[0★] Polarization-Resolved Photophysics of Single Silicon Vacancies in 4H-SiC: Photoexcitation Dynamics and All-Optical Thermometry</title>
 <author>Tetsuri Nishikawa, ..., Naoya Morioka, Norikazu Mizuochi</author>
 <link>https://arxiv.org/abs/2612.27781</link>
@@ -926,7 +926,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27779</guid>
-<pubDate>Sat, 19 Dec 2026 16:09:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:07:44 GMT</pubDate>
 <title>[0★] Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement</title>
 <author>Tailong Xiao, ..., Jianping Fan, Guihua Zeng</author>
 <link>https://arxiv.org/abs/2612.27779</link>
@@ -934,7 +934,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27778</guid>
-<pubDate>Sat, 19 Dec 2026 16:08:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:06:44 GMT</pubDate>
 <title>[0★] A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight</title>
 <author>Paolo D'Alberto</author>
 <link>https://arxiv.org/abs/2612.27778</link>
@@ -942,7 +942,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27773</guid>
-<pubDate>Sat, 19 Dec 2026 16:07:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:05:44 GMT</pubDate>
 <title>[0★] Quantum Microwave Communication: A Survey</title>
 <author>Abrar Ul Haque, ..., Caiyan Qin, Hyundong Shin</author>
 <link>https://arxiv.org/abs/2612.27773</link>
@@ -950,7 +950,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27588</guid>
-<pubDate>Sat, 19 Dec 2026 16:06:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:04:44 GMT</pubDate>
 <title>[0★] Hilbert space fragmentation from compatibility of local eigenstates</title>
 <author>Vitor M. Pereira, Rodrigo F. Saliba, Raphael C. Drumond</author>
 <link>https://arxiv.org/abs/2612.27588</link>
@@ -958,7 +958,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27536</guid>
-<pubDate>Sat, 19 Dec 2026 16:05:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:03:44 GMT</pubDate>
 <title>[0★] Application of gate-based quantum computing for site energy dispatch optimization</title>
 <author>Karen Wintersperger, ..., Jeremy Wiles, Brian Schmidly</author>
 <link>https://arxiv.org/abs/2612.27536</link>
@@ -966,7 +966,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27522</guid>
-<pubDate>Sat, 19 Dec 2026 16:04:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:02:44 GMT</pubDate>
 <title>[0★] Optomechanical reconstruction of phase-space commutation algebras</title>
 <author>Soham Bose, Pinaki Patra</author>
 <link>https://arxiv.org/abs/2612.27522</link>
@@ -974,7 +974,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27506</guid>
-<pubDate>Sat, 19 Dec 2026 16:03:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:01:44 GMT</pubDate>
 <title>[0★] Rapid Characterization of Junction Defect Density in Superconducting Qubits</title>
 <author>Trent Borman, ..., Shawn Reed, et al (14)</author>
 <link>https://arxiv.org/abs/2612.27506</link>
@@ -982,7 +982,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27477</guid>
-<pubDate>Sat, 19 Dec 2026 16:02:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 16:00:44 GMT</pubDate>
 <title>[0★] Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates</title>
 <author>Tillman Philo, Abhishek Arora, Caglar Oskay</author>
 <link>https://arxiv.org/abs/2612.27477</link>
@@ -990,7 +990,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27473</guid>
-<pubDate>Sat, 19 Dec 2026 16:01:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:59:44 GMT</pubDate>
 <title>[0★] Near-optimality and exact optimality of thermal encoding over bosonic thermal-loss channels</title>
 <author>Quntao Zhuang</author>
 <link>https://arxiv.org/abs/2612.27473</link>
@@ -998,7 +998,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27455</guid>
-<pubDate>Sat, 19 Dec 2026 16:00:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:58:44 GMT</pubDate>
 <title>[0★] Graybox-Based Model Identification and Control of a Two-Qubit System</title>
 <author>Abhiram Nallamalli, ..., Mayra Amezcua, Gregory Quiroz</author>
 <link>https://arxiv.org/abs/2612.27455</link>
@@ -1006,7 +1006,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27437</guid>
-<pubDate>Sat, 19 Dec 2026 15:59:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:57:44 GMT</pubDate>
 <title>[0★] Quantum physics relative to a single particle</title>
 <author>Davide Mattei, ..., Giorgio Lo Giudice, Flaminia Giacomini</author>
 <link>https://arxiv.org/abs/2612.27437</link>
@@ -1014,7 +1014,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27392</guid>
-<pubDate>Sat, 19 Dec 2026 15:58:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:56:44 GMT</pubDate>
 <title>[0★] Strong Andreev spin-photon coupling in planar germanium</title>
 <author>Devashish Shah, ..., Giovanni Isella, Georgios Katsaros</author>
 <link>https://arxiv.org/abs/2612.27392</link>
@@ -1022,7 +1022,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27389</guid>
-<pubDate>Sat, 19 Dec 2026 15:57:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:55:44 GMT</pubDate>
 <title>[0★] Open collective light-matter and phonon interactions on hybrid CV-DV quantum simulator</title>
 <author>Jaber I. Taher, ..., Isaac Svedberg, Alexander F. Kemper</author>
 <link>https://arxiv.org/abs/2612.27389</link>
@@ -1030,7 +1030,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27382</guid>
-<pubDate>Sat, 19 Dec 2026 15:56:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:54:44 GMT</pubDate>
 <title>[0★] Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing</title>
 <author>Zhou-Quan Wan, Shao-Kai Jian</author>
 <link>https://arxiv.org/abs/2612.27382</link>
@@ -1038,7 +1038,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27376</guid>
-<pubDate>Sat, 19 Dec 2026 15:55:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:53:44 GMT</pubDate>
 <title>[0★] Reflected Entropy in Random Tensor Networks IV: The Final Summit</title>
 <author>Chris Akers, ..., Simon Lin, Pratik Rath</author>
 <link>https://arxiv.org/abs/2612.27376</link>
@@ -1046,7 +1046,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27356</guid>
-<pubDate>Sat, 19 Dec 2026 15:54:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:52:44 GMT</pubDate>
 <title>[0★] Smoothing the Page Curve of Reflected Entropy</title>
 <author>Pratik Rath</author>
 <link>https://arxiv.org/abs/2612.27356</link>
@@ -1054,7 +1054,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27361</guid>
-<pubDate>Sat, 19 Dec 2026 15:53:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:51:44 GMT</pubDate>
 <title>[0★] Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation</title>
 <author>Emil K. F. Donkersloot, René Sondenheimer</author>
 <link>https://arxiv.org/abs/2612.27361</link>
@@ -1062,7 +1062,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27351</guid>
-<pubDate>Sat, 19 Dec 2026 15:52:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:50:44 GMT</pubDate>
 <title>[0★] An Optical Clock Without White Frequency Noise</title>
 <author>Felix Russo, ..., Marcus Huber, Thomas Pohl</author>
 <link>https://arxiv.org/abs/2612.27351</link>
@@ -1070,7 +1070,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27314</guid>
-<pubDate>Sat, 19 Dec 2026 15:51:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:49:44 GMT</pubDate>
 <title>[0★] Scott-Type Bounds for Approximate k-Uniform States</title>
 <author>Yu Ning</author>
 <link>https://arxiv.org/abs/2612.27314</link>
@@ -1078,7 +1078,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27312</guid>
-<pubDate>Sat, 19 Dec 2026 15:50:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:48:44 GMT</pubDate>
 <title>[0★] Phase dependent optical response of hybrid cavity magnonical system</title>
 <author>K. Farooq, Rob den Teuling, Yaroslav M. Blanter</author>
 <link>https://arxiv.org/abs/2612.27312</link>
@@ -1086,7 +1086,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27305</guid>
-<pubDate>Sat, 19 Dec 2026 15:49:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:47:44 GMT</pubDate>
 <title>[0★] Too Many Perspectives, Not World Enough: A Metaphysical Appraisal of Relational Quantum Mechanics</title>
 <author>Andrea Oldofredi, Antonio Vassallo</author>
 <link>https://arxiv.org/abs/2612.27305</link>
@@ -1094,7 +1094,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28493</guid>
-<pubDate>Sat, 19 Dec 2026 15:48:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:46:44 GMT</pubDate>
 <title>[0★] Quantum process tomography of e+e−→τ+τ−e^+e^-\to\tau^+\tau^- with polarized beams</title>
 <author>Clelia Altomonte, ..., Luca Marzola, Daniele Rizzo</author>
 <link>https://arxiv.org/abs/2612.28493</link>
@@ -1102,7 +1102,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.29178</guid>
-<pubDate>Sat, 19 Dec 2026 15:47:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:45:44 GMT</pubDate>
 <title>[0★] Electron localization on open and capped conical frusta in an axial magnetic field</title>
 <author>S. Habib Mazharimousavi, Selda Kalyoncu Demir</author>
 <link>https://arxiv.org/abs/2612.29178</link>
@@ -1110,7 +1110,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.28688</guid>
-<pubDate>Sat, 19 Dec 2026 15:46:35 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 15:44:44 GMT</pubDate>
 <title>[0★] Breaking Thermodynamic Bounds by a Blind Demon</title>
 <author>Yang Xiao, Jin Wang</author>
 <link>https://arxiv.org/abs/2612.28688</link>
