@@ -5,8 +5,32 @@
 <link>https://circuitqed.net/news/</link>
 <description>CircuitQED News</description>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.31282</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<title>Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices</title>
+<author>Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, André Vallières, David A. Garcia-Wetten, Carlos G. Torres-Castanedo, Celeo D. Matute Diaz, Anthony McFadden, Paul Masih Das, Nikolay Zhelev, Michael J. Bedzyk, Jens Koch, Vinayak P. Dravid, and Mark C. Hersam</author>
+<link>https://arxiv.org/abs/2612.31282</link>
+<content:encoded><![CDATA[<p>As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconductingmaterials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.</p><p></p><p>Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, André Vallières, David A. Garcia-Wetten, Carlos G. Torres-Castanedo, Celeo D. Matute Diaz, Anthony McFadden, Paul Masih Das, Nikolay Zhelev, Michael J. Bedzyk, Jens Koch, Vinayak P. Dravid, and Mark C. Hersam</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.31012</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<title>All-microwave CNOT through a strongly ZZ-coupled mediator transmon with hardware-aware optimal control</title>
+<author>Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mosè Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, and Daniel Szombati</author>
+<link>https://arxiv.org/abs/2612.31012</link>
+<content:encoded><![CDATA[<p>Globally driven architectures reduce the wiring of superconducting processors by driving groups of qubits with shared pulses. We demonstrate their entangling gate: an all-microwaveCNOT between the edge transmons of a three-transmon chain with fixed couplings. The middle transmon mediates it through ZZ couplings of −10.8 and −182~MHz; the direct coupling is −1.6~MHz. The edge qubits share one pulse envelope, optimized with the measured drive-line responses. The 120-ns gate, 0.38 of the direct-coupling limit, has a fidelity of 0.950±0.011 over 25 tomography runs, heralded on the mediator.</p><p></p><p>Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mosè Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, and Daniel Szombati</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.30957</guid>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<title>Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits</title>
+<author>Leo Tuuliainen, Jukka-Pekka Kaikkonen, Richa Mitra, Elsa T. Mannila, Jorden Senior, and Mikael Kervinen</author>
+<link>https://arxiv.org/abs/2612.30957</link>
+<content:encoded><![CDATA[<p>Compact, low-loss inductors are essential components of superconducting quantum circuits, with applications in resonators, amplifiers, filters, qubits, and coupling elements. However,simultaneously achieving a small device footprint, low microwave loss, and fabrication robustness remains challenging with conventional inductor implementations. Josephson junction arrays (JJAs) fabricated using the Manhattan technique offer an approach that combines relatively compact dimensions with a robust fabrication process. Here, we investigate the microwave performance of Manhattan-style JJAs incorporated into lumped-element resonators. Using microwave scattering measurements, we measure internal quality factors exceeding Qi=106 at the single-photon level. Furthermore, when operated as bosonic qubits coupled to ancillary transmons, the JJA resonators exhibit quality factors exceeding Q=3.5×106. These results establish Manhattan-style JJAs as promising compact, low-loss inductive elements for high-coherence superconducting quantum circuits.</p><p></p><p>Leo Tuuliainen, Jukka-Pekka Kaikkonen, Richa Mitra, Elsa T. Mannila, Jorden Senior, and Mikael Kervinen</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27773</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Quantum Microwave Communication: A Survey</title>
 <author>Abrar Ul Haque, Abdurrahman Wachid Shaffar, Amirul Adlil Hakim, Usama Inam Paracha, Uman Khalid, Caiyan Qin, and Hyundong Shin</author>
 <link>https://arxiv.org/abs/2612.27773</link>
@@ -14,7 +38,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27506</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Rapid Characterization of Junction Defect Density in Superconducting Qubits</title>
 <author>Trent Borman, Jeffrey Botimer, Michael Chilcote, Bradley G. Christensen, Dylan Cowger, Rod DiCiro, Nick Edwards, Michael Gottschalk, Aurelius L. Graninger, Justin Hackley, Emma Huckestein, Danny Jensen, Shawn Keebaugh, Kelin Kelcourse-Oquendo, Tim Kohler, Alex Krick, Jerome Mlack, Danny Paz, Paige Quarterman, Shawn Reed, Derek Reitz, Chris Rotella, Andrew Schwarzkopf, Nathan Siwak, Ryan Stein, Joel D. Strand, James Sturm, Ian Thompson, Nilesh Tralshawala, Pat Warner, Jihee Yang, Laura Yu, Vicky Zheng, and Jason Ziskind</author>
 <link>https://arxiv.org/abs/2612.27506</link>
@@ -22,7 +46,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.26636</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Global driving of superconducting qubits through a shared control line</title>
 <author>Marco Riccardi, Mosè Guerini, Aviv Glezer Moshe, Guido Menichetti, Trinidad B. Lantano, Francesco Zanasi, Francesco Caravelli, and Daniel Szombati</author>
 <link>https://arxiv.org/abs/2612.26636</link>
@@ -30,7 +54,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.23971</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Alternating-Bias Assisted Annealing of Micron-scale Josephson Junctions</title>
 <author>Qingyu Wang, Jie Zhao, Wenchang Yan, Wei Xin, and Yang Yu</author>
 <link>https://arxiv.org/abs/2612.23971</link>
@@ -38,7 +62,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.23142</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Fluxonium qubits as tunable quantum sensors for dark photon dark matter</title>
 <author>So Chigusa, Marianne Moore, and Neill C. Warrington</author>
 <link>https://arxiv.org/abs/2612.23142</link>
@@ -46,7 +70,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.18517</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips</title>
 <author>Wei-Feng Zhuang, Peng Qian, Xiao Xiao, Zheng Zhao, Yan-Wu Gu, Xu-Dan Chai, and Dong E. Liu</author>
 <link>https://arxiv.org/abs/2612.18517</link>
@@ -54,35 +78,11 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.13470</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
 <title>Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit</title>
 <author>Kieran Dalton, Nessim Dridi, Vivek Dhande, Zih-Yang Chen, Dante Colao Zanuz, Ilya Besedin, and Andreas Wallraff</author>
 <link>https://arxiv.org/abs/2612.13470</link>
 <content:encoded><![CDATA[<p>Scaling superconducting quantum processors requires advances in device design and fabrication, and in delivering control signals to every qubit. Space and heat load in the cryostatlimit the number of control lines, yet flux-tunable transmons usually need two per qubit. A drive line carries microwave pulses and is strongly attenuated to suppress thermal photons. A flux line carries the baseband currents that tune the qubit frequency and is only weakly attenuated, since these currents would otherwise dissipate too much heat. We combine both in one line, which couples to the superconducting quantum interference device (SQUID) of the qubit through a spiral inductor, with a mutual inductance more than ten times larger than in conventional setups, reducing the bias current and heat load. To protect the qubit from decay into this strongly coupled line, we integrate the spiral inductor into an on-chip low-pass filter and drive the qubit in the stop band of the filter. We tune and control the qubit over its full frequency range and achieve single-qubit gate errors of 6×10−4, coherence and flux noise comparable to conventionally wired qubits, and DC flux crosstalk below 3×10−4. The approach reduces the number of control lines per flux-tunable qubit from two to one while suppressing flux crosstalk and thermal noise from room temperature at the qubit frequency, using existing electronics, wiring and fabrication processes.</p><p></p><p>Kieran Dalton, Nessim Dridi, Vivek Dhande, Zih-Yang Chen, Dante Colao Zanuz, Ilya Besedin, and Andreas Wallraff</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.13421</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
-<title>Berezinskii-Kosterlitz-Thouless quantum criticality in a superconducting circuit-QED architecture</title>
-<author>Nabaneet Sharma, and Bimalendu Deb</author>
-<link>https://arxiv.org/abs/2612.13421</link>
-<content:encoded><![CDATA[<p>We theoretically demonstrate a route to a Berezinskii–Kosterlitz–Thouless (BKT) quantum criticality in a one-dimensional multiconnected Jaynes–Cummings lattice ona superconducting circuit-QED platform. We further show how the approach to this instability can be controlled using quarton-ring modulators (QRMs). At resonance, the quarton-mediated interaction gives rise to repulsive cross-Kerr coupling and coherent two-photon exchange. Projection onto the lower-polariton manifold yields an interacting model with occupation-dependent hopping, dressed density repulsion, and two-polariton transfer. At unit filling, within the single-component regime, the low-energy physics is described by a commensurate sine-Gordon theory with the critical infrared Luttinger parameter K=2. A strong-coupling analysis reveals how interference between single-polariton and pair-transfer processes can enhance the insulating charge gap. Our exact-diagonalization results for the projected model show a systematic shift of the finite-size pseudocritical boundary with increasing QRM interaction strength, with pair exchange contributing substantially to this shift. Our findings suggest a route to controlling BKT quantum criticality through engineered nonlinear interactions in superconducting polariton lattices.</p><p></p><p>Nabaneet Sharma, and Bimalendu Deb</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.12653</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
-<title>Rabi-Meissner response of a superconducting qubit</title>
-<author>Vincent Cai, Thomas J. Maldonado, Hakan E. Türeci, and Alejandro W. Rodriguez</author>
-<link>https://arxiv.org/abs/2612.12653</link>
-<content:encoded><![CDATA[<p>Coherent manipulation of superconducting quantum circuits necessitates predictive models for their dynamic electromagnetic properties, yet a unified framework capturing both the Meissnereffect and Rabi oscillations remains absent from the literature. We introduce a self-consistent minimal model incorporating both phenomena and simulate their interplay in a charge qubit under weak periodic dipole driving.</p><p></p><p>Vincent Cai, Thomas J. Maldonado, Hakan E. Türeci, and Alejandro W. Rodriguez</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.12646</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:33 GMT</pubDate>
-<title>Low-noise, high efficiency microwave-to-optics quantum transduction</title>
-<author>Georg Arnold, Thomas Bauer, Roel Burgwal, Eugenio Cataldo, Salvatore Cianci, Reza Hajitashakkori Kenari, Cauê M. Kersul, Mohammad Kobba, Devashish Mantri, Filippo Michelacci, Phuong-Linh Nguyen, Kamal Pandey, Kiki L. Schuurman, Mariya Sholkina, Julia Slawinska, Taryn V. Stefanski, Merve Tamer, Thierry C. van Thiel, Anna Timiani, Anjana Uday, Hannah L. Weaver, Mahnaz Zarrinfar, Beer O. de Zoeten, Roberto Zurita, Simon Gröblacher, Robert Stockill, Mathilde Lemang, and Matthew J. Weaver</author>
-<link>https://arxiv.org/abs/2612.12646</link>
-<content:encoded><![CDATA[<p>With the limits of large monolithic superconducting quantum processors coming into view, distributed quantum computing with microwave-optical links offers promising routes to scalablequantum computation. A key challenge in the development of these links is the requirement for high efficiency transduction between microwave and optical frequencies with low added noise. The introduction of a mechanical mode as an intermediary can help tackle both requirements at the same time. Here, we realize quantum transducers through nanofabricated optomechanical crystals coupled to a microwave resonator via a piezo-electric block, which support photon-to-photon conversion efficiencies exceeding 10% with only 2 μW of optical pump power. To reduce the added noise from the transduction process, we implement two separate approaches: electromechanical cooling and substrate thermalization via a two-dimensional optomechanical shield. The two-dimensional device maintains ground-state operation of the mechanical mode up to 3% transduction efficiency, while the electro-mechanically cooled device has an input-referred added noise of 0.13 for a transduction efficiency of 0.15%. The low added noise demonstrated here already meets the threshold for heralded entanglement generation between remote qubits and in combination, the two routes represent a significant step towards distributed quantum computation.</p><p></p><p>Georg Arnold, Thomas Bauer, Roel Burgwal, Eugenio Cataldo, Salvatore Cianci, Reza Hajitashakkori Kenari, Cauê M. Kersul, Mohammad Kobba, Devashish Mantri, Filippo Michelacci, Phuong-Linh Nguyen, Kamal Pandey, Kiki L. Schuurman, Mariya Sholkina, Julia Slawinska, Taryn V. Stefanski, Merve Tamer, Thierry C. van Thiel, Anna Timiani, Anjana Uday, Hannah L. Weaver, Mahnaz Zarrinfar, Beer O. de Zoeten, Roberto Zurita, Simon Gröblacher, Robert Stockill, Mathilde Lemang, and Matthew J. Weaver</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
