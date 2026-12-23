@@ -5,8 +5,24 @@
 <link>https://circuitqed.net/news/</link>
 <description>CircuitQED News</description>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.37395</guid>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
+<title>All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon</title>
+<author>Natan Karaev, Guy Shemesh-Fried, Naman Shhade, and Shay Hacohen-Gourgy</author>
+<link>https://arxiv.org/abs/2612.37395</link>
+<content:encoded><![CDATA[<p>Dual-rail qubits encoded in superconducting cavities combine long lifetimes with photon loss that is detected as an erasure, an error that quantum error correction tolerates well. Entanglingthem requires a nonlinear element between the cavities. Here we experimentally demonstrate, between two cavity modes, a controlled-Z gate in which this element is a single fixed-frequency transmon, with no flux loop, and every interaction is activated by microwave drives. With a model validated by the experiment, we predict undetected errors at the 10−4 level on hardware with typical coherence. A continuous Rabi drive dresses the transmon, and displacing a cavity converts their static dispersive coupling into a switchable exchange of excitations. A composite sequence of such exchanges imprints the conditional phase while returning every state to itself. We implement the gate on an existing device with a 25 μs transmon lifetime, whose weak coupling stretches the gate to a quarter of that lifetime. Even so, we measure a conditional phase of 0.96π and a decoherence-limited process fidelity of 0.73, close to the 0.78 our model predicts from the measured device parameters. For dual-rail hardware with a 150 μs transmon and 2 ms cavities, the same model gives a sub-microsecond gate with a total error of 0.36%, of which 88% is detected as erasures, leaving an undetected error of only 4×10−4. On the hardware of a demonstrated flux-pumped dual-rail gate, the simulated gate reaches a comparable erasure rate and residual error.</p><p></p><p>Natan Karaev, Guy Shemesh-Fried, Naman Shhade, and Shay Hacohen-Gourgy</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.35595</guid>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
+<title>Poisoning Across the Gap in Gap-Engineered Transmons</title>
+<author>Keiran Lewellen, Haoyu Guo, and Debanjan Chowdhury</author>
+<link>https://arxiv.org/abs/2612.35595</link>
+<content:encoded><![CDATA[<p>Josephson junctions in superconducting qubits are commonly modeled as collections of weakly transmitting conduction channels. Recent spectroscopy experiments have challenged this picture,but competing explanations involving stray inductances leave the prevalence of strong channels unresolved. Motivated by this, we investigate whether quasiparticle poisoning in gap-engineered transmons is sensitive to microscopic channel strength. We develop a theory of quasiparticle scattering in the presence of strong channels and a finite capacitive shunt, using a Lippmann-Schwinger formalism. For gap engineered junctions, this theory permits Andreev processes where a quasiparticle allows a qubit to decay while not asymptotically crossing the junction. These processes are not prevented by gap-engineering, and their higher order nature makes them sensitive to conduction channel strength. We additionally identify metastable hybridized states that give rise to resonances in quasiparticle-induced relaxation probabilities and quasiparticle scattering times. We discuss how the protection offered by gap engineering is weakened by these processes and address the viability of using residual quasiparticle poisoning to bound channel strengths.</p><p></p><p>Keiran Lewellen, Haoyu Guo, and Debanjan Chowdhury</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.31282</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices</title>
 <author>Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, André Vallières, David A. Garcia-Wetten, Carlos G. Torres-Castanedo, Celeo D. Matute Diaz, Anthony McFadden, Paul Masih Das, Nikolay Zhelev, Michael J. Bedzyk, Jens Koch, Vinayak P. Dravid, and Mark C. Hersam</author>
 <link>https://arxiv.org/abs/2612.31282</link>
@@ -14,7 +30,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.31012</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>All-microwave CNOT through a strongly ZZ-coupled mediator transmon with hardware-aware optimal control</title>
 <author>Aviv Glezer Moshe, Guido Menichetti, Marco Riccardi, Giuseppe Colletta, Daniele De Bernardis, Mosè Guerini, Rossella Balice, Aldo Tarascio, Vittorio Giovannetti, Marco Polini, Francesco Caravelli, and Daniel Szombati</author>
 <link>https://arxiv.org/abs/2612.31012</link>
@@ -22,7 +38,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.30957</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Manhattan-Style Josephson Junction Arrays for Compact Low-Loss Quantum Circuits</title>
 <author>Leo Tuuliainen, Jukka-Pekka Kaikkonen, Richa Mitra, Elsa T. Mannila, Jorden Senior, and Mikael Kervinen</author>
 <link>https://arxiv.org/abs/2612.30957</link>
@@ -30,7 +46,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27773</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Quantum Microwave Communication: A Survey</title>
 <author>Abrar Ul Haque, Abdurrahman Wachid Shaffar, Amirul Adlil Hakim, Usama Inam Paracha, Uman Khalid, Caiyan Qin, and Hyundong Shin</author>
 <link>https://arxiv.org/abs/2612.27773</link>
@@ -38,7 +54,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.27506</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Rapid Characterization of Junction Defect Density in Superconducting Qubits</title>
 <author>Trent Borman, Jeffrey Botimer, Michael Chilcote, Bradley G. Christensen, Dylan Cowger, Rod DiCiro, Nick Edwards, Michael Gottschalk, Aurelius L. Graninger, Justin Hackley, Emma Huckestein, Danny Jensen, Shawn Keebaugh, Kelin Kelcourse-Oquendo, Tim Kohler, Alex Krick, Jerome Mlack, Danny Paz, Paige Quarterman, Shawn Reed, Derek Reitz, Chris Rotella, Andrew Schwarzkopf, Nathan Siwak, Ryan Stein, Joel D. Strand, James Sturm, Ian Thompson, Nilesh Tralshawala, Pat Warner, Jihee Yang, Laura Yu, Vicky Zheng, and Jason Ziskind</author>
 <link>https://arxiv.org/abs/2612.27506</link>
@@ -46,7 +62,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.26636</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Global driving of superconducting qubits through a shared control line</title>
 <author>Marco Riccardi, Mosè Guerini, Aviv Glezer Moshe, Guido Menichetti, Trinidad B. Lantano, Francesco Zanasi, Francesco Caravelli, and Daniel Szombati</author>
 <link>https://arxiv.org/abs/2612.26636</link>
@@ -54,7 +70,7 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.23971</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Alternating-Bias Assisted Annealing of Micron-scale Josephson Junctions</title>
 <author>Qingyu Wang, Jie Zhao, Wenchang Yan, Wei Xin, and Yang Yu</author>
 <link>https://arxiv.org/abs/2612.23971</link>
@@ -62,27 +78,11 @@
 </item>
 <item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.23142</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 18:00:25 GMT</pubDate>
 <title>Fluxonium qubits as tunable quantum sensors for dark photon dark matter</title>
 <author>So Chigusa, Marianne Moore, and Neill C. Warrington</author>
 <link>https://arxiv.org/abs/2612.23142</link>
 <content:encoded><![CDATA[<p>We propose fluxonium qubits as tunable quantum sensors for dark photon dark matter, which would behave as a weak electric field oscillating at a frequency set by its unknown mass. Whileresonant searches reach small couplings for a narrow band and broadband searches cover wide ranges with less sensitivity, a tunable qubit can be both: it detects the field resonantly and its transition frequency can be tuned in situ over a wide frequency band. Fluxonium qubits are particularly interesting; their transition frequency can cover about 2 MHz to 10 GHz across designs, and their coherence times can exceed a millisecond at the half-flux sweet spot. Using a realistic noise model including Markovian relaxation and dephasing, thermal excitation, and gate and readout errors, we derive the signal and background probabilities to second order in a weak transverse drive, and the optimal interrogation time, for any two-level sensor. Then, we evaluate the reach of over 200 fluxonium qubits with measured circuit parameters and rank the devices by the area of parameter space they newly probe, a metric that also compares them with published searches. We show that 100 qubits of the best fluxonium design, operated for one year, can probe kinetic mixing down to ϵ≃(2−4)×10−12 over 1.5-11 GHz, below existing limits over more than half of this band, in the gaps between the narrow bands already probed by resonant searches, and that a GHZ state with the same number of qubits does not always improve the sensitivity. With transition frequencies in the megahertz range, heavy fluxonium designs extend the frequency coverage below that of most resonant searches and other quantum sensors and, in an enclosure that does not screen the field, could probe 20-30 MHz below the robust laboratory and astrophysical limits.</p><p></p><p>So Chigusa, Marianne Moore, and Neill C. Warrington</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.18517</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
-<title>A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips</title>
-<author>Wei-Feng Zhuang, Peng Qian, Xiao Xiao, Zheng Zhao, Yan-Wu Gu, Xu-Dan Chai, and Dong E. Liu</author>
-<link>https://arxiv.org/abs/2612.18517</link>
-<content:encoded><![CDATA[<p>As superconducting quantum processors scale, calibration becomes a critical bottleneck, characterized by high-dimensional parameter spaces, inter-qubit crosstalk, and non-stationarynoise. Conventional model-based approaches often struggle to capture these complexities, while black-box optimization lacks interpretability. In this work, we propose a model-free, causality-aware framework that treats the system’s underlying dependency structure as an explicit inference target for characterization and calibration. We construct interpretable layered dependency graphs by screening candidate edges with numerical independence tests and orienting retained edges according to the calibration sequence. Through numerical experiments on flux-to-frequency mapping and pulse-level tuning, we show that endpoint-conditioned flux scores rank residual coupling strengths under independent flux sampling. The pulse graphs show how responses spread across qubits and identify candidate performance metrics to remeasure after a control change. Given the inferred graphs, grouping perturbations reduces the optimization queries needed to reach a prescribed mean single-qubit Haar fidelity in the uncoupled and segmented-chain simulations of noiseless two-level qubits, even though the chain graph misses some affected targets in the recheck benchmark. These results support the framework as a diagnostic for calibration complexity and a data-driven description of effective connectivity, providing a systematic basis for modular system characterization.</p><p></p><p>Wei-Feng Zhuang, Peng Qian, Xiao Xiao, Zheng Zhao, Yan-Wu Gu, Xu-Dan Chai, and Dong E. Liu</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2612.13470</guid>
-<pubDate>Tue, 22 Dec 2026 18:00:24 GMT</pubDate>
-<title>Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit</title>
-<author>Kieran Dalton, Nessim Dridi, Vivek Dhande, Zih-Yang Chen, Dante Colao Zanuz, Ilya Besedin, and Andreas Wallraff</author>
-<link>https://arxiv.org/abs/2612.13470</link>
-<content:encoded><![CDATA[<p>Scaling superconducting quantum processors requires advances in device design and fabrication, and in delivering control signals to every qubit. Space and heat load in the cryostatlimit the number of control lines, yet flux-tunable transmons usually need two per qubit. A drive line carries microwave pulses and is strongly attenuated to suppress thermal photons. A flux line carries the baseband currents that tune the qubit frequency and is only weakly attenuated, since these currents would otherwise dissipate too much heat. We combine both in one line, which couples to the superconducting quantum interference device (SQUID) of the qubit through a spiral inductor, with a mutual inductance more than ten times larger than in conventional setups, reducing the bias current and heat load. To protect the qubit from decay into this strongly coupled line, we integrate the spiral inductor into an on-chip low-pass filter and drive the qubit in the stop band of the filter. We tune and control the qubit over its full frequency range and achieve single-qubit gate errors of 6×10−4, coherence and flux noise comparable to conventionally wired qubits, and DC flux crosstalk below 3×10−4. The approach reduces the number of control lines per flux-tunable qubit from two to one while suppressing flux crosstalk and thermal noise from room temperature at the qubit frequency, using existing electronics, wiring and fabrication processes.</p><p></p><p>Kieran Dalton, Nessim Dridi, Vivek Dhande, Zih-Yang Chen, Dante Colao Zanuz, Ilya Besedin, and Andreas Wallraff</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
