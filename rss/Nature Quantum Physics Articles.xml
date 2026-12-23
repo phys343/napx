@@ -5,6 +5,22 @@
 <link>https://www.nature.com/search?q=%22quantum+simulation%22+OR+%22quantum+simulator%22+OR+%22quantum+simulating%22+OR+%22quantum+computation%22+OR+%22quantum+computer%22+OR+%22quantum+computing%22+OR+%22quantum+information%22+OR+%22quantum+metrology%22+OR+%22quantum+error+correction%22+OR+%22quantum+entanglement%22+OR+%22quantum+algorithm%22+OR+%22quantum+circuit%22+OR+%22quantum+gate%22+OR+%22quantum+bit%22+OR+%22superconducting+qubit%22+OR+%22trapped+ion%22+OR+%22neutral+atom+quantum+computing%22+OR+%22photonic+quantum+computing%22+OR+%22quantum+cryptography%22+OR+%22quantum+key+distribution%22+OR+%22quantum+communication%22+OR+%22quantum+teleportation%22+OR+%22quantum+repeater%22+OR+%22quantum+sensing%22+OR+%22quantum+advantage%22+OR+%22quantum+machine+learning%22+OR+%22quantum-enhanced%22+OR+%22quantum+memory%22+OR+%22quantum+network%22++OR+%22quantum+superposition%22+OR+%22quantum+interference%22+OR+%22quantum+measurement%22++OR+%22Bell+inequality%22++OR+%22quantum+non-locality%22++OR+%22variational+quantum%22+OR+%22quantum+fault+tolerance%22+OR++%22topological+quantum%22+OR+%22Shor%27s+algorithm%22+OR+%22quantum+supremacy%22+OR+%22quantum+coherence%22+&amp;journal=nphys%2C+nature%2C+nphoton&amp;order=date_desc</link>
 <description>Nature Quantum Physics Articles</description>
 <item>
+<guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11481-9</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<title>Creating spin-squeezed states of molecules trapped in optical tweezers</title>
+<author>Connor M. HollandCallum L. WelshLawrence W. Cheuk</author>
+<link>https://www.nature.com/articles/s41586-026-11481-9</link>
+<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11481-9/MediaObjects/41586_2026_11481_Fig1_HTML.png"><p></p><p>Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.</p><p></p><p>Connor M. HollandCallum L. WelshLawrence W. Cheuk</p><p></p><p>Nature</p><p></p>]]></content:encoded>
+</item>
+<item>
+<guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11487-3</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<title>Versatile photonic integration of modulation-free stabilized lasers</title>
+<author>David A. S. HeimKaikai LiuDaniel J. Blumenthal</author>
+<link>https://www.nature.com/articles/s41586-026-11487-3</link>
+<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11487-3/MediaObjects/41586_2026_11487_Fig1_HTML.png"><p></p><p>A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.</p><p></p><p>David A. S. HeimKaikai LiuDaniel J. Blumenthal</p><p></p><p>Nature</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://www.nature.com/articles/s41566-026-02076-x</guid>
 <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 <title>Coherent control in the extreme ultraviolet</title>
@@ -385,22 +401,6 @@
 <author>Alexander GuthmannLouisa Marie KienesbergerArtur Widera</author>
 <link>https://www.nature.com/articles/s41567-026-03519-6</link>
 <content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41567-026-03519-6/MediaObjects/41567_2026_3519_Fig1_HTML.png"><p></p><p>Resonances in ultracold collisions couple to scattering states, causing interactions and loss. Now it is shown that the interference of Feshbach resonances creates a bound state in the continuum that decouples from elastic and inelastic scattering.</p><p></p><p>Alexander GuthmannLouisa Marie KienesbergerArtur Widera</p><p></p><p>Nature Physics</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://www.nature.com/articles/d41586-026-03627-6</guid>
-<pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-<title>AI has transformed maths — this is how we got here</title>
-<author>Anil Ananthaswamy</author>
-<link>https://www.nature.com/articles/d41586-026-03627-6</link>
-<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/magazine-assets/d41586-026-03627-6/d41586-026-03627-6_53920606.jpg"><p></p><p>The story of how maths came to run the world, and created the artificial-intelligence models that might surpass human mathematicians.</p><p></p><p>Anil Ananthaswamy</p><p></p><p>Nature</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11225-9</guid>
-<pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-<title>Observation of prethermal dynamical phase transitions and resonant melting</title>
-<author>Siva DarbhaAlexey KhudorozhkovMilan Kornjača</author>
-<link>https://www.nature.com/articles/s41586-026-11225-9</link>
-<content:encoded><![CDATA[<img src="https://media.springernature.com/w290h158/springer-static/image/art%3A10.1038%2Fs41586-026-11225-9/MediaObjects/41586_2026_11225_Fig1_HTML.png"><p></p><p>A programmable neutral-atom quantum simulator is used to explore quench dynamics in spin models with up to 180 qubits, revealing prethermal dynamical phase transitions and resonant melting.</p><p></p><p>Siva DarbhaAlexey KhudorozhkovMilan Kornjača</p><p></p><p>Nature</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
