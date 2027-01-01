@@ -5,6 +5,14 @@
 <link>https://arxiv.org/search/?searchtype=author&amp;query=Pan%2C+Jian-Wei</link>
 <description>Pan arXiv Articles</description>
 <item>
+<guid isPermaLink="true">https://arxiv.org/abs/2612.50028</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+<title>Boson sampling: From theory to postclassical computation</title>
+<author>Zu-En Su, Yu-Hao Deng, Chao Chen, Hua-Liang Liu, Jian Qin, Peter P. Rohde, Sven Höfling, Hui Wang, Ming-Cheng Chen, Han-Sen Zhong, Chao-Yang Lu, Jian-Wei Pan</author>
+<link>https://arxiv.org/abs/2612.50028</link>
+<content:encoded><![CDATA[<p>Quantum sampling algorithms provide a rigorous framework for demonstrating computational capabilities beyond the reach of classical systems. Boson sampling, a prominent nonuniversal model for noisy intermediate-scale quantum hardware, has transitioned from theoretical proposals to physical implementation. Since the realization of multiphoton interference in the Jiuzhang experiments at scales that are intractable for exact classical simulation, Gaussian boson sampling has emerged as a primary photonic architecture for achieving quantum computational advantage. This hardware progress drives parallel advances in classical approximation algorithms, raising the threshold for genuine quantum advantage. This review presents a comprehensive examination of boson sampling, tracing its development from early complexity-theoretic foundations to recent experimental demonstrations. Efforts toward practical applications are assessed, and the physical pathways for scaling these specialized devices into universal, fault-tolerant photonic quantum computers are outlined.</p><p></p><p>Zu-En Su, Yu-Hao Deng, Chao Chen, Hua-Liang Liu, Jian Qin, Peter P. Rohde, Sven Höfling, Hui Wang, Ming-Cheng Chen, Han-Sen Zhong, Chao-Yang Lu, Jian-Wei Pan</p><p></p>]]></content:encoded>
+</item>
+<item>
 <guid isPermaLink="true">https://arxiv.org/abs/2612.40601</guid>
 <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
 <title>Continuous loading of 1080 $^{171}\mathrm{Yb}$ tweezer arrays in dual-wavelength magic-angle optical tweezers</title>
@@ -395,14 +403,6 @@
 <author>Huan Yuan, Chang-Rui Yi, Jia-Yu Guo, Xiang-Can Cheng, Rui-Heng Jiao, Jinyi Zhang, Shuai Chen, Jian-Wei Pan</author>
 <link>https://arxiv.org/abs/2507.18349</link>
 <content:encoded><![CDATA[<p>The Kibble-Zurek (KZ) mechanism renders a theoretical framework for elucidating the formation of topological defects across continuous phase transitions. Nevertheless, it is not immediately clear whether the KZ mechanism applies to topological phase transitions. The direct experimental study for such a topic is hindered by quenching a certain parameter over orders of magnitude in topological materials. Instead, we investigate the KZ behavior across topological transitions of a Chern band in two-dimensional (2D) optical Raman lattices with quantum gases. Defined as the defects, excitation density is reconstructed via measuring the spin wave functions, with which the power-law scaling of total excitation density is extracted and such scaling could be interpreted within the KZ framework. Our work has heralded the commencement of experimentally exploring the KZ mechanism of the topological phase transitions.</p><p></p><p>Huan Yuan, Chang-Rui Yi, Jia-Yu Guo, Xiang-Can Cheng, Rui-Heng Jiao, Jinyi Zhang, Shuai Chen, Jian-Wei Pan</p><p></p>]]></content:encoded>
-</item>
-<item>
-<guid isPermaLink="true">https://arxiv.org/abs/2507.18172</guid>
-<pubDate>Thu, 24 Jul 2025 00:00:00 GMT</pubDate>
-<title>Silicon single-photon detector achieving over 84% photon detection efficiency with flexible operation modes</title>
-<author>Dong An, Chao Yu, Ming-Yang Zheng, Anran Guo, Junsong Wang, Ruizhi Li, Huaping Ma, Xiu-Ping Xie, Xiao-Hui Bao, Qiang Zhang, Jun Zhang, Jian-Wei Pan</author>
-<link>https://arxiv.org/abs/2507.18172</link>
-<content:encoded><![CDATA[<p>Silicon single-photon detectors (Si SPDs) play a crucial role in detecting single photons in the visible spectrum. For various applications, photon detection efficiency (PDE) is the most critical characteristic for effectively collecting photons. Here, we present a Si SPD with a remarkable PDE of up to 84.4% at 785 nm, supporting multiple operation modes. We design and fabricate a thick-junction Si single-photon avalanche diode (SPAD) that enhances the avalanche probability through a backside-illumination structure, while minimizing noise through the design of a doping-compensated avalanche region. To maximize PDE, we implement a readout circuit with a 50 V quenching voltage, enabling operation in free-running, gating, or hybrid modes. The SPAD, along with its readout circuits and affiliated circuits, is integrated into a compact SPD module. In free-running mode, the module achieves a maximum PDE of 84.4%, with a dark count rate of 260 cps, and an afterpulse probability of 2.9% at 268 K. This work provides a practical solution for applications requiring ultra-high-efficiency Si SPD with multiple operation modes.</p><p></p><p>Dong An, Chao Yu, Ming-Yang Zheng, Anran Guo, Junsong Wang, Ruizhi Li, Huaping Ma, Xiu-Ping Xie, Xiao-Hui Bao, Qiang Zhang, Jun Zhang, Jian-Wei Pan</p><p></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
